@@ -50,3 +50,37 @@ node crawl.js assets      # 模板引用资产 → assets/template/
 
 - [docs/protocol.md](docs/protocol.md) — 加密传输协议逐字段说明
 - [docs/writeup.md](docs/writeup.md) — 完整逆向 Write-up
+
+## 抓取状态（2026-12-18 UTC）
+
+| 项目 | 数量 | 状态 |
+|------|------|------|
+| 目录 categories / menus / templates | 9 / 375 / 6787 | ✅ 完整（`data/catalog.json`） |
+| 模板正文 data/templates/*.json | 358 / 6787 | ⚠️ 部分（WASM 解封成功，结构与官方一致） |
+| 菜单图标 assets/menu | 288 / 288 | ✅ 完整 |
+| client-assets 静态素材 | 11 / 694 | ⚠️ 部分 |
+| 模板引用资源 assets/template | 0 / 688（已识别） | ⏳ 待拉（`tools/assets_static.js`） |
+| 懒加载 chunk | 0 / 23 | ⏳ 待拉 |
+| legacy 模板 /images/pages | 0 / 202 | ⏳ 待拉 |
+
+### ⚠️ 抓取期间触发的风控（真实记录）
+
+- 连续高频请求 → Cloudflare **429 error 1015**（retry_after 30s）
+- 继续请求 → 应用层 `IP_TEMP_BANNED`（"当前网络触发了临时安全保护"）
+- 仍不停 → Cloudflare **error 1006**（"The owner of this website has banned your IP address"），
+  同时账号被自动封禁：`ACCOUNT_BANNED`（"账号已被封禁，封禁原因：触发安全保护机制"）
+- 被封期间：CF 边缘缓存命中的资源仍 200，未命中资源全部 403 → 极易误判为"文件坏了"
+- 代理池数据：`IP_TEMP_BANNED` 对部分代理 IP 同样生效；数据中心的 IP 拉静态资源会被
+  `You have been blocked.`(22B) 拦掉
+
+### 续爬（IP 解封后）
+
+```bash
+cd tools
+node crawl.js bundle
+node crawl.js templates          # 断点续爬，已存在的会跳过
+node assets_static.js            # 菜单图标 + client-assets + chunk + legacy + 模板资产
+node crawl.js assets             # (等价的纯 node 版本)
+```
+
+`tools/auto_resume.js` 会在后台每 3 分钟探测一次，解封后自动跑完上述步骤。
