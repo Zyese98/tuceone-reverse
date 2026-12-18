@@ -1,0 +1,9 @@
+A) bootstrap 握手成功  代理=103.4.95.90:8080  sessionId=bloRpFk-uOGToxa8pmjHIvgp2Wt2DGak  keyId=8068de0908a0630f
+B) ECDH shared=2ea1b81f8fde3c3f49db690c38584b57…  encKey=f0520f28855a02bfc036cc4395649ad4…  sigKey=2d52ac6ef2c03da1df65a23555d6b66c…
+C) /auth/login 加密信封被服务端正确解密并响应 => ACCOUNT_BANNED "账号已被封禁，封禁原因：触发安全保护机制，暂已限制登录，深表歉意；如属误判请联系客服解封。"
+D) /templates/item 旧 token => TOKEN_EXPIRED "登录已过期，请重新登录"
+E) WASM tuce-seal 解封 TSL1 密文: 1122B -> imageVersion=edcfb24749d541839218821929eda234  template keys=topConfig,page,$tuceFormat,$assets,_trace
+   page.height=2850 元素=6 $assets=["e2590a8381b6da1abaf8520e3ecb4a344f672ba115b584293f8cfd94011e0a7f.webp"]
+   文本字段: [{"id":"focc07wz","type":"list","value":"尊敬的用户由于您的资金较大公"},{"id":"focc022z","type":"list","value":"会审核未通过，需要与女主互赠*"},{"id":"f33c07wz","type":"list","value":"宇宙仙女几个完成补贴领领取与"}]
+F) catalog: categories=9 menus=375 templates=6787
+G) 已解密模板存量 data/templates/ 358 个
