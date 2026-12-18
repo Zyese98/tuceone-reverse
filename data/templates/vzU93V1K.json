@@ -1,0 +1,169 @@
+{
+ "imagesId": "vzU93V1K",
+ "imageVersion": "d143fbc889694d46bc601c1cdb71b234",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444472",
+  "menuKey": "locPageznMrhp",
+  "title": "余额",
+  "titleEn": null,
+  "target": "vzU93V1K",
+  "hasRealSpec": true,
+  "imagesVersion": "d143fbc889694d46bc601c1cdb71b234",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#144eee",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2850,
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://9afebcbc87a4f171cf67dc875dc72852fe7006bc7c3e7df9a0df058ae1a2951c.jpg",
+   "config": [
+    {
+     "id": "ocDgHwPi",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 80,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Y0UK",
+      "placeholder": "",
+      "title": "余额",
+      "type": "text",
+      "value": "0.00"
+     },
+     "openFrom": false,
+     "top": 194,
+     "color": "#fcfffd",
+     "fontFamily": "xiti2",
+     "left": 54,
+     "fieldEndImage": "tuce-asset://7f299900493129fb46ab7fdac19e5ac52ea17d323873192897619ac949c8e1f4.webp",
+     "fieldEndImageCss": {
+      "width": 35,
+      "left": 23,
+      "top": 7
+     }
+    },
+    {
+     "id": "IJQIn8Uk",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ILJt",
+      "placeholder": "",
+      "title": "交易量",
+      "type": "text",
+      "value": "223364428"
+     },
+     "openFrom": false,
+     "top": 2164,
+     "left": 74,
+     "color": "#000000",
+     "textAlign": "center",
+     "fontFamily": "xiti2"
+    },
+    {
+     "id": "CknW8uMp",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "m3Y9",
+      "placeholder": "",
+      "title": "交易单",
+      "type": "text",
+      "value": "122116"
+     },
+     "openFrom": false,
+     "top": 2166,
+     "textAlign": "center",
+     "left": 453,
+     "fontFamily": "xiti2"
+    },
+    {
+     "id": "NtJeuaQd",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "RfRq",
+      "placeholder": "",
+      "title": "交易成功率",
+      "type": "text",
+      "value": "95.08%"
+     },
+     "openFrom": false,
+     "top": 2166,
+     "textAlign": "center",
+     "left": 831,
+     "fontFamily": "xiti2",
+     "fontWeight": "400"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "7f299900493129fb46ab7fdac19e5ac52ea17d323873192897619ac949c8e1f4.webp": {
+    "sha256": "7f299900493129fb46ab7fdac19e5ac52ea17d323873192897619ac949c8e1f4",
+    "contentType": "image/webp",
+    "bytes": 2338
+   },
+   "9afebcbc87a4f171cf67dc875dc72852fe7006bc7c3e7df9a0df058ae1a2951c.jpg": {
+    "sha256": "9afebcbc87a4f171cf67dc875dc72852fe7006bc7c3e7df9a0df058ae1a2951c",
+    "contentType": "image/jpeg",
+    "bytes": 198022
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

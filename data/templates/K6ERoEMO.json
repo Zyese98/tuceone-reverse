@@ -1,0 +1,102 @@
+{
+ "imagesId": "K6ERoEMO",
+ "imageVersion": "5f49dcd5493341aca0025e584ca59178",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445495",
+  "menuKey": "locPagenL2NY8",
+  "title": "到账邮件页面",
+  "titleEn": null,
+  "target": "K6ERoEMO",
+  "hasRealSpec": true,
+  "imagesVersion": "5f49dcd5493341aca0025e584ca59178",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#1a1b1d",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#1a1b1d",
+   "bgImage": "tuce-asset://d5e3505fae711502e9b0caf697afb870f77067d1c8e5db81f7d998b87d457fc6.jpg",
+   "config": [
+    {
+     "id": "IzQRvVkM",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "OnZZ",
+      "placeholder": "",
+      "title": "发送时间",
+      "type": "date",
+      "value": "2025-08-12T06:39:51.766Z",
+      "format": "HH:mm"
+     },
+     "openFrom": false,
+     "top": 542,
+     "color": "#a0a1a6",
+     "left": 460,
+     "fontFamily": "pingguofuhao"
+    },
+    {
+     "id": "ysxtizWV",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 56,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "aA1I",
+      "placeholder": "",
+      "title": "交易内容",
+      "type": "text",
+      "value": "0.102 ETH",
+      "cssConfigLetterSpacing": 0.1
+     },
+     "openFrom": false,
+     "top": 726,
+     "color": "#d3d3d7",
+     "left": 54,
+     "fontFamily": "pingguofuhao"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "d5e3505fae711502e9b0caf697afb870f77067d1c8e5db81f7d998b87d457fc6.jpg": {
+    "sha256": "d5e3505fae711502e9b0caf697afb870f77067d1c8e5db81f7d998b87d457fc6",
+    "contentType": "image/jpeg",
+    "bytes": 135409
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

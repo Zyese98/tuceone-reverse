@@ -1,0 +1,302 @@
+{
+ "imagesId": "XZyeNG1L",
+ "imageVersion": "c3cead2e049b48debcc8df1210614c81",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "598177984284746113",
+  "menuKey": "locPageRu5bl0",
+  "title": "转账成功邮件",
+  "titleEn": null,
+  "target": "XZyeNG1L",
+  "hasRealSpec": true,
+  "imagesVersion": "c3cead2e049b48debcc8df1210614c81",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://f5e377d2f52d708d2e04e90614b3cdc343bed67cb0ac178fa2c7a56260e365a8.png",
+   "config": [
+    {
+     "id": "oL5i1tg2",
+     "title": "1",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 66,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "dnVi",
+      "placeholder": "内容",
+      "title": "通知",
+      "type": "text",
+      "value": "USDT 成功提币并转账"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "top": 191,
+     "left": 12,
+     "fieldEndImage": "tuce-asset://6252bfce6626c9cd01e292108dac3727114b644341edc0edb0ac817c369b51d9.png",
+     "fieldEndImageCss": {
+      "left": 8,
+      "width": 139,
+      "top": 8
+     }
+    },
+    {
+     "id": "GTkM9r6k",
+     "title": "2",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 37,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "9QXb",
+      "placeholder": "时间",
+      "title": "时间",
+      "type": "date",
+      "value": "2024-12-30T08:38:29.391Z",
+      "format": "M月DD日"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#64696d",
+     "top": 378,
+     "left": 310
+    },
+    {
+     "id": "2a42VAh0",
+     "title": "3",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "q3Wx",
+      "placeholder": "内容标题",
+      "title": "内容标题",
+      "type": "text",
+      "value": "USDT 成功提币并转账"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "top": 801,
+     "left": 102,
+     "fontWeight": "600",
+     "fontFamily": "pingguocu"
+    },
+    {
+     "id": "lipr8pRE",
+     "title": "5",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "uYJw",
+      "placeholder": "数据已",
+      "title": "内容",
+      "type": "text",
+      "value": "您在 2023/06/25 17:52:32 提币 19,998 USDT",
+      "cssConfigLetterSpacing": -1.2
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "fontWeight": "400",
+     "top": 903,
+     "left": 105,
+     "fontFamily": "pingguocu"
+    },
+    {
+     "id": "oFE8U39g",
+     "title": "6",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 570,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "5SYh",
+      "placeholder": "",
+      "title": "地址",
+      "type": "random",
+      "value": "TQTUWzhhLdSWmQ3iUcFu1Y525bbLbTaTFW",
+      "dataFormat": false,
+      "randomType": "",
+      "randomFormatString": "34",
+      "randomFormat": [
+       34
+      ]
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#343434",
+     "fontWeight": "600",
+     "top": 1133,
+     "left": 553
+    },
+    {
+     "id": "DcnLe8cu",
+     "title": "7",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 570,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Tlj1",
+      "placeholder": "交易哈希1",
+      "title": "交易哈希",
+      "type": "random",
+      "value": "d2f007b3bfc34ab0ddc78a3ba452f2",
+      "dataFormat": false,
+      "randomType": "",
+      "randomFormatString": "34",
+      "randomFormat": [
+       34
+      ]
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#343434",
+     "top": 1261,
+     "left": 548,
+     "fontWeight": "600"
+    },
+    {
+     "id": "eHMrDWsv",
+     "title": "8",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 560,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "luNV",
+      "placeholder": "",
+      "title": "",
+      "type": "random",
+      "value": "30eb2958541957fc2fd88dbbdbdd866742",
+      "dataFormat": false,
+      "randomType": "",
+      "randomFormatString": "34",
+      "randomFormat": [
+       34
+      ]
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#343434",
+     "fontWeight": "600",
+     "top": 1338,
+     "left": 550
+    },
+    {
+     "id": "c8a6iOjH",
+     "title": "9",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "rKP7",
+      "placeholder": "提币",
+      "title": "提币",
+      "type": "random",
+      "value": "91526757",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "8",
+      "randomFormat": [
+       8
+      ]
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#343434",
+     "top": 1458,
+     "left": 551,
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "6252bfce6626c9cd01e292108dac3727114b644341edc0edb0ac817c369b51d9.png": {
+    "sha256": "6252bfce6626c9cd01e292108dac3727114b644341edc0edb0ac817c369b51d9",
+    "contentType": "image/png",
+    "bytes": 11177
+   },
+   "f5e377d2f52d708d2e04e90614b3cdc343bed67cb0ac178fa2c7a56260e365a8.png": {
+    "sha256": "f5e377d2f52d708d2e04e90614b3cdc343bed67cb0ac178fa2c7a56260e365a8",
+    "contentType": "image/png",
+    "bytes": 107523
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

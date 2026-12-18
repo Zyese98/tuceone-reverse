@@ -1,0 +1,137 @@
+{
+ "imagesId": "uizS0LQA",
+ "imageVersion": "d542605e070042c9bc05c6217889a2",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "598177982103707950",
+  "menuKey": "395ad7ea",
+  "title": "话费充值(wx)",
+  "titleEn": null,
+  "target": "uizS0LQA",
+  "hasRealSpec": true,
+  "imagesVersion": "d542605e070042c9bc05c6217889a2",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#ffffff",
+   "bgImage": "tuce-asset://448280f965fa11f6ecbdfe6c32dba4a3b52803f9e8b254ebc4b72da9e3359a06.png",
+   "config": [
+    {
+     "id": "yP8SePDK",
+     "title": "1",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "display": "flex",
+     "textAlign": "center",
+     "backgroundColor": "",
+     "width": 1300,
+     "justifyContent": "center",
+     "activate": "loc",
+     "marginTop": 645,
+     "marginLeft": null
+    },
+    {
+     "id": "Gbosh2pP",
+     "title": "2",
+     "type": "list",
+     "position": "relative",
+     "paddingLeft": null,
+     "width": null,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "PadG",
+      "placeholder": "数据已",
+      "title": "用户名用",
+      "type": "random",
+      "value": "177 7454 4352",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'177',' ',4,' ',4",
+      "randomFormat": [
+       "177",
+       " ",
+       4,
+       " ",
+       4
+      ]
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "textAlign": "center",
+     "activate": "loc",
+     "pids": "yP8SePDK",
+     "justifyContent": "center",
+     "color": "#6b6b6b"
+    },
+    {
+     "id": "Tq44KiWH",
+     "title": "3",
+     "type": "list",
+     "position": "relative",
+     "paddingLeft": null,
+     "width": null,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "CXqB",
+      "placeholder": "充值金额",
+      "title": "充值金额",
+      "type": "text",
+      "value": "500",
+      "dataFormat": true,
+      "dataFormatConfigType": "moneyzengshuyuan"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "textAlign": "center",
+     "pids": "yP8SePDK",
+     "fieldStartTitle": "已到账话费",
+     "fieldStartTitleCss": {},
+     "activate": "loc",
+     "color": "#6c6c6c"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "448280f965fa11f6ecbdfe6c32dba4a3b52803f9e8b254ebc4b72da9e3359a06.png": {
+    "sha256": "448280f965fa11f6ecbdfe6c32dba4a3b52803f9e8b254ebc4b72da9e3359a06",
+    "contentType": "image/png",
+    "bytes": 97879
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

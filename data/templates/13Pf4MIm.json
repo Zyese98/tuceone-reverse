@@ -1,0 +1,282 @@
+{
+ "imagesId": "13Pf4MIm",
+ "imageVersion": "63bfa883025c42318cceb01ae0e9b740",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444319",
+  "menuKey": "locPage1Gxr1U",
+  "title": "请选择",
+  "titleEn": null,
+  "target": "13Pf4MIm",
+  "hasRealSpec": true,
+  "imagesVersion": "63bfa883025c42318cceb01ae0e9b740",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#242d3a",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://73eb24e64e703ff75d7a7d5177475c99e1828bba059384ea7e54a11421706a61.png",
+   "config": [
+    {
+     "id": "kQxMIZmd",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 71,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "iFWB",
+      "placeholder": "",
+      "title": "认证单号",
+      "type": "random",
+      "value": "202503130080",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": ",'date:YYYYMMDD',4",
+      "randomFormat": [
+       null,
+       "date:YYYYMMDD",
+       4
+      ]
+     },
+     "openFrom": false,
+     "top": 287,
+     "textAlign": "center",
+     "color": "#f7fbfc",
+     "fontFamily": "xiti2",
+     "left": -1
+    },
+    {
+     "id": "v8YrTILr",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 57,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "lCJv",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "text",
+      "value": "01 : 01",
+      "cssConfigLetterSpacing": -1.7
+     },
+     "openFrom": false,
+     "top": 1195,
+     "textAlign": "center",
+     "color": "#1a1112",
+     "left": 50,
+     "fontFamily": "WC_AZ"
+    },
+    {
+     "id": "H7aHzh4N",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 100,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "CnlG",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "text",
+      "value": "0"
+     },
+     "openFrom": false,
+     "top": 2304,
+     "color": "#aa386e",
+     "left": 50,
+     "textAlign": "center",
+     "fontFamily": "xiti2",
+     "fontWeight": "400"
+    },
+    {
+     "id": "AxMQ3ybw",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "s82h",
+      "placeholder": "",
+      "title": "总认证积分",
+      "type": "text",
+      "value": "0"
+     },
+     "openFrom": false,
+     "top": 2299,
+     "color": "#a5396b",
+     "left": 342,
+     "fontFamily": "xiti2",
+     "fontWeight": "400",
+     "fieldEndImage": "tuce-asset://2d02bf63dda03ea5e473f5fcd0f4d0acda95aa67ceeb3b49284b04b37e4fd651.webp",
+     "fieldEndImageCss": {
+      "width": 96,
+      "left": 3,
+      "top": 5
+     }
+    },
+    {
+     "id": "6AVCNtTq",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Mgrh",
+      "placeholder": "",
+      "title": "内容",
+      "type": "text",
+      "value": "输入积分"
+     },
+     "openFrom": false,
+     "top": 2302,
+     "color": "#b5b5b8",
+     "textAlign": "center",
+     "left": 613,
+     "fontFamily": "WC_IH"
+    },
+    {
+     "id": "C1yowxGW",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "iASg",
+      "placeholder": "",
+      "title": "积分",
+      "type": "text",
+      "value": "1,400",
+      "cssConfigLetterSpacing": 1.4
+     },
+     "openFrom": false,
+     "top": 2298,
+     "textAlign": "right",
+     "left": 762,
+     "fontFamily": "xiti2",
+     "fontWeight": "600",
+     "color": "#b3b2b3",
+     "fieldStartImage": "tuce-asset://b740de0b658704f8e59a011eff19624762cd8071589a50845441cc5a24ac3bba.webp",
+     "fieldStartImageCss": {
+      "width": 113,
+      "right": 9,
+      "top": 5
+     }
+    },
+    {
+     "id": "mTOJv7n4",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "iCL5",
+      "placeholder": "",
+      "title": "通知",
+      "type": "text",
+      "value": "Ariana 酒店认证 成功",
+      "cssConfigLetterSpacing": 1.7
+     },
+     "openFrom": false,
+     "top": 2517,
+     "color": "#b1b1b1",
+     "left": 213,
+     "fontFamily": "pingguocu",
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "2d02bf63dda03ea5e473f5fcd0f4d0acda95aa67ceeb3b49284b04b37e4fd651.webp": {
+    "sha256": "2d02bf63dda03ea5e473f5fcd0f4d0acda95aa67ceeb3b49284b04b37e4fd651",
+    "contentType": "image/webp",
+    "bytes": 6390
+   },
+   "73eb24e64e703ff75d7a7d5177475c99e1828bba059384ea7e54a11421706a61.png": {
+    "sha256": "73eb24e64e703ff75d7a7d5177475c99e1828bba059384ea7e54a11421706a61",
+    "contentType": "image/png",
+    "bytes": 400634
+   },
+   "b740de0b658704f8e59a011eff19624762cd8071589a50845441cc5a24ac3bba.webp": {
+    "sha256": "b740de0b658704f8e59a011eff19624762cd8071589a50845441cc5a24ac3bba",
+    "contentType": "image/webp",
+    "bytes": 5210
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

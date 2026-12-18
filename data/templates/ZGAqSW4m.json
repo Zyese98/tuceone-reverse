@@ -1,0 +1,269 @@
+{
+ "imagesId": "ZGAqSW4m",
+ "imageVersion": "7334e5525706439caae9b0ca75d7420f",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447109",
+  "menuKey": "locPageefFGYZ",
+  "title": "缅甸银行钱包1",
+  "titleEn": null,
+  "target": "ZGAqSW4m",
+  "hasRealSpec": true,
+  "imagesVersion": "7334e5525706439caae9b0ca75d7420f",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 2505,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://99f0d43f16b37034027ea013e39436bf21c7b1e24c43bda792a879302eddf5f1.png",
+   "config": [
+    {
+     "id": "57AIL48g",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 0,
+     "width": null,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 102,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "XeJ5",
+      "placeholder": "",
+      "title": "整数",
+      "type": "text",
+      "value": "36,396",
+      "cssConfigLetterSpacing": -1.8
+     },
+     "openFrom": false,
+     "color": "#f8f7ed",
+     "display": "inline-block",
+     "pids": "3MFNesu7",
+     "fontFamily": "WC_IH",
+     "fontWeight": "400"
+    },
+    {
+     "id": "YhPl1MpS",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 0,
+     "width": null,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "kdAE",
+      "placeholder": "",
+      "title": "小数",
+      "type": "text",
+      "value": ".00"
+     },
+     "openFrom": false,
+     "color": "#eef2f3",
+     "display": "inline-block",
+     "pids": "3MFNesu7",
+     "fontFamily": "WC_IH",
+     "top": 13,
+     "left": 3
+    },
+    {
+     "id": "3MFNesu7",
+     "title": "卡片3",
+     "type": "cred",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 1300,
+     "display": "flex",
+     "justifyContent": "center",
+     "top": 165,
+     "left": 36
+    },
+    {
+     "id": "VakBXDJ5",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 39,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "picm",
+      "placeholder": "",
+      "title": "余额",
+      "type": "text",
+      "value": "36,396.00",
+      "cssConfigLetterSpacing": -0.2
+     },
+     "openFrom": false,
+     "color": "#f5fcf7",
+     "textAlign": "center",
+     "top": 280,
+     "left": 5,
+     "fontFamily": "WC_IH",
+     "fieldStartImage": "tuce-asset://f6438f72caa95384f5a70b155de4f0dfaec83c3d53d735fb0a5e6c2f0725408e.webp",
+     "fieldStartImageCss": {
+      "right": 15,
+      "top": 10
+     }
+    },
+    {
+     "id": "1Rm58g7h",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 0,
+     "width": null,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "gxRx",
+      "placeholder": "",
+      "title": "汇率1",
+      "type": "text",
+      "value": "1 USD ="
+     },
+     "openFrom": false,
+     "color": "#eff6fd",
+     "display": "inline-block",
+     "fontWeight": "400",
+     "pids": "tbCYNW4X",
+     "fontFamily": "WC_IH",
+     "fieldStartImage": "tuce-asset://60efdf178ff5db504a322ba13eadb795242c1d66a24d2808c499943190529447.webp",
+     "fieldStartImageCss": {
+      "borderRadius": 99,
+      "width": 46,
+      "right": 8,
+      "height": 46
+     }
+    },
+    {
+     "id": "s7wbhbbH",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 0,
+     "width": null,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "LY6y",
+      "placeholder": "",
+      "title": "汇率2",
+      "type": "text",
+      "value": "3657 MMK",
+      "cssConfigLetterSpacing": -0.8
+     },
+     "openFrom": false,
+     "color": "#eefbfa",
+     "fieldStartImage": "tuce-asset://454a9214f64a07d9d422135c08fba48dd5f8654b081ade4ff7f13dae8694fb0a.webp",
+     "fieldStartImageCss": {
+      "width": 47,
+      "borderRadius": 99,
+      "height": 47,
+      "right": 9
+     },
+     "display": "inline-block",
+     "pids": "tbCYNW4X",
+     "fontFamily": "WC_IH",
+     "left": 42,
+     "top": null,
+     "bottom": 1
+    },
+    {
+     "id": "tbCYNW4X",
+     "title": "卡片7",
+     "type": "cred",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 1300,
+     "display": "flex",
+     "justifyContent": "center",
+     "top": 401,
+     "left": -10
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "454a9214f64a07d9d422135c08fba48dd5f8654b081ade4ff7f13dae8694fb0a.webp": {
+    "sha256": "454a9214f64a07d9d422135c08fba48dd5f8654b081ade4ff7f13dae8694fb0a",
+    "contentType": "image/webp",
+    "bytes": 4512
+   },
+   "60efdf178ff5db504a322ba13eadb795242c1d66a24d2808c499943190529447.webp": {
+    "sha256": "60efdf178ff5db504a322ba13eadb795242c1d66a24d2808c499943190529447",
+    "contentType": "image/webp",
+    "bytes": 4672
+   },
+   "99f0d43f16b37034027ea013e39436bf21c7b1e24c43bda792a879302eddf5f1.png": {
+    "sha256": "99f0d43f16b37034027ea013e39436bf21c7b1e24c43bda792a879302eddf5f1",
+    "contentType": "image/png",
+    "bytes": 198680
+   },
+   "f6438f72caa95384f5a70b155de4f0dfaec83c3d53d735fb0a5e6c2f0725408e.webp": {
+    "sha256": "f6438f72caa95384f5a70b155de4f0dfaec83c3d53d735fb0a5e6c2f0725408e",
+    "contentType": "image/webp",
+    "bytes": 39200
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

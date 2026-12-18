@@ -1,0 +1,133 @@
+{
+ "imagesId": "1xQdjc8A",
+ "imageVersion": "3e839b8098224dda852a97e4dd9899eb",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446980",
+  "menuKey": "locPageDsLhED",
+  "title": "发红包",
+  "titleEn": null,
+  "target": "1xQdjc8A",
+  "hasRealSpec": true,
+  "imagesVersion": "3e839b8098224dda852a97e4dd9899eb",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#80807e",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2110,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://9de57b3d903415eeca467fbc513e5e9fb8f28811ac5042c3ae808d4187611ed3.jpg",
+   "config": [
+    {
+     "id": "6zmuAwu6",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ynE6",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "1",
+      "cssConfigLetterSpacing": -20
+     },
+     "openFrom": false,
+     "color": "",
+     "textAlign": "right",
+     "top": 255,
+     "left": -104,
+     "fieldStartTitle": "￥",
+     "fieldStartTitleCss": {
+      "left": 12
+     }
+    },
+    {
+     "id": "tCzzDTjq",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 38,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "WzNO",
+      "placeholder": "",
+      "title": "支付方式",
+      "type": "text",
+      "value": "微信红包"
+     },
+     "openFrom": false,
+     "color": "",
+     "top": 781,
+     "left": 0,
+     "textAlign": "center"
+    },
+    {
+     "id": "FZph2Dt1",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "iTIE",
+      "placeholder": "",
+      "title": "零钱",
+      "type": "text",
+      "value": "零钱(剩余￥1599)",
+      "cssConfigLetterSpacing": -1.1
+     },
+     "openFrom": false,
+     "color": "#020301",
+     "top": 907,
+     "left": 317
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "9de57b3d903415eeca467fbc513e5e9fb8f28811ac5042c3ae808d4187611ed3.jpg": {
+    "sha256": "9de57b3d903415eeca467fbc513e5e9fb8f28811ac5042c3ae808d4187611ed3",
+    "contentType": "image/jpeg",
+    "bytes": 402810
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

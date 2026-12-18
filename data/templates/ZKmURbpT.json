@@ -1,0 +1,126 @@
+{
+ "imagesId": "ZKmURbpT",
+ "imageVersion": "57ae729d1c414038a99d5f6249597de1",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444017",
+  "menuKey": "locPage5cxAhW",
+  "title": "余额1",
+  "titleEn": null,
+  "target": "ZKmURbpT",
+  "hasRealSpec": true,
+  "imagesVersion": "57ae729d1c414038a99d5f6249597de1",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#f9fafc",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2350,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://15dc782981fb8d37030e1c5610de1a8678df3a92c72ef5990d3a41ec08538577.png",
+   "config": [
+    {
+     "id": "ZGJZvSCx",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": null,
+     "width": null,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 108,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "sNb0",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "text",
+      "value": "34,170"
+     },
+     "openFrom": false,
+     "top": null,
+     "left": null,
+     "fontFamily": "yilake1",
+     "fontWeight": "400",
+     "color": "#f9feff",
+     "display": "inline-block",
+     "pids": "Whys0ao6"
+    },
+    {
+     "id": "4vj7Rfmh",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": null,
+     "width": null,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 56,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Zg9O",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "text",
+      "value": "IQD"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "pids": "Whys0ao6",
+     "color": "#e9eef0",
+     "fontFamily": "WC_IH",
+     "fontWeight": "400",
+     "top": 43,
+     "left": 2
+    },
+    {
+     "id": "Whys0ao6",
+     "title": "卡片3",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "activate": "loc",
+     "paddingTop": 30,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "top": 333,
+     "display": "flex",
+     "justifyContent": "no",
+     "marginTop": -181,
+     "marginLeft": 85
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "15dc782981fb8d37030e1c5610de1a8678df3a92c72ef5990d3a41ec08538577.png": {
+    "sha256": "15dc782981fb8d37030e1c5610de1a8678df3a92c72ef5990d3a41ec08538577",
+    "contentType": "image/png",
+    "bytes": 289240
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

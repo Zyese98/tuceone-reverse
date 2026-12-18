@@ -1,0 +1,134 @@
+{
+ "imagesId": "JTRhYJA3",
+ "imageVersion": "4bd16128484642e6903742890c3496ec",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "597234676695851154",
+  "menuKey": "locPageqaEZBj",
+  "title": "转账成功",
+  "titleEn": null,
+  "target": "JTRhYJA3",
+  "hasRealSpec": true,
+  "imagesVersion": "4bd16128484642e6903742890c3496ec",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://ce37180eec95c23e78699a866ed7e157b272f03633432297868160e1240afda2.png",
+   "config": [
+    {
+     "id": "feuuncuz",
+     "title": "1",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xRFy",
+      "placeholder": "收款人",
+      "title": "收款人",
+      "type": "text",
+      "value": "黎明"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "right": 100,
+     "activate": "loc",
+     "top": 904
+    },
+    {
+     "id": "lzTaPWNB",
+     "title": "2",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Ngpc",
+      "placeholder": "收款账号",
+      "title": "收款账号",
+      "type": "random",
+      "value": "6227862588706474",
+      "dataFormat": true,
+      "dataFormatConfigType": "card_4_4_4",
+      "randomType": "number",
+      "randomFormatString": "'6227',12",
+      "randomFormat": [
+       "6227",
+       12
+      ]
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "right": 100,
+     "textAlign": "right",
+     "top": 1001,
+     "fontWeight": "400"
+    },
+    {
+     "id": "2dt6OHJ0",
+     "title": "3",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "lG7g",
+      "placeholder": "收款银行",
+      "title": "收款银行",
+      "type": "text",
+      "value": "工商银行"
+     },
+     "openFrom": false,
+     "right": 100,
+     "textAlign": "right",
+     "activate": "loc",
+     "top": 1095
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "ce37180eec95c23e78699a866ed7e157b272f03633432297868160e1240afda2.png": {
+    "sha256": "ce37180eec95c23e78699a866ed7e157b272f03633432297868160e1240afda2",
+    "contentType": "image/png",
+    "bytes": 412403
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

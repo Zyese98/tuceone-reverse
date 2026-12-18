@@ -1,0 +1,158 @@
+{
+ "imagesId": "i7k6es3E",
+ "imageVersion": "c64cc1a33908445ca3e718cdb8b69f22",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "600164719172522466",
+  "menuKey": "locPageYgQvQZ",
+  "title": "转账成功",
+  "titleEn": null,
+  "target": "i7k6es3E",
+  "hasRealSpec": true,
+  "imagesVersion": "c64cc1a33908445ca3e718cdb8b69f22",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://9eff935394440542c7b245ce9a85523663bddb639f7cc5f93ea898f2eabfaab3.webp",
+   "config": [
+    {
+     "id": "Yay3XkyH",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 62,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "gaWd",
+      "placeholder": "数据已",
+      "title": "用户名用",
+      "type": "text",
+      "value": "You sent $785.51 to"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "top": 1349,
+     "fontFamily": "guangda",
+     "left": 3
+    },
+    {
+     "id": "Ry8We0fd",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "U9AH",
+      "placeholder": "",
+      "title": "",
+      "type": "text",
+      "value": "jassnation007@gmail.com"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "color": "#18295d",
+     "top": 1479,
+     "fontFamily": "WC_AZ",
+     "left": -1,
+     "fontWeight": "400"
+    },
+    {
+     "id": "l67P24UV",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "AgQk",
+      "placeholder": "安全问题",
+      "title": "安全问题",
+      "type": "text",
+      "value": "jasshi"
+     },
+     "openFrom": false,
+     "textAlign": "left",
+     "color": "#122358",
+     "top": 1591,
+     "left": 694,
+     "fontFamily": "longye"
+    },
+    {
+     "id": "ctHxncu5",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "rQj7",
+      "placeholder": "问题答案",
+      "title": "问题答案",
+      "type": "text",
+      "value": "MJDDR3AL"
+     },
+     "openFrom": false,
+     "top": 1663,
+     "color": "#273767",
+     "left": 664
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "9eff935394440542c7b245ce9a85523663bddb639f7cc5f93ea898f2eabfaab3.webp": {
+    "sha256": "9eff935394440542c7b245ce9a85523663bddb639f7cc5f93ea898f2eabfaab3",
+    "contentType": "image/webp",
+    "bytes": 214586
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

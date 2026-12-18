@@ -1,0 +1,171 @@
+{
+ "imagesId": "vaeU6hlQ",
+ "imageVersion": "8313dd325be04477be13a74fbcfa117e",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443856",
+  "menuKey": "locPage9e9ZcM",
+  "title": "图1",
+  "titleEn": null,
+  "target": "vaeU6hlQ",
+  "hasRealSpec": true,
+  "imagesVersion": "8313dd325be04477be13a74fbcfa117e",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 975,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://fea389921a09e0b483e647eccd6cdd7fae24c16b931cb4e9e178090a9ec6b51b.jpg",
+   "config": [
+    {
+     "id": "tjqFEuYQ",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 500,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 29,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "tmyU",
+      "placeholder": "",
+      "title": "姓名",
+      "type": "text",
+      "value": "文兴明同志"
+     },
+     "openFrom": false,
+     "top": 430,
+     "left": -48,
+     "fontFamily": "宋体",
+     "fontWeight": "600",
+     "color": "#28292d",
+     "textDecoration": "underline",
+     "textAlign": "right"
+    },
+    {
+     "id": "X4yPcTfF",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 24,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "dlwq",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2024-12-27T05:27:34.947Z",
+      "format": "YYYY年MM月DD日",
+      "cssConfigLetterSpacing": 0.3
+     },
+     "openFrom": false,
+     "top": 701,
+     "textAlign": "center",
+     "left": 248,
+     "color": "#2b3133",
+     "fontFamily": "宋体",
+     "fontWeight": "600"
+    },
+    {
+     "id": "JxvBSXuz",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 23,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xzNE",
+      "placeholder": "",
+      "title": "机构",
+      "type": "text",
+      "value": "北京金融监管局慈善基金会"
+     },
+     "openFrom": false,
+     "color": "#343536",
+     "textAlign": "center",
+     "top": 668,
+     "left": 228,
+     "fontFamily": "宋体",
+     "fontWeight": "600"
+    },
+    {
+     "id": "nZ2Kt16Z",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 100,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Q1Yl",
+      "placeholder": "",
+      "title": "无需改动",
+      "type": "file",
+      "value": "tuce-asset://0f89d5692d26b28c9353b5ea675f0e4845d0bbe0cd51a962866066a7d18a0de7.png"
+     },
+     "openFrom": false,
+     "top": 615,
+     "textAlign": "center",
+     "left": 774,
+     "imageWidth": 165,
+     "imageHeight": 153
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "0f89d5692d26b28c9353b5ea675f0e4845d0bbe0cd51a962866066a7d18a0de7.png": {
+    "sha256": "0f89d5692d26b28c9353b5ea675f0e4845d0bbe0cd51a962866066a7d18a0de7",
+    "contentType": "image/png",
+    "bytes": 77513
+   },
+   "fea389921a09e0b483e647eccd6cdd7fae24c16b931cb4e9e178090a9ec6b51b.jpg": {
+    "sha256": "fea389921a09e0b483e647eccd6cdd7fae24c16b931cb4e9e178090a9ec6b51b",
+    "contentType": "image/jpeg",
+    "bytes": 286197
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "imagesId": "VfMFtZJ1",
+ "imageVersion": "76de987bd42843ed8e24e37f1a04c674",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445502",
+  "menuKey": "8c9d1b10",
+  "title": "支付成功2",
+  "titleEn": null,
+  "target": "VfMFtZJ1",
+  "hasRealSpec": true,
+  "imagesVersion": "76de987bd42843ed8e24e37f1a04c674",
+  "templateType": 1,
+  "sortOrder": 51,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://4b7fe491b5cea35876716894f39f4abc822fcf8fa0fed5495d9fa3a25891b124.png",
+   "config": [
+    {
+     "id": "tmRTIdrb",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 126,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "kqZz",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "2000.00"
+     },
+     "openFrom": false,
+     "top": 308,
+     "textAlign": "center",
+     "left": null,
+     "color": "#373638",
+     "fontFamily": "guangda"
+    },
+    {
+     "id": "q2zG92fn",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "VVno",
+      "placeholder": "",
+      "title": "详情",
+      "type": "text",
+      "value": "网购商品"
+     },
+     "openFrom": false,
+     "top": 785,
+     "textAlign": "right",
+     "left": -55,
+     "color": "#656263"
+    },
+    {
+     "id": "lBYezsD6",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Upg3",
+      "placeholder": "",
+      "title": "订单金额",
+      "type": "text",
+      "value": "2000.00"
+     },
+     "openFrom": false,
+     "top": 887,
+     "textAlign": "right",
+     "left": -60,
+     "fontFamily": "guangda",
+     "color": "#666562",
+     "fieldEndTitle": "元",
+     "fieldEndTitleCss": {
+      "textSize": 51,
+      "left": 3,
+      "top": -2
+     }
+    },
+    {
+     "id": "TGjerJeU",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "F92M",
+      "placeholder": "",
+      "title": "订单编号",
+      "type": "random",
+      "value": "20250811902012023200854402",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'date:YYYYMMDD','902012023',8",
+      "randomFormat": [
+       "date:YYYYMMDD",
+       "902012023",
+       8
+      ],
+      "cssConfigLetterSpacing": 1
+     },
+     "openFrom": false,
+     "top": 995,
+     "textAlign": "right",
+     "left": -57,
+     "color": "#666562",
+     "fontFamily": "guangda"
+    },
+    {
+     "id": "f9FgaaE2",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NrZB",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2025-08-18T07:21:18.000Z",
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "top": 1103,
+     "textAlign": "right",
+     "left": -57,
+     "color": "#686666",
+     "fontFamily": "guangda"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "4b7fe491b5cea35876716894f39f4abc822fcf8fa0fed5495d9fa3a25891b124.png": {
+    "sha256": "4b7fe491b5cea35876716894f39f4abc822fcf8fa0fed5495d9fa3a25891b124",
+    "contentType": "image/png",
+    "bytes": 120975
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

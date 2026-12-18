@@ -1,0 +1,111 @@
+{
+ "imagesId": "NCMtNprw",
+ "imageVersion": "3b171a6b67774b85a665be15ec39433e",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444969",
+  "menuKey": "locPageI5zvLf",
+  "title": "礼物已收到",
+  "titleEn": null,
+  "target": "NCMtNprw",
+  "hasRealSpec": true,
+  "imagesVersion": "3b171a6b67774b85a665be15ec39433e",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#eeeeee",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://14bcd9c11c9e3104397098b3cf5924d70059182a1f7efbcfbf7850599aa2fdb7.jpg",
+   "config": [
+    {
+     "id": "7O6RFdky",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 120,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "B6Re",
+      "placeholder": "",
+      "title": "jine1",
+      "type": "text",
+      "value": "5000",
+      "cssConfigLetterSpacing": 3.5,
+      "cssConfigFilter": 0.2
+     },
+     "openFrom": false,
+     "top": 540,
+     "left": 416,
+     "textAlign": "right",
+     "color": "#903f05",
+     "fontFamily": "OKx",
+     "fontWeight": "600",
+     "fieldStartTitle": "￥",
+     "fieldStartTitleCss": {
+      "textSize": 80,
+      "right": 4,
+      "top": 3
+     }
+    },
+    {
+     "id": "Mjo3NQNq",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 37,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "DYiS",
+      "placeholder": "",
+      "title": "内容",
+      "type": "text",
+      "value": "送你一张饭卡, 吃好喝好心情好",
+      "cssConfigLetterSpacing": 1.6
+     },
+     "openFrom": false,
+     "top": 914,
+     "left": 299,
+     "color": "#6f4630",
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "14bcd9c11c9e3104397098b3cf5924d70059182a1f7efbcfbf7850599aa2fdb7.jpg": {
+    "sha256": "14bcd9c11c9e3104397098b3cf5924d70059182a1f7efbcfbf7850599aa2fdb7",
+    "contentType": "image/jpeg",
+    "bytes": 114336
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

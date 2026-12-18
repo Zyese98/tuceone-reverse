@@ -1,0 +1,139 @@
+{
+ "imagesId": "o02T4XGi",
+ "imageVersion": "e1bd7a3db3d94e28a7c27f91804e0314",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446484",
+  "menuKey": "8c9d1b10",
+  "title": "充值成功",
+  "titleEn": null,
+  "target": "o02T4XGi",
+  "hasRealSpec": true,
+  "imagesVersion": "e1bd7a3db3d94e28a7c27f91804e0314",
+  "templateType": 1,
+  "sortOrder": 52,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://e7c76139cc3a9d58b0a050708b5ed7287f33019f36b3676935f4c1c4b455e8be.jpg",
+   "config": [
+    {
+     "id": "ki3YWZXX",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "iXwK",
+      "placeholder": "",
+      "title": "钱包名称",
+      "type": "text",
+      "value": "我的钱包",
+      "cssConfigLetterSpacing": 1.2
+     },
+     "openFrom": false,
+     "color": "#0c060a",
+     "textAlign": "right",
+     "top": 865,
+     "left": -37
+    },
+    {
+     "id": "nHHimuNU",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 51,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "TVUE",
+      "placeholder": "",
+      "title": "钱包编号",
+      "type": "random",
+      "value": "8811602834254010",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "16",
+      "randomFormat": [
+       16
+      ],
+      "cssConfigLetterSpacing": 0.4
+     },
+     "openFrom": false,
+     "color": "#070202",
+     "textAlign": "right",
+     "top": 991,
+     "left": -37
+    },
+    {
+     "id": "FAGekz6Z",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "i19e",
+      "placeholder": "",
+      "title": " 充值金额",
+      "type": "text",
+      "value": "1000.10",
+      "dataFormat": true,
+      "dataFormatConfigType": "moneyZhenYuan",
+      "cssConfigLetterSpacing": 0.9
+     },
+     "openFrom": false,
+     "color": "#070202",
+     "textAlign": "right",
+     "top": 1112,
+     "left": -37
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "e7c76139cc3a9d58b0a050708b5ed7287f33019f36b3676935f4c1c4b455e8be.jpg": {
+    "sha256": "e7c76139cc3a9d58b0a050708b5ed7287f33019f36b3676935f4c1c4b455e8be",
+    "contentType": "image/jpeg",
+    "bytes": 152737
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

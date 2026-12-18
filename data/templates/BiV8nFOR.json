@@ -1,0 +1,128 @@
+{
+ "imagesId": "BiV8nFOR",
+ "imageVersion": "c83470b43d7843028d41ba06599811ad",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "598177984284746092",
+  "menuKey": "locPagekOBC3h",
+  "title": "余额",
+  "titleEn": null,
+  "target": "BiV8nFOR",
+  "hasRealSpec": true,
+  "imagesVersion": "c83470b43d7843028d41ba06599811ad",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://6ee60f10ee5d96ed6a4ab3be57cbef8c8de6725f728f3d0d76b776eec008efc4.webp",
+   "config": [
+    {
+     "id": "HIvt5mVE",
+     "title": "1",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 90,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Qlo1",
+      "placeholder": "余额",
+      "title": "余额",
+      "type": "text",
+      "value": "$47,605.47"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "top": 428,
+     "left": 90,
+     "fontWeight": "600",
+     "fontFamily": "WC_AZ"
+    },
+    {
+     "id": "7fo2sEo6",
+     "title": "2",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 51,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "biKv",
+      "placeholder": "涨幅",
+      "title": "涨幅",
+      "type": "text",
+      "value": "+$47,494.1 (99.77%) today"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#0a6c1f",
+     "fontFamily": "WC_AZ",
+     "top": 549,
+     "left": 83
+    },
+    {
+     "id": "3TbkP1Vu",
+     "title": "3",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 60,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Mr3y",
+      "placeholder": "可交易",
+      "title": "可交易",
+      "type": "text",
+      "value": "$47,605.47"
+     },
+     "activate": "dev",
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 741,
+     "left": -86,
+     "fontFamily": "WC_AZ"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "6ee60f10ee5d96ed6a4ab3be57cbef8c8de6725f728f3d0d76b776eec008efc4.webp": {
+    "sha256": "6ee60f10ee5d96ed6a4ab3be57cbef8c8de6725f728f3d0d76b776eec008efc4",
+    "contentType": "image/webp",
+    "bytes": 353316
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

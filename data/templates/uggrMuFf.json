@@ -1,0 +1,199 @@
+{
+ "imagesId": "uggrMuFf",
+ "imageVersion": "7c192f9af4c04e42bd6c1646054485c5",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443717",
+  "menuKey": "locPage4t2FBZ",
+  "title": "交易详情",
+  "titleEn": null,
+  "target": "uggrMuFf",
+  "hasRealSpec": true,
+  "imagesVersion": "7c192f9af4c04e42bd6c1646054485c5",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://806d4ffada556d4ae99c8462327dcb0117fb8b8618fb816345fa518e85b4dbbf.png",
+   "config": [
+    {
+     "id": "DeS0HxsV",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 84,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "oHwd",
+      "placeholder": "",
+      "title": "类型",
+      "type": "text",
+      "value": "接口支付"
+     },
+     "openFrom": false,
+     "color": "#ffffff",
+     "top": 267,
+     "left": 23,
+     "fontFamily": "WC_IH"
+    },
+    {
+     "id": "Yw9vqQhj",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 90,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "PfKF",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "-1008",
+      "cssConfigLetterSpacing": 2.3
+     },
+     "openFrom": false,
+     "color": "#1cad82",
+     "textAlign": "right",
+     "top": 527,
+     "left": -66,
+     "fontFamily": "AlipayNumber",
+     "fontWeight": "600"
+    },
+    {
+     "id": "mqw82HCY",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ERkC",
+      "placeholder": "",
+      "title": "订单号",
+      "type": "random",
+      "value": "P_BET250106658VUCPTA",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'P_BET','date:YYMMDD',3,'VUCPTA',",
+      "randomFormat": [
+       "P_BET",
+       "date:YYMMDD",
+       3,
+       "VUCPTA",
+       null
+      ]
+     },
+     "openFrom": false,
+     "color": "#505050",
+     "top": 697,
+     "left": 232,
+     "fontFamily": "xitishuzi"
+    },
+    {
+     "id": "BefoplPe",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "yHMv",
+      "placeholder": "",
+      "title": "日期",
+      "type": "date",
+      "value": "2025-01-07T15:53:36.000Z",
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "top": 851,
+     "left": 187,
+     "color": "#5d5d5d",
+     "fontFamily": "xitishuzi"
+    },
+    {
+     "id": "y6eQx2jW",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "meVh",
+      "placeholder": "",
+      "title": "商品名称",
+      "type": "text",
+      "value": "商家名称：彩票之家"
+     },
+     "openFrom": false,
+     "color": "#515151",
+     "top": 1005,
+     "left": 70,
+     "fontFamily": "WC_IH"
+    }
+   ],
+   "topPosition": "absolute"
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "806d4ffada556d4ae99c8462327dcb0117fb8b8618fb816345fa518e85b4dbbf.png": {
+    "sha256": "806d4ffada556d4ae99c8462327dcb0117fb8b8618fb816345fa518e85b4dbbf",
+    "contentType": "image/png",
+    "bytes": 44376
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

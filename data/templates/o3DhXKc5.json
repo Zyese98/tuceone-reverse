@@ -1,0 +1,273 @@
+{
+ "imagesId": "o3DhXKc5",
+ "imageVersion": "22376bb266d74684bf831cdade378ada",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "610523407347357545",
+  "menuKey": "locPageLCMvm4",
+  "title": "收款详情",
+  "titleEn": null,
+  "target": "o3DhXKc5",
+  "hasRealSpec": true,
+  "imagesVersion": "22376bb266d74684bf831cdade378ada",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#000000",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://28d22abee39122e11e3493a7e0cffdf2542510f3f76aba953c175d4879cba473.webp",
+   "config": [
+    {
+     "id": "hZFsj1mm",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "HCVz",
+      "placeholder": "",
+      "title": "姓名",
+      "type": "text",
+      "value": "최경홍"
+     },
+     "openFrom": false,
+     "top": 210,
+     "left": 36
+    },
+    {
+     "id": "SAem6kSW",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 99,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "SqyK",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "+1"
+     },
+     "openFrom": false,
+     "top": 301,
+     "left": 35,
+     "fontWeight": "600",
+     "fieldEndTitle": "",
+     "fieldEndTitleCss": {},
+     "fieldEndImage": "tuce-asset://37852eefce1da587c67ba4399bf260212a5242cd0808c7e00c49228075dc395f.webp",
+     "fieldEndImageCss": {
+      "width": 90,
+      "top": -11,
+      "right": 9
+     }
+    },
+    {
+     "id": "CxqU8Fjw",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "mCnO",
+      "placeholder": "",
+      "title": "日期",
+      "type": "date",
+      "value": "2024-07-27T12:57:00.312Z",
+      "format": "YYYY.MM.DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 748,
+     "left": -35
+    },
+    {
+     "id": "6VkmIx5i",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "QG3w",
+      "placeholder": "",
+      "title": "交易类型",
+      "type": "text",
+      "value": "타행건별"
+     },
+     "openFrom": false,
+     "top": 910,
+     "textAlign": "right",
+     "left": -33
+    },
+    {
+     "id": "rpyHmTiF",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "kiwt",
+      "placeholder": "",
+      "title": "交易后余额",
+      "type": "text",
+      "value": "9,926 원"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 1073,
+     "left": -31
+    },
+    {
+     "id": "tgquKBWg",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "IRwC",
+      "placeholder": "",
+      "title": "客户姓名",
+      "type": "text",
+      "value": "최경홍"
+     },
+     "openFrom": false,
+     "top": 1233,
+     "textAlign": "right",
+     "left": -34
+    },
+    {
+     "id": "LhOXMHzj",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NJPI",
+      "placeholder": "",
+      "title": "手续费",
+      "type": "text",
+      "value": "0 원"
+     },
+     "openFrom": false,
+     "top": 1394,
+     "textAlign": "right",
+     "left": -30
+    },
+    {
+     "id": "mnCC89bw",
+     "title": 8,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "z1ih",
+      "placeholder": "",
+      "title": "开户银行",
+      "type": "text",
+      "value": "하나은행"
+     },
+     "openFrom": false,
+     "top": 1556,
+     "textAlign": "right",
+     "left": -32
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "28d22abee39122e11e3493a7e0cffdf2542510f3f76aba953c175d4879cba473.webp": {
+    "sha256": "28d22abee39122e11e3493a7e0cffdf2542510f3f76aba953c175d4879cba473",
+    "contentType": "image/webp",
+    "bytes": 68194
+   },
+   "37852eefce1da587c67ba4399bf260212a5242cd0808c7e00c49228075dc395f.webp": {
+    "sha256": "37852eefce1da587c67ba4399bf260212a5242cd0808c7e00c49228075dc395f",
+    "contentType": "image/webp",
+    "bytes": 3828
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "imagesId": "9Fcz0ILA",
+ "imageVersion": "b97c8eb953ba44e9ab6500cbcc7f658b",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445234",
+  "menuKey": "locPage5eih1T",
+  "title": "革命收款2",
+  "titleEn": null,
+  "target": "9Fcz0ILA",
+  "hasRealSpec": true,
+  "imagesVersion": "b97c8eb953ba44e9ab6500cbcc7f658b",
+  "templateType": 1,
+  "sortOrder": 14,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#000000",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#1d1d1f",
+   "bgImage": "tuce-asset://1f8fa679f94a3a74ba26332eb43069a26ff29f2f262fdec3ff4b6b43585fbb34.jpg",
+   "config": [
+    {
+     "id": "VnaM5GSG",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 104,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "gr9k",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "24"
+     },
+     "openFrom": false,
+     "top": 252,
+     "left": 194,
+     "color": "#f5f3f4",
+     "fontWeight": "600",
+     "fontFamily": "pingguocu"
+    },
+    {
+     "id": "l5yxZPRk",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 900,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 59,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "EZGm",
+      "placeholder": "",
+      "title": "名称",
+      "type": "text",
+      "value": "Kayleigh Collinson",
+      "cssConfigLetterSpacing": 0.8,
+      "typeUrl": ""
+     },
+     "openFrom": false,
+     "top": 391,
+     "color": "#7f9bda",
+     "fontFamily": "pingguofuhao",
+     "left": 54
+    },
+    {
+     "id": "dXFgbXDG",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NzJd",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "Moments ago"
+     },
+     "openFrom": false,
+     "top": 485,
+     "color": "#9f9d9f",
+     "left": 54,
+     "fontFamily": "pingguofuhao"
+    },
+    {
+     "id": "5lGXThhC",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 79,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "y6Qb",
+      "placeholder": "",
+      "title": "缩写",
+      "type": "text",
+      "value": "KC"
+     },
+     "openFrom": false,
+     "top": 292,
+     "textAlign": "center",
+     "left": 1054,
+     "color": "#ffe3df",
+     "fontFamily": "pingguofuhao"
+    },
+    {
+     "id": "56EHybm8",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "wn8K",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "text",
+      "value": "24"
+     },
+     "openFrom": false,
+     "top": 1740,
+     "textAlign": "right",
+     "color": "#749ff0",
+     "left": -106,
+     "fontFamily": "pingguofuhao",
+     "fieldStartImage": "tuce-asset://7e18e7c154762ae952da5c0ea139d782fdef9d550d83237f1fc66f129b71ae95.webp",
+     "fieldStartImageCss": {
+      "width": 105,
+      "right": 2
+     }
+    },
+    {
+     "id": "SZ3SHiaC",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NCek",
+      "placeholder": "",
+      "title": "已发送总额",
+      "type": "text",
+      "value": "10"
+     },
+     "openFrom": false,
+     "top": 1949,
+     "textAlign": "right",
+     "color": "#f8f6f7",
+     "left": -107,
+     "fontFamily": "pingguofuhao",
+     "fieldStartImage": "tuce-asset://5510a15b464f55cd11743630537a22cfd170e9bd6587edc57757311696c049c6.webp",
+     "fieldStartImageCss": {
+      "width": 27,
+      "top": 2
+     }
+    },
+    {
+     "id": "H45Tc5Ya",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "SIu3",
+      "placeholder": "",
+      "title": "总接收",
+      "type": "text",
+      "value": "54"
+     },
+     "openFrom": false,
+     "top": 2101,
+     "textAlign": "right",
+     "left": -107,
+     "color": "#f8f6f7",
+     "fontFamily": "pingguofuhao",
+     "fieldStartImage": "tuce-asset://5510a15b464f55cd11743630537a22cfd170e9bd6587edc57757311696c049c6.webp",
+     "fieldStartImageCss": {
+      "width": 27,
+      "top": 2
+     }
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "1f8fa679f94a3a74ba26332eb43069a26ff29f2f262fdec3ff4b6b43585fbb34.jpg": {
+    "sha256": "1f8fa679f94a3a74ba26332eb43069a26ff29f2f262fdec3ff4b6b43585fbb34",
+    "contentType": "image/jpeg",
+    "bytes": 123312
+   },
+   "5510a15b464f55cd11743630537a22cfd170e9bd6587edc57757311696c049c6.webp": {
+    "sha256": "5510a15b464f55cd11743630537a22cfd170e9bd6587edc57757311696c049c6",
+    "contentType": "image/webp",
+    "bytes": 2616
+   },
+   "7e18e7c154762ae952da5c0ea139d782fdef9d550d83237f1fc66f129b71ae95.webp": {
+    "sha256": "7e18e7c154762ae952da5c0ea139d782fdef9d550d83237f1fc66f129b71ae95",
+    "contentType": "image/webp",
+    "bytes": 8352
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

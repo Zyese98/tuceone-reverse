@@ -1,0 +1,69 @@
+{
+ "imagesId": "XRyeWzeS",
+ "imageVersion": "953e5c290ee641dd966d8e54d4da6fbc",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446759",
+  "menuKey": "locPageYxbNHM",
+  "title": "黑手机栏",
+  "titleEn": null,
+  "target": "XRyeWzeS",
+  "hasRealSpec": true,
+  "imagesVersion": "953e5c290ee641dd966d8e54d4da6fbc",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#080808",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "",
+   "config": [
+    {
+     "id": "C4CQZhOn",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "pXoq",
+      "placeholder": "",
+      "title": "上传图片",
+      "type": "file",
+      "value": "tuce-asset://b780f19eb836e5f2d8cbe06d4459615866d151724c1dd45eaa8f10e637e8e511.webp"
+     },
+     "openFrom": false,
+     "imageWidth": 1300
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "b780f19eb836e5f2d8cbe06d4459615866d151724c1dd45eaa8f10e637e8e511.webp": {
+    "sha256": "b780f19eb836e5f2d8cbe06d4459615866d151724c1dd45eaa8f10e637e8e511",
+    "contentType": "image/webp",
+    "bytes": 1060
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

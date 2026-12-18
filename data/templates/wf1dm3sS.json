@@ -1,0 +1,226 @@
+{
+ "imagesId": "wf1dm3sS",
+ "imageVersion": "f36a4af564fe43f280c9b5583dd87244",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "610523403744450400",
+  "menuKey": "locPageEBh7Zw",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "wf1dm3sS",
+  "hasRealSpec": true,
+  "imagesVersion": "f36a4af564fe43f280c9b5583dd87244",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#999999",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://f0f91dbb047ca8ce7e437a4fbf6d523422ad64e0faa59c2e81e1a41a37929eba.webp",
+   "config": [
+    {
+     "id": "Z2pWHIHw",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "9cya",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "5,000.0 ֏"
+     },
+     "openFrom": false,
+     "top": 290,
+     "left": 24
+    },
+    {
+     "id": "Lpzqi01y",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ne6W",
+      "placeholder": "",
+      "title": "借记账户",
+      "type": "text",
+      "value": "5501********8859"
+     },
+     "openFrom": false,
+     "top": 510,
+     "left": 23
+    },
+    {
+     "id": "6dw1lKNJ",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "aqTU",
+      "placeholder": "",
+      "title": "收款卡号",
+      "type": "text",
+      "value": "4318********6963"
+     },
+     "openFrom": false,
+     "top": 731,
+     "left": 22
+    },
+    {
+     "id": "Nw9S6JrV",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "qGhP",
+      "placeholder": "",
+      "title": "手续费",
+      "type": "text",
+      "value": "15.0 ֏"
+     },
+     "openFrom": false,
+     "top": 955,
+     "left": 22
+    },
+    {
+     "id": "4VnJhKtp",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "3i8v",
+      "placeholder": "",
+      "title": "收费账户",
+      "type": "text",
+      "value": "5501********8859"
+     },
+     "openFrom": false,
+     "top": 1174,
+     "left": 23
+    },
+    {
+     "id": "B2e0Sxf7",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "qwhu",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "16:03, 06 January"
+     },
+     "openFrom": false,
+     "top": 1396,
+     "left": 21
+    },
+    {
+     "id": "5YzLVoJD",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "yhi8",
+      "placeholder": "",
+      "title": "付款号",
+      "type": "text",
+      "value": "17"
+     },
+     "openFrom": false,
+     "top": 1839,
+     "left": 22
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "f0f91dbb047ca8ce7e437a4fbf6d523422ad64e0faa59c2e81e1a41a37929eba.webp": {
+    "sha256": "f0f91dbb047ca8ce7e437a4fbf6d523422ad64e0faa59c2e81e1a41a37929eba",
+    "contentType": "image/webp",
+    "bytes": 83662
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

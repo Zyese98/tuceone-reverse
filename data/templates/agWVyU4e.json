@@ -1,0 +1,175 @@
+{
+ "imagesId": "agWVyU4e",
+ "imageVersion": "d22ec018e5174d909a26875033f53869",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446670",
+  "menuKey": "locPage2Tomwk",
+  "title": "转账成功",
+  "titleEn": null,
+  "target": "agWVyU4e",
+  "hasRealSpec": true,
+  "imagesVersion": "d22ec018e5174d909a26875033f53869",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2718,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://aa5f2325e2919f01223471e73b01d2db48f27dd4e51c7235bb5c61a08ac288da.png",
+   "config": [
+    {
+     "id": "1chRFClP",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 149,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "z2RO",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "1000",
+      "dataFormat": true,
+      "dataFormatConfigType": "moneyZhen",
+      "cssConfigLetterSpacing": 3.1
+     },
+     "openFrom": false,
+     "color": "#040f2e",
+     "textAlign": "center",
+     "top": 726,
+     "left": 0,
+     "fieldStartTitle": "￥",
+     "fieldStartTitleCss": {
+      "textSize": 79,
+      "left": 3,
+      "top": 3
+     },
+     "fontFamily": "AlipayNumber"
+    },
+    {
+     "id": "Jq2W6Ebv",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 51,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "VCjr",
+      "placeholder": "",
+      "title": "收款人",
+      "type": "text",
+      "value": "用户753490 (*璐) 186****7534",
+      "cssConfigLetterSpacing": 0.8
+     },
+     "openFrom": false,
+     "color": "#162134",
+     "textAlign": "right",
+     "top": 1114,
+     "left": -85,
+     "fontFamily": "xiti2"
+    },
+    {
+     "id": "FSl4VQba",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "lB7K",
+      "placeholder": "",
+      "title": "付款方式",
+      "type": "text",
+      "value": "农业银行储蓄卡(1475)",
+      "cssConfigLetterSpacing": 2.3
+     },
+     "openFrom": false,
+     "color": "#162134",
+     "textAlign": "right",
+     "top": 1240,
+     "left": -85,
+     "fontFamily": "xiti2"
+    },
+    {
+     "id": "4xkLeXea",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "SPsM",
+      "placeholder": "",
+      "title": "上传广告",
+      "type": "file",
+      "value": "tuce-asset://c7ab3c57792c4d297e57d230ce0288f1873c01ad8f5e5fd03a191e5eeec2da5f.webp"
+     },
+     "openFrom": false,
+     "top": 1410,
+     "left": 55,
+     "imageWidth": 1194
+    }
+   ],
+   "topPosition": "absolute"
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "aa5f2325e2919f01223471e73b01d2db48f27dd4e51c7235bb5c61a08ac288da.png": {
+    "sha256": "aa5f2325e2919f01223471e73b01d2db48f27dd4e51c7235bb5c61a08ac288da",
+    "contentType": "image/png",
+    "bytes": 285120
+   },
+   "c7ab3c57792c4d297e57d230ce0288f1873c01ad8f5e5fd03a191e5eeec2da5f.webp": {
+    "sha256": "c7ab3c57792c4d297e57d230ce0288f1873c01ad8f5e5fd03a191e5eeec2da5f",
+    "contentType": "image/webp",
+    "bytes": 147226
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

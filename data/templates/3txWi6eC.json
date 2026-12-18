@@ -1,0 +1,86 @@
+{
+ "imagesId": "3txWi6eC",
+ "imageVersion": "fda474128c014782b905e3b4c518f9c1",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447730",
+  "menuKey": "locPageTXzbpC",
+  "title": "模板1",
+  "titleEn": null,
+  "target": "3txWi6eC",
+  "hasRealSpec": true,
+  "imagesVersion": "fda474128c014782b905e3b4c518f9c1",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2645,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://0a09f2096168575dfe0746a1ab4dd01092075b4d1f21fcb3a4d45576b8d56294.png",
+   "config": [
+    {
+     "id": "nbVgHNUl",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 120,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "pBju",
+      "placeholder": "",
+      "title": "价格",
+      "type": "text",
+      "value": "0.293",
+      "cssConfigLetterSpacing": 1.9
+     },
+     "openFrom": false,
+     "color": "#61b4f6",
+     "textAlign": "center",
+     "top": 382,
+     "left": 22,
+     "fieldStartTitle": "MAX 價格",
+     "fieldStartTitleCss": {
+      "textSize": 46,
+      "left": null,
+      "right": 12,
+      "top": -26
+     },
+     "fieldEndTitle": "USDT",
+     "fieldEndTitleCss": {
+      "textSize": 59,
+      "left": 12
+     },
+     "fontFamily": "pingguofuhao"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "0a09f2096168575dfe0746a1ab4dd01092075b4d1f21fcb3a4d45576b8d56294.png": {
+    "sha256": "0a09f2096168575dfe0746a1ab4dd01092075b4d1f21fcb3a4d45576b8d56294",
+    "contentType": "image/png",
+    "bytes": 174671
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

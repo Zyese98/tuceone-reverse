@@ -1,0 +1,134 @@
+{
+ "imagesId": "6904RLsk",
+ "imageVersion": "99321eb1e38041c787931e8bc7b81c7e",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "613615767463661755",
+  "menuKey": "locPageS5O4Aw",
+  "title": "最新余额1",
+  "titleEn": null,
+  "target": "6904RLsk",
+  "hasRealSpec": true,
+  "imagesVersion": "99321eb1e38041c787931e8bc7b81c7e",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#232436",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://3c084254dfbedb697e81909961e5500f639e4edd928437e91863c8e58c96fe7e.png",
+   "config": [
+    {
+     "id": "AxRnFoPW",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "P2Qh",
+      "placeholder": "",
+      "title": "图标",
+      "type": "file",
+      "value": "tuce-asset://8f2e8cabfa2fec4972a1e27e7a3961222c9c831b71b46588ad246cde1837f2fd.webp"
+     },
+     "openFrom": false,
+     "top": -26,
+     "left": 28,
+     "imageBorderRadius": 999,
+     "imageWidth": 160,
+     "imageHeight": 165
+    },
+    {
+     "id": "WqpNDOlp",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 135,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "b1R9",
+      "placeholder": "",
+      "title": "总余额",
+      "type": "text",
+      "value": "$1,007.31"
+     },
+     "openFrom": false,
+     "top": 271,
+     "color": "#ffffff",
+     "left": 22
+    },
+    {
+     "id": "hIySYLSZ",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "a6cG",
+      "placeholder": "",
+      "title": "USD余额",
+      "type": "text",
+      "value": "1,007.31"
+     },
+     "openFrom": false,
+     "top": 914,
+     "textAlign": "right",
+     "left": -19,
+     "color": "#333333",
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "3c084254dfbedb697e81909961e5500f639e4edd928437e91863c8e58c96fe7e.png": {
+    "sha256": "3c084254dfbedb697e81909961e5500f639e4edd928437e91863c8e58c96fe7e",
+    "contentType": "image/png",
+    "bytes": 133765
+   },
+   "8f2e8cabfa2fec4972a1e27e7a3961222c9c831b71b46588ad246cde1837f2fd.webp": {
+    "sha256": "8f2e8cabfa2fec4972a1e27e7a3961222c9c831b71b46588ad246cde1837f2fd",
+    "contentType": "image/webp",
+    "bytes": 11510
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

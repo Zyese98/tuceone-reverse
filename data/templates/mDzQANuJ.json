@@ -1,0 +1,71 @@
+{
+ "imagesId": "mDzQANuJ",
+ "imageVersion": "422ea4fb806e4775a48e3ab58cc9a5c4",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446639",
+  "menuKey": "locPagexKeXQ4",
+  "title": "兑换成功",
+  "titleEn": null,
+  "target": "mDzQANuJ",
+  "hasRealSpec": true,
+  "imagesVersion": "422ea4fb806e4775a48e3ab58cc9a5c4",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#f2f2f3",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2667,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://8e6a36381dd91ec40d8f5d182da7e7115e6476b403fa565f56a2fb5814b90f0f.jpg",
+   "config": [
+    {
+     "id": "XzBKGAs4",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 41,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "htPh",
+      "placeholder": "",
+      "title": "兑换金额",
+      "type": "text",
+      "value": "1000"
+     },
+     "openFrom": false,
+     "color": "#eeedec",
+     "top": 342,
+     "left": 327
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "8e6a36381dd91ec40d8f5d182da7e7115e6476b403fa565f56a2fb5814b90f0f.jpg": {
+    "sha256": "8e6a36381dd91ec40d8f5d182da7e7115e6476b403fa565f56a2fb5814b90f0f",
+    "contentType": "image/jpeg",
+    "bytes": 165606
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

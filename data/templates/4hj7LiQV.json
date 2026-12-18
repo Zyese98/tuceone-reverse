@@ -1,0 +1,441 @@
+{
+ "imagesId": "4hj7LiQV",
+ "imageVersion": "4781e308bcd5403bbe28ff2fcd4f7edf",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445219",
+  "menuKey": "locPage3PgAkz",
+  "title": "认证明细",
+  "titleEn": null,
+  "target": "4hj7LiQV",
+  "hasRealSpec": true,
+  "imagesVersion": "4781e308bcd5403bbe28ff2fcd4f7edf",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://8e605b9cdd90a21f143908c3ac10a521440da414236f20619d4811439ba46eb4.png",
+   "config": [
+    {
+     "id": "a2oX0Z2q",
+     "title": 12,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 63,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "WhWw",
+      "placeholder": "",
+      "title": "线路",
+      "type": "text",
+      "value": "利洁时路线一"
+     },
+     "openFrom": false,
+     "top": 51,
+     "textAlign": "center",
+     "color": "#060204",
+     "left": -1
+    },
+    {
+     "id": "ssfgMlGC",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 63,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ny6e",
+      "placeholder": "",
+      "title": "认证内容",
+      "type": "text",
+      "value": "保密认证"
+     },
+     "openFrom": false,
+     "top": 412,
+     "textAlign": "center",
+     "color": "#dd84a4",
+     "left": -1
+    },
+    {
+     "id": "8wOf98sp",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "hcc5",
+      "placeholder": "",
+      "title": "状态",
+      "type": "radio",
+      "value": "tuce-asset://6162e88850ef26d885f47de17a468d35d78e81557f04ec7612b5a3647b077460.png",
+      "itme": [
+       {
+        "title": "待公布",
+        "value": "tuce-asset://62d0b2bca95395e35afc40ca61ce45e53eec58039dc91ffa442d03093b32b162.webp"
+       },
+       {
+        "title": "认证失败",
+        "value": "tuce-asset://c40267888da50ca3f786eefe45101f001b1504c736832d09b2276a80d7e4baf8.webp"
+       },
+       {
+        "title": "认证成功",
+        "value": "tuce-asset://6162e88850ef26d885f47de17a468d35d78e81557f04ec7612b5a3647b077460.png"
+       }
+      ]
+     },
+     "openFrom": false,
+     "top": 593,
+     "textAlign": "center",
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "left": 13,
+     "imageWidth": 775
+    },
+    {
+     "id": "e9VSnDUc",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ijz7",
+      "placeholder": "",
+      "title": "订单号码",
+      "type": "random",
+      "value": "1449",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "4",
+      "randomFormat": [
+       4
+      ]
+     },
+     "openFrom": false,
+     "top": 984,
+     "textAlign": "right",
+     "left": -69,
+     "color": "#fff7fa"
+    },
+    {
+     "id": "T4SVy9ok",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "QPmW",
+      "placeholder": "",
+      "title": "期号",
+      "type": "random",
+      "value": "202507030008",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": ",'date:YYYYMMDD000',1",
+      "randomFormat": [
+       null,
+       "date:YYYYMMDD000",
+       1
+      ]
+     },
+     "openFrom": false,
+     "top": 1141,
+     "textAlign": "right",
+     "color": "#fefdfc",
+     "left": -69
+    },
+    {
+     "id": "apraI2ni",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 56,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "VMKq",
+      "placeholder": "",
+      "title": "认证内容",
+      "type": "text",
+      "value": "自慰棒"
+     },
+     "openFrom": false,
+     "top": 1298,
+     "textAlign": "right",
+     "left": -70,
+     "color": "#fefdfc"
+    },
+    {
+     "id": "5rgKh9LV",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "4WAm",
+      "placeholder": "",
+      "title": "认证积分",
+      "type": "text",
+      "value": "1"
+     },
+     "openFrom": false,
+     "top": 1455,
+     "textAlign": "right",
+     "left": -69,
+     "color": "#fbfefd"
+    },
+    {
+     "id": "sZsIl1Q9",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NkN6",
+      "placeholder": "",
+      "title": "已获积分",
+      "type": "text",
+      "value": "2"
+     },
+     "openFrom": false,
+     "top": 1612,
+     "textAlign": "right",
+     "left": -69,
+     "color": "#ff0000",
+     "fontFamily": "WC_IH"
+    },
+    {
+     "id": "du1Fd5LK",
+     "title": "颜色8",
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Rx7L",
+      "placeholder": "",
+      "title": "积分颜色",
+      "type": "radio",
+      "value": "#1bf522",
+      "itme": [
+       {
+        "title": "绿色",
+        "value": "#1bf522"
+       },
+       {
+        "title": "白色",
+        "value": "#fffdfe"
+       }
+      ]
+     },
+     "openFrom": false,
+     "top": 15,
+     "fieldShow": "none",
+     "fieldShowType": "color",
+     "pidsSet": "sZsIl1Q9"
+    },
+    {
+     "id": "AIZ1RiQA",
+     "title": 9,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ITIK",
+      "placeholder": "",
+      "title": "认证时间",
+      "type": "date",
+      "value": "2025-07-03T05:34:55.000Z",
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "top": 1769,
+     "textAlign": "right",
+     "left": -69,
+     "color": "#fffcfd"
+    },
+    {
+     "id": "kcd6CTkI",
+     "title": 10,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "7yUS",
+      "placeholder": "",
+      "title": "公布时间",
+      "type": "date",
+      "value": "2025-07-03T05:35:36.000Z",
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "top": 1927,
+     "textAlign": "right",
+     "left": -70,
+     "color": "#fffcfd"
+    },
+    {
+     "id": "4qG9zIiG",
+     "title": 11,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 16,
+     "width": null,
+     "paddingRight": 18,
+     "paddingBottom": 5,
+     "paddingTop": 10,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "yi9I",
+      "placeholder": "",
+      "title": "消息数",
+      "type": "text",
+      "value": "99+"
+     },
+     "openFrom": true,
+     "top": 2389,
+     "left": 183,
+     "color": "#fefefe",
+     "fontFamily": "WC_IH",
+     "backgroundColor": "#fc3937",
+     "borderRadius": 999
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "6162e88850ef26d885f47de17a468d35d78e81557f04ec7612b5a3647b077460.png": {
+    "sha256": "6162e88850ef26d885f47de17a468d35d78e81557f04ec7612b5a3647b077460",
+    "contentType": "image/png",
+    "bytes": 18546
+   },
+   "62d0b2bca95395e35afc40ca61ce45e53eec58039dc91ffa442d03093b32b162.webp": {
+    "sha256": "62d0b2bca95395e35afc40ca61ce45e53eec58039dc91ffa442d03093b32b162",
+    "contentType": "image/webp",
+    "bytes": 7244
+   },
+   "8e605b9cdd90a21f143908c3ac10a521440da414236f20619d4811439ba46eb4.png": {
+    "sha256": "8e605b9cdd90a21f143908c3ac10a521440da414236f20619d4811439ba46eb4",
+    "contentType": "image/png",
+    "bytes": 368993
+   },
+   "c40267888da50ca3f786eefe45101f001b1504c736832d09b2276a80d7e4baf8.webp": {
+    "sha256": "c40267888da50ca3f786eefe45101f001b1504c736832d09b2276a80d7e4baf8",
+    "contentType": "image/webp",
+    "bytes": 15936
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

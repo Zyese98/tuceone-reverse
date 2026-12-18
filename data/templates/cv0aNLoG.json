@@ -1,0 +1,212 @@
+{
+ "imagesId": "cv0aNLoG",
+ "imageVersion": "63a0cd521be744a3a544618f2c2e8eb1",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "602282589062959599",
+  "menuKey": "locPageTTfCWP",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "cv0aNLoG",
+  "hasRealSpec": true,
+  "imagesVersion": "63a0cd521be744a3a544618f2c2e8eb1",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2820,
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://f3c7c9d0ece731a36e01b29788406b600290467c59e002cf3dbc1bed69daaf6f.webp",
+   "config": [
+    {
+     "id": "QeikwDR4",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 70,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "hcBJ",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "67",
+      "dataFormat": true,
+      "dataFormatConfigType": "money"
+     },
+     "openFrom": false,
+     "top": 893,
+     "left": 22,
+     "color": "#2f363c",
+     "fontWeight": "600",
+     "fieldEndImage": "tuce-asset://975b988803223d5104d545aed4d59c0716be1b28375a670f85a63d3447d1528d.webp",
+     "fieldEndImageCss": {
+      "width": 335,
+      "left": 4,
+      "top": 1
+     }
+    },
+    {
+     "id": "BpFTtZss",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "55OE",
+      "placeholder": "",
+      "title": "to",
+      "type": "random",
+      "value": "65 86234439",
+      "cssConfigLetterSpacing": 1.5,
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'65 ',8",
+      "randomFormat": [
+       "65 ",
+       8
+      ]
+     },
+     "openFrom": false,
+     "top": 1145,
+     "color": "#58595d",
+     "left": 21,
+     "fontWeight": "600",
+     "fieldStartTitle": "+",
+     "fieldStartTitleCss": {
+      "left": 0,
+      "right": 2
+     }
+    },
+    {
+     "id": "1kAtXasL",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "mCsq",
+      "placeholder": "",
+      "title": "姓名",
+      "type": "text",
+      "value": "Khairul Faiq Bin"
+     },
+     "openFrom": false,
+     "top": 1221,
+     "color": "#78797b",
+     "left": 17
+    },
+    {
+     "id": "0N5Vo7pe",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "i7dO",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2025-08-18T15:02:28.509Z",
+      "format": "D MMM YYYY",
+      "typeDate": "type8"
+     },
+     "openFrom": false,
+     "top": 1418,
+     "color": "#585b62",
+     "left": 19,
+     "fontWeight": "600"
+    },
+    {
+     "id": "p7scYnwX",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "7u4o",
+      "placeholder": "",
+      "title": "ID",
+      "type": "text",
+      "value": "2311010114445983"
+     },
+     "openFrom": false,
+     "top": 2220,
+     "color": "#5e5e60",
+     "left": 372,
+     "fontFamily": "arrow",
+     "fontWeight": "400"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "975b988803223d5104d545aed4d59c0716be1b28375a670f85a63d3447d1528d.webp": {
+    "sha256": "975b988803223d5104d545aed4d59c0716be1b28375a670f85a63d3447d1528d",
+    "contentType": "image/webp",
+    "bytes": 19502
+   },
+   "f3c7c9d0ece731a36e01b29788406b600290467c59e002cf3dbc1bed69daaf6f.webp": {
+    "sha256": "f3c7c9d0ece731a36e01b29788406b600290467c59e002cf3dbc1bed69daaf6f",
+    "contentType": "image/webp",
+    "bytes": 232520
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

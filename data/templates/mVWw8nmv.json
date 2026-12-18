@@ -1,0 +1,338 @@
+{
+ "imagesId": "mVWw8nmv",
+ "imageVersion": "d36451e17d5b46398396068e721d0077",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444730",
+  "menuKey": "locPageo2zPag",
+  "title": "选择页面",
+  "titleEn": null,
+  "target": "mVWw8nmv",
+  "hasRealSpec": true,
+  "imagesVersion": "d36451e17d5b46398396068e721d0077",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#527f9e",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2911,
+   "backgroundColor": "",
+   "bgImage": "",
+   "config": [
+    {
+     "id": "GckdUkJC",
+     "title": "头部1",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "fieldStartImage": "tuce-asset://c9086a9c2a2218980f7228498ce4d4d537bf2da7791f13db3725c22a5f301777.webp",
+     "fieldStartImageCss": {
+      "width": 1300,
+      "height": 186
+     },
+     "width": 1300,
+     "height": 186,
+     "backgroundColor": ""
+    },
+    {
+     "id": "xzMt5Tpr",
+     "title": "背景",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "fieldStartImage": "tuce-asset://4ab34bc73cad0e273521a36a20e187968f1b43bc839997deff728fdf2b47246b.jpg",
+     "fieldStartImageCss": {
+      "width": 1300
+     },
+     "width": 1300,
+     "height": 2414,
+     "top": 0
+    },
+    {
+     "id": "pL6IpqXq",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 72,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "7zNQ",
+      "placeholder": "",
+      "title": "认证单号",
+      "type": "random",
+      "value": "202504300347",
+      "cssConfigLetterSpacing": -20,
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": ",'date:YYYYMMDD',4",
+      "randomFormat": [
+       null,
+       "date:YYYYMMDD",
+       4
+      ]
+     },
+     "openFrom": false,
+     "top": 284,
+     "textAlign": "center",
+     "color": "#fbfdfc",
+     "fontWeight": "600",
+     "left": 2
+    },
+    {
+     "id": "TiDtEpUj",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 58,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "kuZh",
+      "placeholder": "",
+      "title": "认证类型",
+      "type": "text",
+      "value": "车费认证",
+      "cssConfigLetterSpacing": 2.9
+     },
+     "openFrom": false,
+     "top": 978,
+     "textAlign": "center",
+     "color": "#232321",
+     "fontWeight": "600",
+     "left": -25
+    },
+    {
+     "id": "VUwy4Ltf",
+     "title": "遮挡8",
+     "type": "cred",
+     "position": "fixed",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 3,
+     "borderRadius": 30,
+     "openFrom": false,
+     "top": 1471,
+     "textAlign": "center",
+     "fieldStartImage": "tuce-asset://fa01e042e6dc59f39bd28a6b0b51a31f64ed6c16dbe363e015a2292bb0f3b4d9.webp",
+     "fieldStartImageCss": {},
+     "marginTop": -331,
+     "marginLeft": 557
+    },
+    {
+     "id": "Q5GbuqkJ",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 59,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fEmM",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "00:01:27",
+      "cssConfigLetterSpacing": 4.2
+     },
+     "openFrom": false,
+     "top": 1194,
+     "textAlign": "center",
+     "color": "#21101a",
+     "left": 407,
+     "fontWeight": "600"
+    },
+    {
+     "id": "CNM2QxIr",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "uhT7",
+      "placeholder": "",
+      "title": "积分",
+      "type": "text",
+      "value": "1,200"
+     },
+     "openFrom": false,
+     "top": 2506,
+     "color": "#b2b3b3",
+     "left": 1074,
+     "fontWeight": "600",
+     "fieldEndImage": "tuce-asset://cfcaa99dd25df1e9e69343cc40e3ed1fe25be6ddfbc45b07ae03e1dd56689c4d.webp",
+     "fieldEndImageCss": {
+      "width": 64,
+      "left": 14,
+      "top": 3
+     }
+    },
+    {
+     "id": "jYmt2YpK",
+     "title": 8,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 3,
+     "fieldConfig": {
+      "field": "b2dT",
+      "placeholder": "",
+      "title": "通知",
+      "type": "text",
+      "value": "Elaine 协议认证 成功",
+      "cssConfigFilter": 0.2,
+      "cssConfigLetterSpacing": -0.6
+     },
+     "openFrom": false,
+     "top": 2702,
+     "color": "#fffeff",
+     "fontWeight": "600",
+     "left": 210,
+     "fontFamily": "Microsoft JhengHei UI"
+    },
+    {
+     "id": "562saj1j",
+     "title": 9,
+     "type": "cred",
+     "position": "fixed",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "top": 2581,
+     "fieldStartImage": "tuce-asset://ed3220be2510bc8a4e2133e5cb7397669d671d07b923ed44bbe8f505fdc999fd.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     },
+     "marginTop": 197
+    },
+    {
+     "id": "oRTS38dY",
+     "title": "底部10",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": true,
+     "fieldStartImage": "tuce-asset://a2fe32fab053b2b1145bbd558f51fd1a3079eee27be74342c75be544236353c3.jpg",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "4ab34bc73cad0e273521a36a20e187968f1b43bc839997deff728fdf2b47246b.jpg": {
+    "sha256": "4ab34bc73cad0e273521a36a20e187968f1b43bc839997deff728fdf2b47246b",
+    "contentType": "image/jpeg",
+    "bytes": 134330
+   },
+   "a2fe32fab053b2b1145bbd558f51fd1a3079eee27be74342c75be544236353c3.jpg": {
+    "sha256": "a2fe32fab053b2b1145bbd558f51fd1a3079eee27be74342c75be544236353c3",
+    "contentType": "image/jpeg",
+    "bytes": 35304
+   },
+   "c9086a9c2a2218980f7228498ce4d4d537bf2da7791f13db3725c22a5f301777.webp": {
+    "sha256": "c9086a9c2a2218980f7228498ce4d4d537bf2da7791f13db3725c22a5f301777",
+    "contentType": "image/webp",
+    "bytes": 43148
+   },
+   "cfcaa99dd25df1e9e69343cc40e3ed1fe25be6ddfbc45b07ae03e1dd56689c4d.webp": {
+    "sha256": "cfcaa99dd25df1e9e69343cc40e3ed1fe25be6ddfbc45b07ae03e1dd56689c4d",
+    "contentType": "image/webp",
+    "bytes": 2316
+   },
+   "ed3220be2510bc8a4e2133e5cb7397669d671d07b923ed44bbe8f505fdc999fd.webp": {
+    "sha256": "ed3220be2510bc8a4e2133e5cb7397669d671d07b923ed44bbe8f505fdc999fd",
+    "contentType": "image/webp",
+    "bytes": 18246
+   },
+   "fa01e042e6dc59f39bd28a6b0b51a31f64ed6c16dbe363e015a2292bb0f3b4d9.webp": {
+    "sha256": "fa01e042e6dc59f39bd28a6b0b51a31f64ed6c16dbe363e015a2292bb0f3b4d9",
+    "contentType": "image/webp",
+    "bytes": 10400
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "imagesId": "dBLQYGMU",
+ "imageVersion": "39e08febe91344c7b569f498c68bf34f",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447040__253_0",
+  "menuKey": "locPagePjiKLV",
+  "title": "N26-付款",
+  "titleEn": null,
+  "target": "dBLQYGMU",
+  "hasRealSpec": true,
+  "imagesVersion": "39e08febe91344c7b569f498c68bf34f",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#9baea8",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2631,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://2e236367184764a1d03ea8c1eda47fcc9a01c9b00fecc0278b5d186c91704bab.jpg",
+   "config": [
+    {
+     "id": "C62U9i5B",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 90,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "9ScV",
+      "placeholder": "",
+      "title": "名称",
+      "type": "text",
+      "value": "MAROS SINAK",
+      "cssConfigLetterSpacing": 3.7
+     },
+     "openFrom": false,
+     "top": 339,
+     "color": "",
+     "left": 55,
+     "fontFamily": "pf",
+     "fontWeight": "600"
+    },
+    {
+     "id": "yfWnntIF",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 128,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "SU0I",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "-100,00",
+      "cssConfigLetterSpacing": 9.9
+     },
+     "openFrom": false,
+     "color": "",
+     "top": 520,
+     "left": 55,
+     "fontFamily": "pf",
+     "fontWeight": "600",
+     "fieldEndImage": "tuce-asset://10dfa371727ae39c678a31f8265180efc1ccfc1c1e974822638f1e95c3856505.webp",
+     "fieldEndImageCss": {
+      "width": 86,
+      "left": 23,
+      "top": -13
+     }
+    },
+    {
+     "id": "BVoGQ59g",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 56,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BWyk",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "Thursday, 22 January 2026, 08.48",
+      "cssConfigLetterSpacing": 1.6
+     },
+     "openFrom": false,
+     "color": "#605f5c",
+     "top": 709,
+     "left": 54,
+     "fontFamily": "pf"
+    },
+    {
+     "id": "EdSgJr7v",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 65,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "3ZDh",
+      "placeholder": "",
+      "title": "类别",
+      "type": "text",
+      "value": "Family & Friends",
+      "cssConfigLetterSpacing": 2.6
+     },
+     "openFrom": false,
+     "color": "",
+     "top": 1650,
+     "left": 292,
+     "fontFamily": "pf"
+    },
+    {
+     "id": "DUKkCO4c",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 67,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "6YN7",
+      "placeholder": "",
+      "title": "来",
+      "type": "text",
+      "value": "Main Account",
+      "cssConfigLetterSpacing": 1.8
+     },
+     "openFrom": false,
+     "color": "",
+     "top": 1928,
+     "left": 292,
+     "fontFamily": "pf"
+    },
+    {
+     "id": "UHYhV5sJ",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 67,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "rsRE",
+      "placeholder": "",
+      "title": "交易类型",
+      "type": "text",
+      "value": "Instant bank transfer",
+      "cssConfigLetterSpacing": 2
+     },
+     "openFrom": false,
+     "color": "",
+     "top": 2208,
+     "left": 292,
+     "fontFamily": "pf"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "10dfa371727ae39c678a31f8265180efc1ccfc1c1e974822638f1e95c3856505.webp": {
+    "sha256": "10dfa371727ae39c678a31f8265180efc1ccfc1c1e974822638f1e95c3856505",
+    "contentType": "image/webp",
+    "bytes": 4260
+   },
+   "2e236367184764a1d03ea8c1eda47fcc9a01c9b00fecc0278b5d186c91704bab.jpg": {
+    "sha256": "2e236367184764a1d03ea8c1eda47fcc9a01c9b00fecc0278b5d186c91704bab",
+    "contentType": "image/jpeg",
+    "bytes": 176620
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

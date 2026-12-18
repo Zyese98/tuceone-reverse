@@ -1,0 +1,256 @@
+{
+ "imagesId": "e8ZGpYG2",
+ "imageVersion": "5fe4a448058942718bdcb7a01ae185de",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443915",
+  "menuKey": "locPagedEBLrO",
+  "title": "到账1",
+  "titleEn": null,
+  "target": "e8ZGpYG2",
+  "hasRealSpec": true,
+  "imagesVersion": "5fe4a448058942718bdcb7a01ae185de",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#010202",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2773,
+   "backgroundColor": "#e17a7a",
+   "bgImage": "tuce-asset://6b1c4bc5d9722b4141ac38f0381b5fa174de8c338b16783d6ca7f0daefc23825.png",
+   "config": [
+    {
+     "id": "v9tppq5A",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 66,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "RHdh",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": " 1 350,90",
+      "cssConfigLetterSpacing": 1
+     },
+     "openFrom": false,
+     "color": "#ffffff",
+     "top": 1156,
+     "textAlign": "center",
+     "fontFamily": "guangda",
+     "fontWeight": "600",
+     "left": -4,
+     "fieldStartTitle": "+",
+     "fieldStartTitleCss": {
+      "textSize": 60,
+      "left": 0,
+      "right": 2
+     },
+     "fieldEndImage": "tuce-asset://0da259c016b7547182a8d9dcf7d58835c827dcae49d3c132a85cd9da9a32efac.png",
+     "fieldEndImageCss": {
+      "width": 45,
+      "left": 15,
+      "top": -5
+     }
+    },
+    {
+     "id": "c7dVYeVp",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 500,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "d4MJ",
+      "placeholder": "",
+      "title": "银行",
+      "type": "text",
+      "value": "CASH IN OПTИMA БAHK",
+      "cssConfigLetterSpacing": -20,
+      "cssConfiglineHeight": 61.8
+     },
+     "openFrom": false,
+     "top": 1431,
+     "textAlign": "right",
+     "color": "#fcfcfd",
+     "left": 723,
+     "fontFamily": "guangda"
+    },
+    {
+     "id": "vcN0untI",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Jjai",
+      "placeholder": "",
+      "title": "收款姓名",
+      "type": "text",
+      "value": "Кызы Ж."
+     },
+     "openFrom": false,
+     "top": 1582,
+     "textAlign": "right",
+     "left": -75,
+     "color": "#fdfefd",
+     "fontFamily": "guangda"
+    },
+    {
+     "id": "MPXD0w1H",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xDug",
+      "placeholder": "",
+      "title": "账户",
+      "type": "random",
+      "value": "1030111500009765",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "16",
+      "randomFormat": [
+       16
+      ],
+      "cssConfigLetterSpacing": 1.6
+     },
+     "openFrom": false,
+     "top": 1674,
+     "textAlign": "right",
+     "color": "#ffffff",
+     "fontFamily": "guangda",
+     "left": -74
+    },
+    {
+     "id": "eiGUFXQa",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "bT7h",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2025-01-13T14:25:20.943Z",
+      "format": "DD.MM.YYYY, HH:mm"
+     },
+     "openFrom": false,
+     "top": 1760,
+     "textAlign": "right",
+     "color": "#fdfdfd",
+     "fontFamily": "guangda",
+     "left": -75
+    },
+    {
+     "id": "nXSqdFnD",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ivTn",
+      "placeholder": "",
+      "title": "交易编号",
+      "type": "random",
+      "value": "P1228070607421",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'P','date:MMDD',9",
+      "randomFormat": [
+       "P",
+       "date:MMDD",
+       9
+      ],
+      "cssConfigLetterSpacing": 1.4
+     },
+     "openFrom": false,
+     "top": 1852,
+     "textAlign": "right",
+     "color": "#ffffff",
+     "left": -76,
+     "fontFamily": "guangda"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "0da259c016b7547182a8d9dcf7d58835c827dcae49d3c132a85cd9da9a32efac.png": {
+    "sha256": "0da259c016b7547182a8d9dcf7d58835c827dcae49d3c132a85cd9da9a32efac",
+    "contentType": "image/png",
+    "bytes": 5148
+   },
+   "6b1c4bc5d9722b4141ac38f0381b5fa174de8c338b16783d6ca7f0daefc23825.png": {
+    "sha256": "6b1c4bc5d9722b4141ac38f0381b5fa174de8c338b16783d6ca7f0daefc23825",
+    "contentType": "image/png",
+    "bytes": 122057
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

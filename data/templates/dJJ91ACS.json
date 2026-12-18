@@ -1,0 +1,181 @@
+{
+ "imagesId": "dJJ91ACS",
+ "imageVersion": "762d202f0f6f4e5781c7b79c38b843cb",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "613615935667835423",
+  "menuKey": "locPageemFdfw",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "dJJ91ACS",
+  "hasRealSpec": true,
+  "imagesVersion": "762d202f0f6f4e5781c7b79c38b843cb",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://60a7d1bd38d26d7f7a25c51959254cb9f3e9e2a9c11a180976b1ff93f91beed3.webp",
+   "config": [
+    {
+     "id": "kdMsMLiY",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 41,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "bJrb",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "4/27/2023 7:13:01 PM"
+     },
+     "openFrom": false,
+     "color": "#868686",
+     "top": 453,
+     "left": 254
+    },
+    {
+     "id": "PhOUeVYa",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "EpJH",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "-20 JOD"
+     },
+     "openFrom": false,
+     "top": 678,
+     "textAlign": "right",
+     "color": "#c05569",
+     "left": -36
+    },
+    {
+     "id": "LKmfCFr8",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "lwre",
+      "placeholder": "",
+      "title": "ID",
+      "type": "text",
+      "value": "3921831769876"
+     },
+     "openFrom": false,
+     "top": 852,
+     "textAlign": "right",
+     "left": -22,
+     "fontFamily": "ny2"
+    },
+    {
+     "id": "H1vCaAQB",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NyMo",
+      "placeholder": "",
+      "title": "Party",
+      "type": "text",
+      "value": "JABAL11"
+     },
+     "openFrom": false,
+     "top": 1038,
+     "textAlign": "right",
+     "left": -20
+    },
+    {
+     "id": "dSZ9fBSC",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Jt5g",
+      "placeholder": "",
+      "title": "日期2",
+      "type": "text",
+      "value": "4/27/2023 7:13:01 PM"
+     },
+     "openFrom": false,
+     "top": 1220,
+     "textAlign": "right",
+     "left": -18
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "60a7d1bd38d26d7f7a25c51959254cb9f3e9e2a9c11a180976b1ff93f91beed3.webp": {
+    "sha256": "60a7d1bd38d26d7f7a25c51959254cb9f3e9e2a9c11a180976b1ff93f91beed3",
+    "contentType": "image/webp",
+    "bytes": 113992
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

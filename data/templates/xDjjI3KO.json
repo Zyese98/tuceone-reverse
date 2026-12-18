@@ -1,0 +1,256 @@
+{
+ "imagesId": "xDjjI3KO",
+ "imageVersion": "cc8a7efd455243f9850fe7f29e757d4a",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445588",
+  "menuKey": "locPageHiOTC5__5972349632213443461",
+  "title": "福利",
+  "titleEn": null,
+  "target": "xDjjI3KO",
+  "hasRealSpec": true,
+  "imagesVersion": "cc8a7efd455243f9850fe7f29e757d4a",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#f3f2f4",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2671,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://a863b512a604977eb851f637f44e4f1e599453c8b36308f88ecbcf0b90d2132a.jpg",
+   "config": [
+    {
+     "id": "e3v3jyqW",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "yN8a",
+      "placeholder": "",
+      "title": "会员视频",
+      "type": "text",
+      "value": "骑在身上大屌套弄"
+     },
+     "openFrom": false,
+     "top": 228,
+     "textAlign": "right",
+     "left": -283,
+     "color": "#878586"
+    },
+    {
+     "id": "gHtJIrsX",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "QMOu",
+      "placeholder": "",
+      "title": "图标1",
+      "type": "file",
+      "value": "tuce-asset://68f8c7d8672b8d8d4f7868ea3e70d45685aea0c0c890c50ecdbcfdf60ab6ff76.webp"
+     },
+     "openFrom": false,
+     "top": 178,
+     "left": 1047,
+     "imageWidth": 124,
+     "imageHeight": 124,
+     "fieldStartImage": "",
+     "fieldStartImageCss": {},
+     "fieldEndImage": "tuce-asset://a87b52185ef74657de52842a1bf3e268eb47f3cf7a7bf368ce20d49e17232a4e.webp",
+     "fieldEndImageCss": {
+      "borderRadius": 999,
+      "height": 32,
+      "width": 32,
+      "top": -63,
+      "left": null,
+      "right": 17
+     }
+    },
+    {
+     "id": "IGI6ugwz",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "mF2n",
+      "placeholder": "",
+      "title": "新人福利",
+      "type": "text",
+      "value": "新加入 ID：087***"
+     },
+     "openFrom": false,
+     "top": 423,
+     "textAlign": "right",
+     "left": -286,
+     "color": "#878586"
+    },
+    {
+     "id": "dJkCK9Ax",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "vq6j",
+      "placeholder": "",
+      "title": "图标2",
+      "type": "file",
+      "value": "tuce-asset://254d61fd091e38e9b70133ff24595752fd696f4c612b72fb42b2b0f32e8fffb1.webp"
+     },
+     "openFrom": false,
+     "top": 374,
+     "left": 1046,
+     "imageWidth": 124,
+     "fieldEndImage": "tuce-asset://a87b52185ef74657de52842a1bf3e268eb47f3cf7a7bf368ce20d49e17232a4e.webp",
+     "fieldEndImageCss": {
+      "width": 32,
+      "borderRadius": 999,
+      "top": -63,
+      "right": 17
+     }
+    },
+    {
+     "id": "Ur31v2Jc",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "y5BQ",
+      "placeholder": "",
+      "title": "附近的人",
+      "type": "text",
+      "value": "为您发现同城资源 53位"
+     },
+     "openFrom": false,
+     "top": 618,
+     "textAlign": "right",
+     "color": "#878586",
+     "left": -285
+    },
+    {
+     "id": "rC8knkui",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xdYV",
+      "placeholder": "",
+      "title": "图标3",
+      "type": "file",
+      "value": "tuce-asset://7099825ad97f9fedf8450cf2fd7ac39a09bacd5a7a31d03bfca45e25aaf8216f.webp"
+     },
+     "openFrom": false,
+     "top": 566,
+     "imageWidth": 124,
+     "imageHeight": 124,
+     "left": 1048,
+     "fieldEndImage": "tuce-asset://a87b52185ef74657de52842a1bf3e268eb47f3cf7a7bf368ce20d49e17232a4e.webp",
+     "fieldEndImageCss": {
+      "width": 32,
+      "borderRadius": 999,
+      "top": -61,
+      "right": 17
+     }
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "254d61fd091e38e9b70133ff24595752fd696f4c612b72fb42b2b0f32e8fffb1.webp": {
+    "sha256": "254d61fd091e38e9b70133ff24595752fd696f4c612b72fb42b2b0f32e8fffb1",
+    "contentType": "image/webp",
+    "bytes": 19502
+   },
+   "68f8c7d8672b8d8d4f7868ea3e70d45685aea0c0c890c50ecdbcfdf60ab6ff76.webp": {
+    "sha256": "68f8c7d8672b8d8d4f7868ea3e70d45685aea0c0c890c50ecdbcfdf60ab6ff76",
+    "contentType": "image/webp",
+    "bytes": 24008
+   },
+   "7099825ad97f9fedf8450cf2fd7ac39a09bacd5a7a31d03bfca45e25aaf8216f.webp": {
+    "sha256": "7099825ad97f9fedf8450cf2fd7ac39a09bacd5a7a31d03bfca45e25aaf8216f",
+    "contentType": "image/webp",
+    "bytes": 20920
+   },
+   "a863b512a604977eb851f637f44e4f1e599453c8b36308f88ecbcf0b90d2132a.jpg": {
+    "sha256": "a863b512a604977eb851f637f44e4f1e599453c8b36308f88ecbcf0b90d2132a",
+    "contentType": "image/jpeg",
+    "bytes": 177696
+   },
+   "a87b52185ef74657de52842a1bf3e268eb47f3cf7a7bf368ce20d49e17232a4e.webp": {
+    "sha256": "a87b52185ef74657de52842a1bf3e268eb47f3cf7a7bf368ce20d49e17232a4e",
+    "contentType": "image/webp",
+    "bytes": 2138
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

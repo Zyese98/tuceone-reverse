@@ -1,0 +1,190 @@
+{
+ "imagesId": "tC7ImfDv",
+ "imageVersion": "2430b76a145b4974ad0b5b8fff550687",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "610523535596589229",
+  "menuKey": "locPage1fq7fu",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "tC7ImfDv",
+  "hasRealSpec": true,
+  "imagesVersion": "2430b76a145b4974ad0b5b8fff550687",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#f6f6f6",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#f4f4f4",
+   "bgImage": "tuce-asset://bca492e5345d4388c4286c57c954c42152c970ddbe0a896028bdc011ef564e9b.png",
+   "config": [
+    {
+     "id": "XbGcPHri",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 60,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "B6KP",
+      "placeholder": "",
+      "title": "编号",
+      "type": "random",
+      "value": "M3389050",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'M',7",
+      "randomFormat": [
+       "M",
+       7
+      ]
+     },
+     "openFrom": false,
+     "top": 491,
+     "color": "#010101",
+     "textAlign": "center",
+     "left": -5
+    },
+    {
+     "id": "QQvCweO5",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "tbyz",
+      "placeholder": "",
+      "title": "发生到",
+      "type": "text",
+      "value": "Keilis Ravelo"
+     },
+     "openFrom": false,
+     "top": 648,
+     "left": 120
+    },
+    {
+     "id": "KVuKtvb3",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "aS6w",
+      "placeholder": "",
+      "title": "卡号",
+      "type": "random",
+      "value": "3148207263",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "10",
+      "randomFormat": [
+       10
+      ]
+     },
+     "openFrom": false,
+     "top": 833,
+     "color": "#010101",
+     "left": 120
+    },
+    {
+     "id": "zlxgp97c",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "TcKA",
+      "placeholder": "",
+      "title": "数量",
+      "type": "text",
+      "value": "10000,00"
+     },
+     "openFrom": false,
+     "top": 1016,
+     "left": 159
+    },
+    {
+     "id": "HugQJvjr",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xO53",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "28 de febrero de2023 alas 03:28 p.m."
+     },
+     "openFrom": false,
+     "top": 1206,
+     "left": 123
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "bca492e5345d4388c4286c57c954c42152c970ddbe0a896028bdc011ef564e9b.png": {
+    "sha256": "bca492e5345d4388c4286c57c954c42152c970ddbe0a896028bdc011ef564e9b",
+    "contentType": "image/png",
+    "bytes": 233694
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

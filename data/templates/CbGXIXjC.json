@@ -1,0 +1,252 @@
+{
+ "imagesId": "CbGXIXjC",
+ "imageVersion": "58f0c8a46db64785ab622ce4c3aa0718",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444370",
+  "menuKey": "locPagemYHx20",
+  "title": "转账流程1",
+  "titleEn": null,
+  "target": "CbGXIXjC",
+  "hasRealSpec": true,
+  "imagesVersion": "58f0c8a46db64785ab622ce4c3aa0718",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 897,
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://2638d4c72ba4d9f09857077d53a0d4da352714ecbf10e819e84fcbb7c1e4c27b.png",
+   "config": [
+    {
+     "id": "koT8q9Fy",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 100,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 15,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BD1H",
+      "placeholder": "",
+      "title": "消息数",
+      "type": "text",
+      "value": "4"
+     },
+     "openFrom": true,
+     "textAlign": "center",
+     "top": 79,
+     "left": 868,
+     "fontFamily": "Andalus",
+     "color": "#ffffff"
+    },
+    {
+     "id": "ISeaBtsW",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 15,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "PhPR",
+      "placeholder": "",
+      "title": "付款账号",
+      "type": "random",
+      "value": "62218888883296",
+      "dataFormat": true,
+      "dataFormatConfigType": "card_4_4_4",
+      "randomType": "number",
+      "randomFormatString": "'6230','****',4",
+      "randomFormat": [
+       "6230",
+       "****",
+       4
+      ]
+     },
+     "openFrom": false,
+     "top": 311,
+     "left": 598,
+     "fontFamily": "Andalus"
+    },
+    {
+     "id": "rwN6vwlq",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 15,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "DXc9",
+      "placeholder": "",
+      "title": "可用余额",
+      "type": "text",
+      "value": "人民币 956,800元"
+     },
+     "openFrom": false,
+     "top": 380,
+     "left": 599,
+     "fontFamily": "Andalus"
+    },
+    {
+     "id": "1mtmwPoq",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 15,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "SKXz",
+      "placeholder": "",
+      "title": "转账金额",
+      "type": "text",
+      "value": "10.00"
+     },
+     "openFrom": false,
+     "top": 449,
+     "fontFamily": "Andalus",
+     "left": 597
+    },
+    {
+     "id": "9tsMyUWD",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 15,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ymgV",
+      "placeholder": "",
+      "title": "收款方",
+      "type": "text",
+      "value": "李四"
+     },
+     "openFrom": false,
+     "top": 591,
+     "fontFamily": "Andalus",
+     "left": 597
+    },
+    {
+     "id": "b4duv4CI",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 16,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "2Dxq",
+      "placeholder": "",
+      "title": "收款账号",
+      "type": "random",
+      "value": "6229088004068791157",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'6229',15",
+      "randomFormat": [
+       "6229",
+       15
+      ],
+      "cssConfigLetterSpacing": -0.5
+     },
+     "openFrom": false,
+     "top": 658,
+     "left": 596,
+     "fontFamily": "Andalus"
+    },
+    {
+     "id": "OI1GAvgU",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 15,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "tEj5",
+      "placeholder": "",
+      "title": "收款行",
+      "type": "text",
+      "value": "中国工商银行"
+     },
+     "openFrom": false,
+     "top": 730,
+     "left": 595,
+     "fontFamily": "Andalus"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "2638d4c72ba4d9f09857077d53a0d4da352714ecbf10e819e84fcbb7c1e4c27b.png": {
+    "sha256": "2638d4c72ba4d9f09857077d53a0d4da352714ecbf10e819e84fcbb7c1e4c27b",
+    "contentType": "image/png",
+    "bytes": 483184
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

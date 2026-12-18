@@ -1,0 +1,157 @@
+{
+ "imagesId": "HuXK95UF",
+ "imageVersion": "eabc89edb6b847f4b82bfdd7956106c9",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446119",
+  "menuKey": "locPageEKcq6f",
+  "title": "兑换",
+  "titleEn": null,
+  "target": "HuXK95UF",
+  "hasRealSpec": true,
+  "imagesVersion": "eabc89edb6b847f4b82bfdd7956106c9",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#f3f3f5",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2665,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://6ad47bc30c3ba98e77b42188669fac9fc27ce0342672faacc097c7b2c16f3819.jpg",
+   "config": [
+    {
+     "id": "BC12h2AW",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 57,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "pyOC",
+      "placeholder": "",
+      "title": "可兑积分",
+      "type": "text",
+      "value": "1,381"
+     },
+     "openFrom": false,
+     "top": 313,
+     "textAlign": "center",
+     "left": 60,
+     "color": "#ec67a5",
+     "fontFamily": "pingguofuhao"
+    },
+    {
+     "id": "YOvbbtqD",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "rzOo",
+      "placeholder": "",
+      "title": "手续费",
+      "type": "text",
+      "value": "0"
+     },
+     "openFrom": false,
+     "top": 313,
+     "textAlign": "center",
+     "left": 690,
+     "color": "#ec67a2",
+     "fontFamily": "pingguofuhao"
+    },
+    {
+     "id": "yG3YXtzh",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "d86N",
+      "placeholder": "",
+      "title": "到账方式",
+      "type": "text",
+      "value": "中国建设银行(53566 ****** 3546)"
+     },
+     "openFrom": false,
+     "top": 555,
+     "left": 116,
+     "color": "#fdfcfc"
+    },
+    {
+     "id": "s2LlbI8g",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 58,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "XxSO",
+      "placeholder": "",
+      "title": "兑现数量",
+      "type": "text",
+      "value": "1"
+     },
+     "openFrom": false,
+     "top": 792,
+     "left": 128,
+     "color": "#fbfefa",
+     "fontFamily": "pingguofuhao"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "6ad47bc30c3ba98e77b42188669fac9fc27ce0342672faacc097c7b2c16f3819.jpg": {
+    "sha256": "6ad47bc30c3ba98e77b42188669fac9fc27ce0342672faacc097c7b2c16f3819",
+    "contentType": "image/jpeg",
+    "bytes": 391324
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

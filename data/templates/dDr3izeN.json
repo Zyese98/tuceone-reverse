@@ -1,0 +1,216 @@
+{
+ "imagesId": "dDr3izeN",
+ "imageVersion": "7caf210f09b2487eb1eb923185ced448",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444479",
+  "menuKey": "locPageRu5bl0",
+  "title": "(新)邮件",
+  "titleEn": null,
+  "target": "dDr3izeN",
+  "hasRealSpec": true,
+  "imagesVersion": "7caf210f09b2487eb1eb923185ced448",
+  "templateType": 1,
+  "sortOrder": 52,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://0edc6f488f3784eaebe647435d232930202f901bf601cd11273021b95095a775.png",
+   "config": [
+    {
+     "id": "JKBXEgTC",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 0,
+     "width": null,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "8YSK",
+      "placeholder": "",
+      "title": "数量",
+      "type": "text",
+      "value": "2,057.62 USDT"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "pids": "wTWjkwf1",
+     "fontFamily": "shuziqianbao"
+    },
+    {
+     "id": "dYLsF56H",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 0,
+     "width": null,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "sXlq",
+      "placeholder": "",
+      "title": "已于",
+      "type": "text",
+      "value": "已于"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "pids": "wTWjkwf1",
+     "fontFamily": "WC_IH",
+     "left": 10,
+     "top": 3
+    },
+    {
+     "id": "D6Z4SWG1",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 0,
+     "width": null,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ZpKz",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2025-04-03T13:06:19.653Z",
+      "format": "YYYY/MM/DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "pids": "wTWjkwf1",
+     "fontFamily": "shuziqianbao",
+     "left": 23
+    },
+    {
+     "id": "wTWjkwf1",
+     "title": "卡片4",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "top": 1112,
+     "color": "#000000",
+     "display": "flex",
+     "justifyContent": "no",
+     "marginTop": -163,
+     "marginLeft": 136
+    },
+    {
+     "id": "k3M203Xl",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fONi",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "(UTC+8)"
+     },
+     "openFrom": false,
+     "top": 1020,
+     "left": 135,
+     "fontFamily": "shuziqianbao",
+     "fieldEndTitle": "存入您的账户。",
+     "fieldEndTitleCss": {
+      "left": 14
+     }
+    },
+    {
+     "id": "WaS3d2IP",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "5apm",
+      "placeholder": "",
+      "title": "UID",
+      "type": "random",
+      "value": "688649379024336388",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "18",
+      "randomFormat": [
+       18
+      ]
+     },
+     "openFrom": false,
+     "top": 1565,
+     "left": 233,
+     "color": "#259bda",
+     "textDecoration": "underline",
+     "fontFamily": "WC_AZ"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "0edc6f488f3784eaebe647435d232930202f901bf601cd11273021b95095a775.png": {
+    "sha256": "0edc6f488f3784eaebe647435d232930202f901bf601cd11273021b95095a775",
+    "contentType": "image/png",
+    "bytes": 112929
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

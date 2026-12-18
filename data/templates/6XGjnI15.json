@@ -1,0 +1,102 @@
+{
+ "imagesId": "6XGjnI15",
+ "imageVersion": "e1b5865576af4cff9b57efe4fd8b0871",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "610523552562548985",
+  "menuKey": "locPagegZVtIT",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "6XGjnI15",
+  "hasRealSpec": true,
+  "imagesVersion": "e1b5865576af4cff9b57efe4fd8b0871",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#636363",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#616161",
+   "bgImage": "tuce-asset://099fe58a44172e58856f9814e32749e02235dfd9f5461211ce36deab754c6aeb.png",
+   "config": [
+    {
+     "id": "6Q6s3RkR",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 900,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 62,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "2XFr",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "ETB 5,000.00 debited from SIRAK TAMIRAT TEKESTE for SARA GETACHEW",
+      "cssConfiglineHeight": 78.2
+     },
+     "openFrom": false,
+     "top": 1096,
+     "left": 119,
+     "color": "#393e44",
+     "fontWeight": "600"
+    },
+    {
+     "id": "nzsnji9X",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1100,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 61,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "R1BU",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "NADEW-ETB-1224 (INVEST done via Mobile) on 29-Dec-2023 with transaction ID: FT233635FPCB. ",
+      "cssConfiglineHeight": 78.2
+     },
+     "openFrom": false,
+     "color": "#393e44",
+     "top": 1329,
+     "left": 118,
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "099fe58a44172e58856f9814e32749e02235dfd9f5461211ce36deab754c6aeb.png": {
+    "sha256": "099fe58a44172e58856f9814e32749e02235dfd9f5461211ce36deab754c6aeb",
+    "contentType": "image/png",
+    "bytes": 104983
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

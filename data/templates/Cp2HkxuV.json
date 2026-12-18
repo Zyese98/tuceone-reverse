@@ -1,0 +1,251 @@
+{
+ "imagesId": "Cp2HkxuV",
+ "imageVersion": "d93e03bb38464e2a9108c07efdd94ddf",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "624511130311594630",
+  "menuKey": "locPageZG9aFd",
+  "title": "信托收款10",
+  "titleEn": null,
+  "target": "Cp2HkxuV",
+  "hasRealSpec": true,
+  "imagesVersion": "d93e03bb38464e2a9108c07efdd94ddf",
+  "templateType": 1,
+  "sortOrder": 52,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://cb29ae8a1457d516008c73c7b489acff8c4b6c45aa6d11ec643df9533cd9ab17.png",
+   "config": [
+    {
+     "id": "SniwoIe3",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 60,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "YE17",
+      "placeholder": "",
+      "title": "信息数",
+      "type": "text",
+      "value": "99+"
+     },
+     "openFrom": false,
+     "top": 190,
+     "left": 80,
+     "color": "#c6e9ff",
+     "fontWeight": "600"
+    },
+    {
+     "id": "c5OnDySm",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 31,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "VKdd",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "晚上10:22"
+     },
+     "openFrom": false,
+     "color": "#b6d6ed",
+     "top": 441,
+     "left": 28,
+     "textAlign": "right"
+    },
+    {
+     "id": "pvDPwlT9",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 32,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "mwMK",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "今天"
+     },
+     "openFrom": false,
+     "top": 539,
+     "textAlign": "center",
+     "color": "#ffffff",
+     "left": -1
+    },
+    {
+     "id": "3lxtm03u",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 80,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "YeoP",
+      "placeholder": "",
+      "title": "入账金额`",
+      "type": "text",
+      "value": "58,902,785"
+     },
+     "openFrom": false,
+     "top": 1510,
+     "left": 70,
+     "fontWeight": "600",
+     "fieldStartTitle": "新臺幣",
+     "fieldStartTitleCss": {
+      "textSize": 73,
+      "right": 7,
+      "top": -5
+     },
+     "fieldEndTitle": "元",
+     "fieldEndTitleCss": {
+      "left": 10,
+      "top": -5,
+      "textSize": 73
+     }
+    },
+    {
+     "id": "u7CkOE63",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "rPiy",
+      "placeholder": "",
+      "title": "入账时间",
+      "type": "date",
+      "value": "2024-08-15T08:51:52.894Z",
+      "format": "YYYY/MM/DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "top": 1596,
+     "left": 302,
+     "color": "#8e989a"
+    },
+    {
+     "id": "2bI2Axlv",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "u7UT",
+      "placeholder": "",
+      "title": "后四位",
+      "type": "text",
+      "value": "8137"
+     },
+     "openFrom": false,
+     "top": 1654,
+     "left": 440,
+     "color": "#8e989a"
+    },
+    {
+     "id": "S06XfgDE",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 33,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "LSb4",
+      "placeholder": "",
+      "title": "时间2",
+      "type": "text",
+      "value": "晚上8:44"
+     },
+     "openFrom": false,
+     "top": 2463,
+     "textAlign": "right",
+     "color": "#c0e3f9",
+     "left": 26
+    }
+   ],
+   "topPosition": "absolute"
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "cb29ae8a1457d516008c73c7b489acff8c4b6c45aa6d11ec643df9533cd9ab17.png": {
+    "sha256": "cb29ae8a1457d516008c73c7b489acff8c4b6c45aa6d11ec643df9533cd9ab17",
+    "contentType": "image/png",
+    "bytes": 390329
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "imagesId": "TTmOk8L2",
+ "imageVersion": "ef32e3c898b84a2aa7a3baba8d0baa1e",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447254",
+  "menuKey": "locPageQnXXU6",
+  "title": "模板一",
+  "titleEn": null,
+  "target": "TTmOk8L2",
+  "hasRealSpec": true,
+  "imagesVersion": "ef32e3c898b84a2aa7a3baba8d0baa1e",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 761,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://77102b9ca6efd725d3d89c3d1e4801b0b4e5e421986c58acd6530a0d97ff4ded.webp",
+   "config": [
+    {
+     "id": "BrX7BITD",
+     "title": "顶盒子1",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 20,
+     "height": 7,
+     "backgroundColor": ""
+    },
+    {
+     "id": "ErhDSdpF",
+     "title": "盒子2",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "U3JU",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "xsSL",
+        "placeholder": "",
+        "title": "内容1",
+        "type": "radio",
+        "value": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAdCAYAAACwuqxLAAAABWZkRUNSJJPjAOWrYpkAAAAJcEhZcwAAGdYAABnWARjRyu0AAAX+SURBVHgB5cRjtCVn2oDh+3mravPY57RtxLYzM0kGydi2bdu2EYxi22bbPH2szap6n2/Vj7PWXr06mWimZ773x3Wx7MBTdPmBp+iKA07RFStP1gMOOFlXHnCKJg444BQ9+IBT9NCVp+hhK0/Www84WQ878BQ95IBT9KADTtUDDzxNDzjwND3goNN0xUGn6bKDT9Plh5yutQxAAgFEiIxiRTGqpKwla2PqNaJFI9riiMYoJKURHhajSkJRrCgAqkoCIGEAJgkQxAZfFQ9LVmPa4phZsWVhbFkYx8yKIrrDiOYoJBtHBFYxVjAqiAJAQlVBFWMAAQRBRDBq8NQjg6VVLbNQFhlhoRHmebDAwHyNmRJHNMQxvrUYVUQFg2IUREFUQMEAiILBkoiNJZCI1jBmhlpm+0KXrzT4loZA6QiEqb7HVIF2CckTE2iMrzFGFVEwCiAAGFGolcfSXg2ZizDX82n1DSlf8H1DYAJSxlDvQZcHM4BpcURrGJGNY3wFTxQBjFoAjAAJo+BbpSmsMtP4zPZTtPoeKQPGGAIJ8CXAMwFpz6PJ85jmB0wTQ4codWrxAKOCAQQwCkYExAhplHYbs8jELEj7tKY8fN9DfB9PPBCDiOCJwTceQcpQ50N3yqPbF5pECQCMYkQQFEQxRoW0WpptyCwf5mYytBnIiOIZMCIggnqCNQoG8ASMwfM8sr5Hcyqg1RPqRPGwWFGsCAoYA6Q1psNYZnlKkyhpiRHPEhtFRRAALBgloSKoMYgIKSyNorQZoQkIUBRFRRAVjIeSEiXvCXViUSwRlkgUKxbVGFHFqCKiiAgGEAUADyVllTxQJ0IGwcdgMBgEI1gUYSJW+kLLcKSUYoONwcSCUUVQAEAQwKggKsRWqSiUFaoYVAQjBg/wBDwRjACRGvqssDZU1per7KyGFEJFrQKgAgAKWFVUIY4tFYXR2DIQWwZjy7jGhKoooKpYoxiwVIExCdjpB6wVy8aoyoCNKKFEWGJRVEBFUAQLxNYyUS0zXA0ZCCMGIst4bAnVYtViUSIUE1tFxWIlpqqWIj6jwLiNsQqqBlUQhSBWPLVYQqoaMYrQJ4Y9CMNGmBBDDECMpzF+HGMQUBRVBVUAEqqWSGOsWgAsSiyWWBSrQoQQW6iopQokVC1qFVUlAWAAEgIAGAFBUQFFQS2KBSwKJFSUSCERKlSBCLAKqgACgCoYAFQBxajgWcUTQQRQC4AoCIBaUEVVQRWrllgVi2LVAoqiqAKAYDAKWBRUAYuniqiigCIIIBZUAQVVJVYlAhIKgAKgAoigACoAGIAEKKhiAEWJUCKF2CqxQmwhVKiqUlahhFAWIRRQMYgIAAgAJEAwAAkQBFAgVks1jqjaiNBCaJVqrFQipRTDhLUkiqqE4mHFoCKAApBQAMCICJ4IBounYKyiGApWGIiVvjimL7b0RcruWNgZQW8IQ7FQwQcxeICvICKgiqAkRMGICr5CoIIxgvoeoRcwKh69sbI5rLKxWmFTWGF7WKY3rjCkEUVjiTwFX/E9JRBIWY9ADUYMKkJswKSw5NRSJ0Jd4JENAgI/gCBFyQsYNwEjxjBshAkjlD2POPAg8EmlU+R8n/rApy4w5DxD4HkY4yPGBxFMU8rQk00xpT5Fd71Pdz5Ne32a5nyGhrosuXyWbD5LLp8hnc+SzuXIZnPkc1lymRT12TQNmYCGtEc+C9kAfAMG8NRgGrJpWhqytNVlaK/L0NSYoaEuRWNDmob6NE0NWZrqMzTl0zTkAupyHrmcRzZjyGUMmbSQDiCfFhpTQl0gpI3FiKJGMYUwYiSMGIks45FQiiyRGqwYEIOIwYiHMT6+MfgoRi2iFlAMimfAN4aU8Ul5Hp4REMWKYvrLIZvGS2wYq7BptMrm0TLbJqrsmKjSWwzZU47oq8T0Vy2J/tAyECoDkTBQVQZCGAwNQ6FhNIKCVUJVVEEUTAnDuPUYig39VcuecsyuYsj2iQpbCxW2TlTYWqiypVBlSyFkazFiSzFkazFkaylme8myvRSzvRSxqxwyWIkoxooqGOD/AGl7XXY/i+10AAAAAElFTkSuQmCC",
+        "itme": [
+         {
+          "title": "箭头向上",
+          "value": "data:image/png;base64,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"
+         },
+         {
+          "title": "箭头向下",
+          "value": "tuce-asset://e32b4807a220a917326fe7b5c7b6af2a2974d3a0deaaf8a67a98fca2a4c91762.webp"
+         }
+        ]
+       },
+       {
+        "field": "uwzn",
+        "placeholder": "",
+        "title": "金额",
+        "type": "text",
+        "value": "SYP 2,126",
+        "cssConfigLetterSpacing": 4.2
+       },
+       {
+        "field": "Fi5R",
+        "placeholder": "",
+        "title": "金额颜色",
+        "type": "radio",
+        "value": "#b13c45",
+        "itme": [
+         {
+          "title": "红色",
+          "value": "#b13c45"
+         },
+         {
+          "title": "绿色",
+          "value": "#4b7b7b"
+         }
+        ]
+       },
+       {
+        "field": "AuXp",
+        "placeholder": "",
+        "title": "内容2",
+        "type": "text",
+        "value": "عمر احمد وفا",
+        "dataFormat": false,
+        "cssConfigLetterSpacing": -0.1
+       }
+      ]
+     },
+     "openFrom": false,
+     "height": 241,
+     "backgroundColor": "",
+     "fieldStartImage": "tuce-asset://69ac55ee239ddc78368635689f7dca14671f84e1e101ddcce8683c832ef86d67.jpg",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "hGvABmt0",
+     "title": "盒子字典3",
+     "type": "boxList",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": null,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "xsSL",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "radio",
+      "value": "data:image/png;base64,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",
+      "itme": [
+       {
+        "title": "箭头向上",
+        "value": "data:image/png;base64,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"
+       },
+       {
+        "title": "箭头向下",
+        "value": "tuce-asset://e32b4807a220a917326fe7b5c7b6af2a2974d3a0deaaf8a67a98fca2a4c91762.webp"
+       }
+      ]
+     },
+     "openFrom": false,
+     "color": "#e82626",
+     "display": "inline-block",
+     "pids": "ZbM6sCmK",
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageWidth": 35
+    },
+    {
+     "id": "aAkL0xJn",
+     "title": "盒子字典4",
+     "type": "boxList",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": null,
+     "fontSize": 44,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "uwzn",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "SYP 2,126",
+      "cssConfigLetterSpacing": 4.2
+     },
+     "openFrom": false,
+     "color": "#ae3741",
+     "display": "inline-block",
+     "pids": "ZbM6sCmK",
+     "left": 25,
+     "fontFamily": "moxige6",
+     "fontWeight": "600"
+    },
+    {
+     "id": "ZbM6sCmK",
+     "title": "盒卡片5",
+     "type": "cred",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 600,
+     "display": "flex",
+     "pids": "ErhDSdpF",
+     "height": 50,
+     "left": 94,
+     "top": 116
+    },
+    {
+     "id": "8lJ9UOSP",
+     "title": "盒子字典6",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "Fi5R",
+      "placeholder": "",
+      "title": "金额颜色",
+      "type": "radio",
+      "value": "#b13c45",
+      "itme": [
+       {
+        "title": "红色",
+        "value": "#b13c45"
+       },
+       {
+        "title": "绿色",
+        "value": "#4b7b7b"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pids": "ErhDSdpF",
+     "fieldShow": "none",
+     "fieldShowType": "color",
+     "pidsSet": "aAkL0xJn"
+    },
+    {
+     "id": "s7NtqG3M",
+     "title": "盒子字典7",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 51,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "AuXp",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "عمر احمد وفا",
+      "dataFormat": false,
+      "cssConfigLetterSpacing": -0.1
+     },
+     "openFrom": false,
+     "color": "#c7c6cc",
+     "textAlign": "right",
+     "pids": "ErhDSdpF",
+     "top": 110,
+     "left": 621,
+     "imageWidth": 272,
+     "fontFamily": "moxige6",
+     "fontWeight": "400"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "69ac55ee239ddc78368635689f7dca14671f84e1e101ddcce8683c832ef86d67.jpg": {
+    "sha256": "69ac55ee239ddc78368635689f7dca14671f84e1e101ddcce8683c832ef86d67",
+    "contentType": "image/jpeg",
+    "bytes": 17611
+   },
+   "77102b9ca6efd725d3d89c3d1e4801b0b4e5e421986c58acd6530a0d97ff4ded.webp": {
+    "sha256": "77102b9ca6efd725d3d89c3d1e4801b0b4e5e421986c58acd6530a0d97ff4ded",
+    "contentType": "image/webp",
+    "bytes": 12750
+   },
+   "e32b4807a220a917326fe7b5c7b6af2a2974d3a0deaaf8a67a98fca2a4c91762.webp": {
+    "sha256": "e32b4807a220a917326fe7b5c7b6af2a2974d3a0deaaf8a67a98fca2a4c91762",
+    "contentType": "image/webp",
+    "bytes": 1714
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

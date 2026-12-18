@@ -1,0 +1,226 @@
+{
+ "imagesId": "e0sTf6MP",
+ "imageVersion": "018ad8671dfe4b8ea0ff4281819731ac",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "613615759561592992",
+  "menuKey": "locPageXFuX1z",
+  "title": "交通转出(扫码)",
+  "titleEn": null,
+  "target": "e0sTf6MP",
+  "hasRealSpec": true,
+  "imagesVersion": "018ad8671dfe4b8ea0ff4281819731ac",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#f7f7f7",
+   "bgImage": "tuce-asset://19c1be95663e3721679f6b4700d847e42f75fb3748784a89822d0e0e200391ab.png",
+   "config": [
+    {
+     "id": "XarIhted",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "XfNY",
+      "placeholder": "",
+      "title": "特约商户",
+      "type": "text",
+      "value": "特约商户"
+     },
+     "openFrom": false,
+     "textAlign": "left",
+     "top": 219,
+     "fieldStartImage": "",
+     "fieldStartImageCss": {
+      "width": 130,
+      "top": -5,
+      "left": -3
+     },
+     "left": 576
+    },
+    {
+     "id": "AHIccdke",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 84,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "65Po",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "4599.93"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "fieldStartTitle": "-",
+     "fieldStartTitleCss": {},
+     "top": 338
+    },
+    {
+     "id": "qxVCYEjQ",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "sALL",
+      "placeholder": "",
+      "title": "付款卡号",
+      "type": "text",
+      "value": "交通银行借记卡(**6043)"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "fontStyle": "none",
+     "top": 498,
+     "left": -14
+    },
+    {
+     "id": "OgT37GIk",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "GtDZ",
+      "placeholder": "",
+      "title": "订单金额",
+      "type": "text",
+      "value": "4599.93",
+      "dataFormat": true,
+      "dataFormatConfigType": "moneyZhen"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "fieldStartTitle": "¥",
+     "fieldStartTitleCss": {},
+     "top": 592,
+     "left": -11
+    },
+    {
+     "id": "u3WgbDqB",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "N6wT",
+      "placeholder": "",
+      "title": "交易时间",
+      "type": "date",
+      "value": "2024-08-13 02:25:08",
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "top": 718,
+     "left": -11,
+     "textAlign": "right"
+    },
+    {
+     "id": "exrFpauk",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BhJ7",
+      "placeholder": "",
+      "title": "流水号",
+      "type": "random",
+      "value": "2024080328585247360527090210106",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'date:YYYYMMDD',23",
+      "randomFormat": [
+       "date:YYYYMMDD",
+       23
+      ]
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 813,
+     "left": -12
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "19c1be95663e3721679f6b4700d847e42f75fb3748784a89822d0e0e200391ab.png": {
+    "sha256": "19c1be95663e3721679f6b4700d847e42f75fb3748784a89822d0e0e200391ab",
+    "contentType": "image/png",
+    "bytes": 246421
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

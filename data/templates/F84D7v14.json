@@ -1,0 +1,188 @@
+{
+ "imagesId": "F84D7v14",
+ "imageVersion": "dcd87eeef6114b4895b7a847fb9ac698",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446199",
+  "menuKey": "m8989_68ca3795a941dd7f",
+  "title": "微证券",
+  "titleEn": null,
+  "target": "F84D7v14",
+  "hasRealSpec": true,
+  "imagesVersion": "dcd87eeef6114b4895b7a847fb9ac698",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#111016",
+   "style": 2,
+   "topShow": 0,
+   "topFromShow": 0
+  },
+  "page": {
+   "height": 2765,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://fec9495ef68bc4fdaace3802d335cf18e6d2a55b6ff8fcd9ade7f8ee19bef012.webp",
+   "config": [
+    {
+     "id": "VGRR2sDh",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "mJGq",
+      "placeholder": "",
+      "title": "买入股票",
+      "type": "text",
+      "value": "国晟科技(603778)已全部买入"
+     },
+     "openFrom": 0,
+     "textAlign": "left",
+     "left": 414,
+     "top": 420,
+     "color": "#0a0a0a"
+    },
+    {
+     "id": "teRhm3pJ",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "frBj",
+      "placeholder": "",
+      "title": "成交价格",
+      "type": "text",
+      "value": "24.13"
+     },
+     "openFrom": 0,
+     "textAlign": "left",
+     "top": 526,
+     "left": 414,
+     "color": "#0a0a0a"
+    },
+    {
+     "id": "te3hm3pJ",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 56,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fr2j",
+      "placeholder": "",
+      "title": "成交数量",
+      "type": "text",
+      "value": "5000"
+     },
+     "openFrom": 0,
+     "textAlign": "left",
+     "top": 620,
+     "left": 414,
+     "fontFamily": "cursive",
+     "color": "#0a0a0a"
+    },
+    {
+     "id": "te3h33pJ",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fr3j",
+      "placeholder": "",
+      "title": "价值",
+      "format": "YYYY.MM.DD HH:mm",
+      "type": "date",
+      "value": "2026.04.16 09:33"
+     },
+     "openFrom": 0,
+     "textAlign": "left",
+     "top": 727,
+     "left": 414,
+     "fontFamily": "xiti2",
+     "color": "#0a0a0a"
+    },
+    {
+     "id": "te3533pJ",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fr5j",
+      "placeholder": "",
+      "title": "服务券商",
+      "type": "text",
+      "value": "广发证券"
+     },
+     "openFrom": 0,
+     "textAlign": "left",
+     "top": 836,
+     "left": 414,
+     "fontFamily": "shuziqianbao",
+     "color": "#0a0a0a"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "fec9495ef68bc4fdaace3802d335cf18e6d2a55b6ff8fcd9ade7f8ee19bef012.webp": {
+    "sha256": "fec9495ef68bc4fdaace3802d335cf18e6d2a55b6ff8fcd9ade7f8ee19bef012",
+    "contentType": "image/webp",
+    "bytes": 161150
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "imagesId": "PJ2tDq7Q",
+ "imageVersion": "3ededb177c9f40538406bdb3f48af709",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445948__351_0",
+  "menuKey": "locPage9SYRUN",
+  "title": "我的",
+  "titleEn": null,
+  "target": "PJ2tDq7Q",
+  "hasRealSpec": true,
+  "imagesVersion": "3ededb177c9f40538406bdb3f48af709",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2664,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://a93ce86dbf63072c6747a7368627f1342a734f094d33bd9f89079724785d89a8.jpg",
+   "config": [
+    {
+     "id": "w8RG91eo",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "RE5J",
+      "placeholder": "",
+      "title": "用户信息",
+      "type": "text",
+      "value": "江河 153****131"
+     },
+     "openFrom": false,
+     "top": 198,
+     "left": 360,
+     "color": "#fbfcff"
+    },
+    {
+     "id": "HpAe2MXL",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Z3Xl",
+      "placeholder": "",
+      "title": "等级选择",
+      "type": "select",
+      "value": "tuce-asset://9dd77a64f8ae2cd7f9df3b8f82d6ece9141ca477ea41d7424030161f9c976e81.png",
+      "itme": [
+       {
+        "title": "普通会员",
+        "value": "tuce-asset://e0ca9dd139e76fc2e7d47d3f4cc2583741e0d064ae9e723b1c33325598aa14db.png"
+       },
+       {
+        "title": "二星团队",
+        "value": "tuce-asset://17766733f9f2aec51bfa98687b1f55fdf0ace3fae727569fffae52b6b4a69f44.png"
+       },
+       {
+        "title": "三星团队",
+        "value": "tuce-asset://3738fc24f489228541e30a2fa7a30237b716f932f18620a2d1063e36af58ef1f.png"
+       },
+       {
+        "title": "四星团队",
+        "value": "tuce-asset://496c7401318308f5fe0f982dd98bb09294f2c36d0b884d978c0ef09ab893885b.png"
+       },
+       {
+        "title": "五星团队",
+        "value": "tuce-asset://df43d38a374fc677a5ae132b052c2a57ef93a03f8d4b94e327609d72d3e67e79.png"
+       },
+       {
+        "title": "原始股东",
+        "value": "tuce-asset://a62b96710d54af9087ae689582b733bd000de30fea807bcd23cad2767105cb87.png"
+       },
+       {
+        "title": "终生会员",
+        "value": "tuce-asset://48bca5d30039011626b9981a16cd1e7ec740646bc1c2312836c361d87ce598a3.png"
+       },
+       {
+        "title": "一星团队",
+        "value": "tuce-asset://9dd77a64f8ae2cd7f9df3b8f82d6ece9141ca477ea41d7424030161f9c976e81.png"
+       }
+      ]
+     },
+     "openFrom": false,
+     "top": 280,
+     "left": 346,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageWidth": 347,
+     "imageHeight": 88
+    },
+    {
+     "id": "WgSXLmat",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 85,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "kM7o",
+      "placeholder": "",
+      "title": "账户余额",
+      "type": "text",
+      "value": "3012.78",
+      "cssConfigLetterSpacing": -20
+     },
+     "openFrom": false,
+     "top": 697,
+     "left": 131,
+     "color": ""
+    },
+    {
+     "id": "fpaeKNUn",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "1Qqv",
+      "placeholder": "",
+      "title": "总收益",
+      "type": "text",
+      "value": "4860",
+      "cssConfigLetterSpacing": -20
+     },
+     "openFrom": false,
+     "backgroundColor": "",
+     "top": 944,
+     "left": 130,
+     "color": ""
+    },
+    {
+     "id": "WD2MsWh0",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "MMRu",
+      "placeholder": "",
+      "title": "积分",
+      "type": "text",
+      "value": "117"
+     },
+     "openFrom": false,
+     "top": 944,
+     "left": 665,
+     "color": ""
+    },
+    {
+     "id": "qbDeClJr",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "oryd",
+      "placeholder": "",
+      "title": "可提现",
+      "type": "text",
+      "value": "3012.78"
+     },
+     "openFrom": false,
+     "top": 1146,
+     "color": "",
+     "left": 132
+    },
+    {
+     "id": "fhLH9CmA",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Nyll",
+      "placeholder": "",
+      "title": "待收入",
+      "type": "text",
+      "value": "605,417.00"
+     },
+     "openFrom": false,
+     "top": 1145,
+     "left": 666,
+     "color": ""
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "17766733f9f2aec51bfa98687b1f55fdf0ace3fae727569fffae52b6b4a69f44.png": {
+    "sha256": "17766733f9f2aec51bfa98687b1f55fdf0ace3fae727569fffae52b6b4a69f44",
+    "contentType": "image/png",
+    "bytes": 16111
+   },
+   "3738fc24f489228541e30a2fa7a30237b716f932f18620a2d1063e36af58ef1f.png": {
+    "sha256": "3738fc24f489228541e30a2fa7a30237b716f932f18620a2d1063e36af58ef1f",
+    "contentType": "image/png",
+    "bytes": 16116
+   },
+   "48bca5d30039011626b9981a16cd1e7ec740646bc1c2312836c361d87ce598a3.png": {
+    "sha256": "48bca5d30039011626b9981a16cd1e7ec740646bc1c2312836c361d87ce598a3",
+    "contentType": "image/png",
+    "bytes": 81263
+   },
+   "496c7401318308f5fe0f982dd98bb09294f2c36d0b884d978c0ef09ab893885b.png": {
+    "sha256": "496c7401318308f5fe0f982dd98bb09294f2c36d0b884d978c0ef09ab893885b",
+    "contentType": "image/png",
+    "bytes": 16941
+   },
+   "9dd77a64f8ae2cd7f9df3b8f82d6ece9141ca477ea41d7424030161f9c976e81.png": {
+    "sha256": "9dd77a64f8ae2cd7f9df3b8f82d6ece9141ca477ea41d7424030161f9c976e81",
+    "contentType": "image/png",
+    "bytes": 15578
+   },
+   "a62b96710d54af9087ae689582b733bd000de30fea807bcd23cad2767105cb87.png": {
+    "sha256": "a62b96710d54af9087ae689582b733bd000de30fea807bcd23cad2767105cb87",
+    "contentType": "image/png",
+    "bytes": 17178
+   },
+   "a93ce86dbf63072c6747a7368627f1342a734f094d33bd9f89079724785d89a8.jpg": {
+    "sha256": "a93ce86dbf63072c6747a7368627f1342a734f094d33bd9f89079724785d89a8",
+    "contentType": "image/jpeg",
+    "bytes": 225389
+   },
+   "df43d38a374fc677a5ae132b052c2a57ef93a03f8d4b94e327609d72d3e67e79.png": {
+    "sha256": "df43d38a374fc677a5ae132b052c2a57ef93a03f8d4b94e327609d72d3e67e79",
+    "contentType": "image/png",
+    "bytes": 16653
+   },
+   "e0ca9dd139e76fc2e7d47d3f4cc2583741e0d064ae9e723b1c33325598aa14db.png": {
+    "sha256": "e0ca9dd139e76fc2e7d47d3f4cc2583741e0d064ae9e723b1c33325598aa14db",
+    "contentType": "image/png",
+    "bytes": 17213
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

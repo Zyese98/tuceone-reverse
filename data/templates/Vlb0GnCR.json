@@ -1,0 +1,157 @@
+{
+ "imagesId": "Vlb0GnCR",
+ "imageVersion": "894fbd3902d14a08a83ae6383ae87c48",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "598177957260845272",
+  "menuKey": "locPagerHRibL",
+  "title": "充值成功邮件",
+  "titleEn": null,
+  "target": "Vlb0GnCR",
+  "hasRealSpec": true,
+  "imagesVersion": "894fbd3902d14a08a83ae6383ae87c48",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://341bb14ccf554b14ebf566e480371cea53e0b766207d0b051454194684a887fe.webp",
+   "config": [
+    {
+     "id": "VhU9psGh",
+     "title": "1",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 64,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "kkT5",
+      "placeholder": "时间",
+      "title": "时间",
+      "type": "date",
+      "value": "2024-09-15T09:41:47.681Z",
+      "format": "YYYY-MM-DD HH:mm:ss(UTC)"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "fontFamily": "CoinbaseBi",
+     "top": 309,
+     "left": 19,
+     "fontWeight": "400"
+    },
+    {
+     "id": "H0NJwpHV",
+     "title": "2",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "73xn",
+      "placeholder": "日期",
+      "title": "日期",
+      "type": "text",
+      "value": "7月4日"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#949396",
+     "top": 475,
+     "left": 365
+    },
+    {
+     "id": "pVt9X1Qy",
+     "title": "3",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "QtXP",
+      "placeholder": "内容",
+      "title": "内容",
+      "type": "text",
+      "value": "5493USDT的充值现已到账。   登录并核对余额。"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "top": 996,
+     "left": 63,
+     "fontWeight": "600"
+    },
+    {
+     "id": "73GBnGd2",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 30,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "7kuO",
+      "placeholder": "",
+      "title": "年份",
+      "type": "text",
+      "value": "2025"
+     },
+     "openFrom": false,
+     "top": 2349,
+     "left": 288,
+     "fontFamily": "pingguocu",
+     "fontWeight": "600",
+     "color": "#000000",
+     "textAlign": "center"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "341bb14ccf554b14ebf566e480371cea53e0b766207d0b051454194684a887fe.webp": {
+    "sha256": "341bb14ccf554b14ebf566e480371cea53e0b766207d0b051454194684a887fe",
+    "contentType": "image/webp",
+    "bytes": 371302
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "imagesId": "5ZKdSvzJ",
+ "imageVersion": "edcfb24749d541839218821929eda234",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447767",
+  "menuKey": "locPageBW9mXA",
+  "title": "卡正面",
+  "titleEn": null,
+  "target": "5ZKdSvzJ",
+  "hasRealSpec": true,
+  "imagesVersion": "edcfb24749d541839218821929eda234",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 1733,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://994a62b76ec577f200b5f08de1d9803e000e145f876e1458cc0d561648c4c7da.webp",
+   "config": [
+    {
+     "id": "x7jsQXiz",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 41,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "wmSj",
+      "placeholder": "",
+      "title": "卡号",
+      "type": "random",
+      "value": "7653",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "4",
+      "randomFormat": [
+       4
+      ],
+      "cssConfigFilter": 0.8
+     },
+     "openFrom": false,
+     "color": "#d8e9ef",
+     "top": 881,
+     "left": 1079,
+     "fontFamily": "moxige5",
+     "fontWeight": "600"
+    },
+    {
+     "id": "0FdyXeeN",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "LY2i",
+      "placeholder": "",
+      "title": "会员号",
+      "type": "text",
+      "value": "17",
+      "cssConfigLetterSpacing": -5,
+      "cssConfigFilter": 0.8
+     },
+     "openFrom": false,
+     "color": "#d4e8f8",
+     "top": 1091,
+     "left": 830,
+     "fontFamily": "moxige5",
+     "fontWeight": "600"
+    },
+    {
+     "id": "IMmCFwJd",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 51,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "OXX7",
+      "placeholder": "",
+      "title": "内容",
+      "type": "text",
+      "value": "MASAKO BARGAMOTOV",
+      "cssConfigLetterSpacing": 2,
+      "cssConfigFilter": 0.8
+     },
+     "openFrom": false,
+     "color": "#b8d2eb",
+     "top": 1181,
+     "left": 169,
+     "fontFamily": "moxige5",
+     "fontWeight": "600"
+    },
+    {
+     "id": "9Ae1Iaqq",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 0,
+     "fieldConfig": {
+      "field": "C6Xo",
+      "placeholder": "",
+      "title": "背景图",
+      "type": "file",
+      "value": "tuce-asset://9cb4becec37dad611da581d11dd3ea0a465bc7503cfe77abbe31d45840b478b8.png"
+     },
+     "openFrom": false,
+     "imageWidth": 1300
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "994a62b76ec577f200b5f08de1d9803e000e145f876e1458cc0d561648c4c7da.webp": {
+    "sha256": "994a62b76ec577f200b5f08de1d9803e000e145f876e1458cc0d561648c4c7da",
+    "contentType": "image/webp",
+    "bytes": 587668
+   },
+   "9cb4becec37dad611da581d11dd3ea0a465bc7503cfe77abbe31d45840b478b8.png": {
+    "sha256": "9cb4becec37dad611da581d11dd3ea0a465bc7503cfe77abbe31d45840b478b8",
+    "contentType": "image/png",
+    "bytes": 237156
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "imagesId": "Nz8NuzCq",
+ "imageVersion": "98b90c8969dc4da5930e8d59547056f6",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445598__329_0",
+  "menuKey": "locPage1XsNuH__5972349632213445558",
+  "title": "选择页面",
+  "titleEn": null,
+  "target": "Nz8NuzCq",
+  "hasRealSpec": true,
+  "imagesVersion": "98b90c8969dc4da5930e8d59547056f6",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2654,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://60d866d6e5ee2be68e3f52eb49780b6ed5ce853ccd271d7678577015fdea9f0a.jpg",
+   "config": [
+    {
+     "id": "7PgT91V8",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "bpuz",
+      "placeholder": "",
+      "title": "入口",
+      "type": "text",
+      "value": "约啪 入口 二"
+     },
+     "openFrom": false,
+     "top": 55,
+     "textAlign": "center",
+     "left": -1,
+     "color": "#0f0708"
+    },
+    {
+     "id": "WJZ2al6Y",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 58,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "8Y18",
+      "placeholder": "",
+      "title": "单号",
+      "type": "random",
+      "value": "202508313330",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'date:YYYYMMDD',4",
+      "randomFormat": [
+       "date:YYYYMMDD",
+       4
+      ],
+      "typeUrl": ""
+     },
+     "openFrom": false,
+     "top": 233,
+     "textAlign": "center",
+     "color": "#fefffd",
+     "left": 0
+    },
+    {
+     "id": "Gpn2Tje2",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "9INA",
+      "placeholder": "",
+      "title": "轮播",
+      "type": "text",
+      "value": "力传媒一将带您进入高潮模式一请系好安全带一向性福"
+     },
+     "top": 384,
+     "left": 189,
+     "openFrom": false,
+     "textAlign": "left",
+     "color": "#fdfaff"
+    },
+    {
+     "id": "K02U6TDA",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ZkEM",
+      "placeholder": "",
+      "title": "欲",
+      "type": "radio",
+      "value": "tuce-asset://2aeb9c17761fc9e014e555a89478506081134559d62e7ff3499cf81b1ec56f54.png",
+      "itme": [
+       {
+        "title": "选中",
+        "value": "tuce-asset://2aeb9c17761fc9e014e555a89478506081134559d62e7ff3499cf81b1ec56f54.png"
+       },
+       {
+        "title": "未选中",
+        "value": "tuce-asset://96379598ff22beb7cb0599135169bd1e819ec696618d0688bef02b8cb4b3d4ae.png"
+       }
+      ]
+     },
+     "openFrom": false,
+     "top": 761,
+     "left": 116,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageWidth": 314,
+     "imageHeight": 314
+    },
+    {
+     "id": "cb901I5e",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Z48b",
+      "placeholder": "",
+      "title": "爱",
+      "type": "radio",
+      "value": "tuce-asset://570bedfc087e69900c78165731ffad1c0bd895a282023b7545d75efd5891f223.png",
+      "itme": [
+       {
+        "title": "选中",
+        "value": "tuce-asset://ae22ddbaa528e1f8f74e6b628a3dfbad231f25bb2e0c0d6cf536149d1f854879.png"
+       },
+       {
+        "title": "未选中",
+        "value": "tuce-asset://570bedfc087e69900c78165731ffad1c0bd895a282023b7545d75efd5891f223.png"
+       }
+      ]
+     },
+     "openFrom": false,
+     "top": 761,
+     "left": 869,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageWidth": 314,
+     "imageHeight": 314
+    },
+    {
+     "id": "fvVb0Ypt",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "XBFm",
+      "placeholder": "",
+      "title": "性",
+      "type": "radio",
+      "value": "tuce-asset://69f5c00bcedb07dda16596a73d62dc07c034a899b96406776972a4d78a030bd1.png",
+      "itme": [
+       {
+        "title": "选中",
+        "value": "tuce-asset://2a3603f9af088b195c4bc31ba3edfc2442f1253c0f96c0de4d59d3abdab57a7d.png"
+       },
+       {
+        "title": "未选中",
+        "value": "tuce-asset://69f5c00bcedb07dda16596a73d62dc07c034a899b96406776972a4d78a030bd1.png"
+       }
+      ]
+     },
+     "openFrom": false,
+     "top": 1568,
+     "left": 116,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageWidth": 314,
+     "imageHeight": 314
+    },
+    {
+     "id": "21Km9WRp",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "mxcX",
+      "placeholder": "",
+      "title": "单",
+      "type": "radio",
+      "value": "tuce-asset://45a834d186186ea86c526f89ac370f5d38b7746383e5a2e148ed166147cdc053.png",
+      "itme": [
+       {
+        "title": "选中",
+        "value": "tuce-asset://45a834d186186ea86c526f89ac370f5d38b7746383e5a2e148ed166147cdc053.png"
+       },
+       {
+        "title": "未选中",
+        "value": "tuce-asset://2d87bfa5538ea8a583fc551098517b5fee3ddc7cfee25c7035134cd878cee5ee.png"
+       }
+      ]
+     },
+     "openFrom": false,
+     "top": 1569,
+     "left": 870,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageWidth": 314
+    },
+    {
+     "id": "lReqyTr5",
+     "title": 8,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "blnw",
+      "placeholder": "",
+      "title": "认证",
+      "type": "text",
+      "value": "酒店"
+     },
+     "openFrom": false,
+     "top": 1186,
+     "textAlign": "right",
+     "left": 356,
+     "fontWeight": "600",
+     "color": "#0e0216",
+     "fieldEndTitle": "认证",
+     "fieldEndTitleCss": {}
+    },
+    {
+     "id": "iEWaPLYa",
+     "title": 9,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 62,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Uecr",
+      "placeholder": "",
+      "title": "剩余时间",
+      "type": "text",
+      "value": "00:01:47"
+     },
+     "openFrom": false,
+     "top": 1300,
+     "textAlign": "center",
+     "left": -2,
+     "color": "#fafdf6",
+     "textDecoration": "none"
+    },
+    {
+     "id": "o1gaYpUh",
+     "title": 10,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "G2jT",
+      "placeholder": "",
+      "title": "通知",
+      "type": "text",
+      "value": "寒冬之寂酒店认证成功"
+     },
+     "openFrom": false,
+     "top": 2263,
+     "left": 190,
+     "color": "#fffffe"
+    },
+    {
+     "id": "HpOW7N42",
+     "title": "卡片11",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "top": 2555,
+     "width": 222,
+     "textAlign": "center",
+     "display": "flex",
+     "justifyContent": "no",
+     "marginTop": -144,
+     "marginLeft": 181
+    },
+    {
+     "id": "sBkIrzWK",
+     "title": 12,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 17,
+     "width": null,
+     "paddingRight": 17,
+     "paddingBottom": 5,
+     "paddingTop": 7,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 29,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "RGuq",
+      "placeholder": "",
+      "title": "消息数",
+      "type": "text",
+      "value": "99+"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "pids": "HpOW7N42",
+     "color": "#fefefe",
+     "fontFamily": "WC_IH",
+     "backgroundColor": "#fa3a2f",
+     "borderRadius": 30
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "2a3603f9af088b195c4bc31ba3edfc2442f1253c0f96c0de4d59d3abdab57a7d.png": {
+    "sha256": "2a3603f9af088b195c4bc31ba3edfc2442f1253c0f96c0de4d59d3abdab57a7d",
+    "contentType": "image/png",
+    "bytes": 12486
+   },
+   "2aeb9c17761fc9e014e555a89478506081134559d62e7ff3499cf81b1ec56f54.png": {
+    "sha256": "2aeb9c17761fc9e014e555a89478506081134559d62e7ff3499cf81b1ec56f54",
+    "contentType": "image/png",
+    "bytes": 11354
+   },
+   "2d87bfa5538ea8a583fc551098517b5fee3ddc7cfee25c7035134cd878cee5ee.png": {
+    "sha256": "2d87bfa5538ea8a583fc551098517b5fee3ddc7cfee25c7035134cd878cee5ee",
+    "contentType": "image/png",
+    "bytes": 11660
+   },
+   "45a834d186186ea86c526f89ac370f5d38b7746383e5a2e148ed166147cdc053.png": {
+    "sha256": "45a834d186186ea86c526f89ac370f5d38b7746383e5a2e148ed166147cdc053",
+    "contentType": "image/png",
+    "bytes": 11995
+   },
+   "570bedfc087e69900c78165731ffad1c0bd895a282023b7545d75efd5891f223.png": {
+    "sha256": "570bedfc087e69900c78165731ffad1c0bd895a282023b7545d75efd5891f223",
+    "contentType": "image/png",
+    "bytes": 11989
+   },
+   "60d866d6e5ee2be68e3f52eb49780b6ed5ce853ccd271d7678577015fdea9f0a.jpg": {
+    "sha256": "60d866d6e5ee2be68e3f52eb49780b6ed5ce853ccd271d7678577015fdea9f0a",
+    "contentType": "image/jpeg",
+    "bytes": 364912
+   },
+   "69f5c00bcedb07dda16596a73d62dc07c034a899b96406776972a4d78a030bd1.png": {
+    "sha256": "69f5c00bcedb07dda16596a73d62dc07c034a899b96406776972a4d78a030bd1",
+    "contentType": "image/png",
+    "bytes": 12351
+   },
+   "96379598ff22beb7cb0599135169bd1e819ec696618d0688bef02b8cb4b3d4ae.png": {
+    "sha256": "96379598ff22beb7cb0599135169bd1e819ec696618d0688bef02b8cb4b3d4ae",
+    "contentType": "image/png",
+    "bytes": 11488
+   },
+   "ae22ddbaa528e1f8f74e6b628a3dfbad231f25bb2e0c0d6cf536149d1f854879.png": {
+    "sha256": "ae22ddbaa528e1f8f74e6b628a3dfbad231f25bb2e0c0d6cf536149d1f854879",
+    "contentType": "image/png",
+    "bytes": 11707
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

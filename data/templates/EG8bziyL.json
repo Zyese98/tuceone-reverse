@@ -1,0 +1,111 @@
+{
+ "imagesId": "EG8bziyL",
+ "imageVersion": "e4a33393765b40488858c5746a6834d1",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "604181568843421655",
+  "menuKey": "cae6d762",
+  "title": "QQ转出2",
+  "titleEn": null,
+  "target": "EG8bziyL",
+  "hasRealSpec": true,
+  "imagesVersion": "e4a33393765b40488858c5746a6834d1",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://afee0a9daf89ed4dd06cd52c46336a318326bec337341abf5b99ad8a37ceef49.png",
+   "config": [
+    {
+     "id": "qCBuuhuj",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 130,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "zHzC",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "5000.00",
+      "dataFormat": false,
+      "dataFormatConfigType": "money",
+      "cssConfigLetterSpacing": -6
+     },
+     "openFrom": false,
+     "top": 491,
+     "textAlign": "center",
+     "fieldStartTitle": "¥",
+     "fieldStartTitleCss": {
+      "textSize": 80,
+      "left": -16,
+      "top": -25
+     },
+     "left": 5,
+     "fontFamily": "zhaosangfont",
+     "fontWeight": "400"
+    },
+    {
+     "id": "X6sCNQ8i",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "pA13",
+      "placeholder": "",
+      "title": "内容",
+      "type": "text",
+      "value": "q币(为2*的339购买)"
+     },
+     "openFrom": false,
+     "top": 661,
+     "textAlign": "center",
+     "left": -3,
+     "fontFamily": "qqqing",
+     "color": "#363636"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "afee0a9daf89ed4dd06cd52c46336a318326bec337341abf5b99ad8a37ceef49.png": {
+    "sha256": "afee0a9daf89ed4dd06cd52c46336a318326bec337341abf5b99ad8a37ceef49",
+    "contentType": "image/png",
+    "bytes": 181546
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

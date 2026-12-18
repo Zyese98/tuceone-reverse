@@ -1,0 +1,219 @@
+{
+ "imagesId": "gl10NTD3",
+ "imageVersion": "b9627fda7274cc6fa2b7636287215f6d",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "394128388011508709",
+  "menuKey": "m8989_ce146af7ac3994d6",
+  "title": "模板1",
+  "titleEn": null,
+  "target": "gl10NTD3",
+  "hasRealSpec": true,
+  "imagesVersion": "b9627fda7274cc6fa2b7636287215f6d",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 0,
+   "topShow": 0,
+   "topFromShow": 0
+  },
+  "page": {
+   "height": 1946,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://fc26dce3bdf618f745f35cb86cb64e1aaf90bfa2f52f296f554d441c28ccb372.webp",
+   "config": [
+    {
+     "id": "boqe4cCa",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 129,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "4wPW",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "+1,320.00",
+      "cssConfigLetterSpacing": 2
+     },
+     "openFrom": 0,
+     "color": "#fefdf9",
+     "textAlign": "center",
+     "fieldEndTitle": "美元",
+     "fieldEndTitleCss": {
+      "color": "#fefdf9",
+      "right": -12,
+      "textSize": 50
+     },
+     "top": 269,
+     "left": -9
+    },
+    {
+     "id": "SNJg04AC",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "JBvG",
+      "placeholder": "",
+      "title": "编号",
+      "type": "text",
+      "value": "260917 712",
+      "cssConfigLetterSpacing": -0.7
+     },
+     "openFrom": 0,
+     "color": "#8fe4ba",
+     "top": 1486,
+     "left": 143
+    },
+    {
+     "id": "v8HtFiWR",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 62,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "CaG1",
+      "placeholder": "",
+      "title": "代码",
+      "type": "text",
+      "value": "QQQ PUT",
+      "cssConfigLetterSpacing": -0.3
+     },
+     "openFrom": 0,
+     "color": "#fefdf9",
+     "top": 1549,
+     "left": 115
+    },
+    {
+     "id": "DDZ5Tdeh",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 59,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "bWS5",
+      "placeholder": "",
+      "title": "现价",
+      "type": "text",
+      "value": "0.695",
+      "cssConfigLetterSpacing": -0.6
+     },
+     "openFrom": 0,
+     "color": "#fefdf9",
+     "top": 1550,
+     "left": 570
+    },
+    {
+     "id": "x89soKBt",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 57,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BuBA",
+      "placeholder": "",
+      "title": "平均成本",
+      "type": "text",
+      "value": "已清倉"
+     },
+     "openFrom": 0,
+     "color": "#fefdf9",
+     "top": 1552,
+     "left": 962
+    },
+    {
+     "id": "voFP3QFM",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 38,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "O7Dc",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "2026/09/17 22:09",
+      "cssConfigLetterSpacing": -0.8
+     },
+     "openFrom": 0,
+     "color": "#fefdf9",
+     "textAlign": "left",
+     "top": 1796,
+     "left": 55
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "fc26dce3bdf618f745f35cb86cb64e1aaf90bfa2f52f296f554d441c28ccb372.webp": {
+    "sha256": "fc26dce3bdf618f745f35cb86cb64e1aaf90bfa2f52f296f554d441c28ccb372",
+    "contentType": "image/webp",
+    "bytes": 337414
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

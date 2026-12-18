@@ -1,0 +1,190 @@
+{
+ "imagesId": "DJH8XEh5",
+ "imageVersion": "cee421a1f5ff472a8374ada086e81603",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443666",
+  "menuKey": "locPage75TxWE",
+  "title": "不完整1",
+  "titleEn": null,
+  "target": "DJH8XEh5",
+  "hasRealSpec": true,
+  "imagesVersion": "cee421a1f5ff472a8374ada086e81603",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 469,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://e3969df76147a93568a7430f8b8d6da5d7c435972fef58e0c599ec0a8bc9a5dc.jpg",
+   "config": [
+    {
+     "id": "VHLypqk6",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 200,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 85,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Rw4U",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "text",
+      "value": "M"
+     },
+     "openFrom": false,
+     "top": 95,
+     "left": 97,
+     "fontFamily": "pf",
+     "textAlign": "center",
+     "color": "#fffcfb"
+    },
+    {
+     "id": "tgrnOQ41",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "3MdD",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "Mario Santocchi Bettani"
+     },
+     "openFrom": false,
+     "top": 82,
+     "left": 293,
+     "fontFamily": "sllk1",
+     "fontWeight": "400"
+    },
+    {
+     "id": "5jyVbXyL",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 30,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "LLdo",
+      "placeholder": "",
+      "title": "日期",
+      "type": "date",
+      "value": "2024-12-26T09:45:44.857Z",
+      "format": "DD MMM",
+      "typeDate": "type8"
+     },
+     "openFrom": false,
+     "color": "#7e7e7c",
+     "top": 172,
+     "left": 297,
+     "fontFamily": "xianggang2",
+     "fontWeight": "600"
+    },
+    {
+     "id": "tCnKvxl5",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 500,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NJ1I",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "Argent reçu"
+     },
+     "openFrom": false,
+     "top": 281,
+     "left": 82,
+     "color": "#676769",
+     "fontFamily": "shuzihuobi2"
+    },
+    {
+     "id": "4fQqXK6s",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 600,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "shd0",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "+ 26 €"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 275,
+     "left": 622,
+     "color": "#4e7509",
+     "fontFamily": "xianggang2",
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "e3969df76147a93568a7430f8b8d6da5d7c435972fef58e0c599ec0a8bc9a5dc.jpg": {
+    "sha256": "e3969df76147a93568a7430f8b8d6da5d7c435972fef58e0c599ec0a8bc9a5dc",
+    "contentType": "image/jpeg",
+    "bytes": 36515
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

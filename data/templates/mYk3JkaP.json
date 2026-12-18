@@ -1,0 +1,237 @@
+{
+ "imagesId": "mYk3JkaP",
+ "imageVersion": "b03a054ada83472eb52f0b2491f33907",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445325",
+  "menuKey": "locPageLCMvm4",
+  "title": "到账6",
+  "titleEn": null,
+  "target": "mYk3JkaP",
+  "hasRealSpec": true,
+  "imagesVersion": "b03a054ada83472eb52f0b2491f33907",
+  "templateType": 1,
+  "sortOrder": 52,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#676467",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://6067027011627077a4babc2416f61fba29c1fd26046bffd36a2b0a2fade843c3.jpg",
+   "config": [
+    {
+     "id": "P0C89hFq",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 63,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fnRe",
+      "placeholder": "",
+      "title": "类型",
+      "type": "text",
+      "value": "입금",
+      "typeUrl": ""
+     },
+     "openFrom": false,
+     "top": 370,
+     "left": 67,
+     "color": "#cf2a13"
+    },
+    {
+     "id": "ljWT6Pct",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 95,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ccSe",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "1,079,600",
+      "cssConfigLetterSpacing": 3
+     },
+     "openFrom": false,
+     "top": 464,
+     "left": 78,
+     "color": "#c92913",
+     "fontWeight": "600",
+     "fontFamily": "bilu6",
+     "fieldEndImage": "tuce-asset://829066ba8408b0aad590739b9320bf35f232549b7bff752378e43e955467f754.webp",
+     "fieldEndImageCss": {
+      "width": 40,
+      "top": -3,
+      "left": 16
+     }
+    },
+    {
+     "id": "Xk8aR5qd",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Flol",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2025-07-28T12:13:09.000Z",
+      "format": "YYYY-MM-DD HH:mm:ss",
+      "cssConfiglineHeight": 0,
+      "cssConfigLetterSpacing": -1.5
+     },
+     "openFrom": false,
+     "top": 614,
+     "left": 71,
+     "color": "#8c8c8c",
+     "fontFamily": "guangda"
+    },
+    {
+     "id": "OnlA07tR",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 56,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "73Ck",
+      "placeholder": "",
+      "title": "余额",
+      "type": "text",
+      "value": "1,079,609",
+      "cssConfigLetterSpacing": -2.1
+     },
+     "openFrom": false,
+     "top": 874,
+     "textAlign": "right",
+     "left": -70,
+     "color": "#0a090b",
+     "fontFamily": "guangda",
+     "fieldEndTitle": "원",
+     "fieldEndTitleCss": {
+      "textSize": 54,
+      "right": 3
+     }
+    },
+    {
+     "id": "lV4PJ8a7",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "9hM3",
+      "placeholder": "",
+      "title": "名称",
+      "type": "text",
+      "value": "허경만",
+      "cssConfigLetterSpacing": -3.5
+     },
+     "openFrom": false,
+     "top": 998,
+     "textAlign": "right",
+     "left": -74,
+     "color": "#0a090b"
+    },
+    {
+     "id": "hqrYMDIB",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "hhsx",
+      "placeholder": "",
+      "title": "分类",
+      "type": "text",
+      "value": "타행입금",
+      "cssConfigLetterSpacing": -3.5
+     },
+     "openFrom": false,
+     "top": 1115,
+     "textAlign": "right",
+     "left": -74,
+     "color": "#0a090b"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "6067027011627077a4babc2416f61fba29c1fd26046bffd36a2b0a2fade843c3.jpg": {
+    "sha256": "6067027011627077a4babc2416f61fba29c1fd26046bffd36a2b0a2fade843c3",
+    "contentType": "image/jpeg",
+    "bytes": 50983
+   },
+   "829066ba8408b0aad590739b9320bf35f232549b7bff752378e43e955467f754.webp": {
+    "sha256": "829066ba8408b0aad590739b9320bf35f232549b7bff752378e43e955467f754",
+    "contentType": "image/webp",
+    "bytes": 1592
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

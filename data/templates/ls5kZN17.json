@@ -1,0 +1,360 @@
+{
+ "imagesId": "ls5kZN17",
+ "imageVersion": "19ccb013110a4c3fa0d774a6c6888d4d",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443509",
+  "menuKey": "locPageYkvNog",
+  "title": "转账发送中",
+  "titleEn": null,
+  "target": "ls5kZN17",
+  "hasRealSpec": true,
+  "imagesVersion": "19ccb013110a4c3fa0d774a6c6888d4d",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#133a57",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://82697c5ee186d09ef7cea3e153e7a87631567792b9135a5b710be74af1f945f0.jpg",
+   "config": [
+    {
+     "id": "tA8gsRkk",
+     "title": "盒子1",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": null,
+     "width": 1300,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "MbAB",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "4Au8",
+        "placeholder": "",
+        "title": "时间",
+        "type": "text",
+        "value": "2024-05-02 9:24:49 pm",
+        "dataFormat": false,
+        "typeDate": "1",
+        "cssConfigLetterSpacing": -20
+       },
+       {
+        "field": "UZ15",
+        "placeholder": "",
+        "title": "币种图标",
+        "type": "file",
+        "value": "tuce-asset://bf96e1d9218a06cf758dea57037585bf41c4f1683bddd508a17b39649e002536.png"
+       },
+       {
+        "field": "aDiz",
+        "placeholder": "",
+        "title": "币种",
+        "type": "text",
+        "value": "BTC"
+       },
+       {
+        "field": "1mfc",
+        "placeholder": "",
+        "title": "数量",
+        "type": "text",
+        "value": "-BTC 0.0291689"
+       },
+       {
+        "field": "1P6i",
+        "placeholder": "",
+        "title": "ID",
+        "type": "text",
+        "value": "--"
+       },
+       {
+        "field": "sizX",
+        "placeholder": "",
+        "title": "状态",
+        "type": "text",
+        "value": "Pending"
+       },
+       {
+        "field": "yyVX",
+        "placeholder": "",
+        "title": "手续费",
+        "type": "text",
+        "value": "0.0005"
+       }
+      ]
+     },
+     "openFrom": false,
+     "backgroundColor": "",
+     "height": 634,
+     "marginBottom": null,
+     "fieldStartImage": "tuce-asset://150ebaacb91b073b1a257ef230137627e06314c52ab83daca866d89fb01bf9eb.jpg",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "9wbeFGFz",
+     "title": "盒子字典2",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 700,
+     "fontSize": 47,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "4Au8",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "2024-05-02 9:24:49 pm",
+      "dataFormat": false,
+      "typeDate": "1",
+      "cssConfigLetterSpacing": -20
+     },
+     "openFrom": false,
+     "pids": "tA8gsRkk",
+     "textAlign": "right",
+     "color": "#7f7d7c",
+     "top": 43,
+     "left": 580,
+     "fontFamily": "mlxy4",
+     "fontWeight": "400"
+    },
+    {
+     "id": "wpqOKU8g",
+     "title": "盒子字典3",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 200,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "UZ15",
+      "placeholder": "",
+      "title": "币种图标",
+      "type": "file",
+      "value": "tuce-asset://bf96e1d9218a06cf758dea57037585bf41c4f1683bddd508a17b39649e002536.png"
+     },
+     "openFrom": false,
+     "pids": "tA8gsRkk",
+     "textAlign": "right",
+     "imageWidth": 88,
+     "top": 137,
+     "left": -30,
+     "imageBorderRadius": 999,
+     "imageHeight": 88
+    },
+    {
+     "id": "joPDmTsu",
+     "title": "盒子字典4",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 400,
+     "fontSize": 52,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "aDiz",
+      "placeholder": "",
+      "title": "币种",
+      "type": "text",
+      "value": "BTC"
+     },
+     "openFrom": false,
+     "pids": "tA8gsRkk",
+     "top": 154,
+     "left": 140,
+     "color": "#173657",
+     "fontWeight": "400",
+     "fontFamily": "mlxy4"
+    },
+    {
+     "id": "ypGm53WO",
+     "title": "盒子字典5",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 54,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "1mfc",
+      "placeholder": "",
+      "title": "数量",
+      "type": "text",
+      "value": "-BTC 0.0291689"
+     },
+     "openFrom": false,
+     "pids": "tA8gsRkk",
+     "textAlign": "right",
+     "top": 150,
+     "left": 678,
+     "color": "#133553",
+     "fontFamily": "mlxy4"
+    },
+    {
+     "id": "21fht3ww",
+     "title": "盒子字典6",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1000,
+     "fontSize": 54,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "1P6i",
+      "placeholder": "",
+      "title": "ID",
+      "type": "text",
+      "value": "--"
+     },
+     "openFrom": false,
+     "pids": "tA8gsRkk",
+     "top": 273,
+     "textAlign": "right",
+     "color": "#2a444d",
+     "fontFamily": "mlxy4",
+     "left": 278
+    },
+    {
+     "id": "eb5PRXi0",
+     "title": "盒子字典7",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 500,
+     "fontSize": 48,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "sizX",
+      "placeholder": "",
+      "title": "状态",
+      "type": "text",
+      "value": "Pending"
+     },
+     "openFrom": false,
+     "top": 376,
+     "pids": "tA8gsRkk",
+     "textAlign": "right",
+     "left": 781,
+     "color": "#173b54",
+     "fontFamily": "mlxy3"
+    },
+    {
+     "id": "WZQOOtmh",
+     "title": "盒子字典8",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 500,
+     "fontSize": 54,
+     "zIndex": 23,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "yyVX",
+      "placeholder": "",
+      "title": "手续费",
+      "type": "text",
+      "value": "0.0005"
+     },
+     "openFrom": false,
+     "pids": "tA8gsRkk",
+     "top": 472,
+     "textAlign": "right",
+     "left": 779,
+     "color": "#0b3a60",
+     "fontFamily": "tw1",
+     "fontWeight": "600",
+     "fieldStartImage": "tuce-asset://f38e8a8ea9c1acc633447ada80ff13d2e0898bef3dfa55abecd24811f7bd8815.png",
+     "fieldStartImageCss": {
+      "width": 36,
+      "right": 2,
+      "top": 2
+     }
+    }
+   ],
+   "boxTop": 450,
+   "boxHeight": 1980
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "150ebaacb91b073b1a257ef230137627e06314c52ab83daca866d89fb01bf9eb.jpg": {
+    "sha256": "150ebaacb91b073b1a257ef230137627e06314c52ab83daca866d89fb01bf9eb",
+    "contentType": "image/jpeg",
+    "bytes": 38050
+   },
+   "82697c5ee186d09ef7cea3e153e7a87631567792b9135a5b710be74af1f945f0.jpg": {
+    "sha256": "82697c5ee186d09ef7cea3e153e7a87631567792b9135a5b710be74af1f945f0",
+    "contentType": "image/jpeg",
+    "bytes": 55214
+   },
+   "bf96e1d9218a06cf758dea57037585bf41c4f1683bddd508a17b39649e002536.png": {
+    "sha256": "bf96e1d9218a06cf758dea57037585bf41c4f1683bddd508a17b39649e002536",
+    "contentType": "image/png",
+    "bytes": 30381
+   },
+   "f38e8a8ea9c1acc633447ada80ff13d2e0898bef3dfa55abecd24811f7bd8815.png": {
+    "sha256": "f38e8a8ea9c1acc633447ada80ff13d2e0898bef3dfa55abecd24811f7bd8815",
+    "contentType": "image/png",
+    "bytes": 7149
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

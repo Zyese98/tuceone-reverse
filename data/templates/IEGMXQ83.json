@@ -1,0 +1,200 @@
+{
+ "imagesId": "IEGMXQ83",
+ "imageVersion": "99378e9474ba4abeb9a23ddc83314e3a",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "600596463419920504",
+  "menuKey": "locPageBBQqom",
+  "title": "样式1",
+  "titleEn": null,
+  "target": "IEGMXQ83",
+  "hasRealSpec": true,
+  "imagesVersion": "99378e9474ba4abeb9a23ddc83314e3a",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 1290,
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://5eb6a27ed81cde965e066d5ec569ef4f73b8831715041a03557397e3247cb6ad.png",
+   "config": [
+    {
+     "id": "o7zUSuy0",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xZJu",
+      "placeholder": "",
+      "title": "图片1",
+      "type": "file",
+      "value": "tuce-asset://0a8228604e83ecb9fc5867410a59dd711afd2bb656bc5719275e21f4e0b550b9.webp",
+      "cssConfigRotateDeg": -100
+     },
+     "openFrom": false,
+     "top": 51,
+     "left": 173,
+     "imageHeight": null,
+     "imageWidth": 150
+    },
+    {
+     "id": "JnHVhdej",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 105,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BZfZ",
+      "placeholder": "",
+      "title": "单位",
+      "type": "text",
+      "value": "中国银监会",
+      "cssConfigLetterSpacing": 9.3,
+      "cssConfigFilter": 0.8
+     },
+     "openFrom": false,
+     "top": 66,
+     "left": 1,
+     "fontFamily": "AlipayNumber",
+     "textAlign": "center"
+    },
+    {
+     "id": "KhZoPuv6",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "wN75",
+      "placeholder": "",
+      "title": "图片2",
+      "type": "file",
+      "value": "tuce-asset://dda2a5b8ac4efe7f1e2019d14143372d8f708f4b150d8e3084de154c1fa2170f.png"
+     },
+     "openFrom": false,
+     "top": 256,
+     "left": -66,
+     "imageHeight": 580,
+     "textAlign": "center",
+     "imageWidth": 460
+    },
+    {
+     "id": "XAQALG71",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 80,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "nRlJ",
+      "placeholder": "",
+      "title": "姓名",
+      "type": "text",
+      "value": "张三",
+      "cssConfigLetterSpacing": 3.5,
+      "cssConfigFilter": 0.8
+     },
+     "openFrom": false,
+     "top": 915,
+     "left": 22,
+     "textAlign": "center"
+    },
+    {
+     "id": "2WOtwGGw",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 80,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "2nVW",
+      "placeholder": "",
+      "title": "工号",
+      "type": "text",
+      "value": "5117",
+      "cssConfigFilter": 0.8
+     },
+     "openFrom": false,
+     "top": 1036,
+     "left": 19,
+     "fontFamily": "guangda",
+     "textAlign": "center"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "0a8228604e83ecb9fc5867410a59dd711afd2bb656bc5719275e21f4e0b550b9.webp": {
+    "sha256": "0a8228604e83ecb9fc5867410a59dd711afd2bb656bc5719275e21f4e0b550b9",
+    "contentType": "image/webp",
+    "bytes": 39360
+   },
+   "5eb6a27ed81cde965e066d5ec569ef4f73b8831715041a03557397e3247cb6ad.png": {
+    "sha256": "5eb6a27ed81cde965e066d5ec569ef4f73b8831715041a03557397e3247cb6ad",
+    "contentType": "image/png",
+    "bytes": 312825
+   },
+   "dda2a5b8ac4efe7f1e2019d14143372d8f708f4b150d8e3084de154c1fa2170f.png": {
+    "sha256": "dda2a5b8ac4efe7f1e2019d14143372d8f708f4b150d8e3084de154c1fa2170f",
+    "contentType": "image/png",
+    "bytes": 131944
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

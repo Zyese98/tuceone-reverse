@@ -1,0 +1,210 @@
+{
+ "imagesId": "omQ3g1wt",
+ "imageVersion": "5a478937d0724b5ebef777f0c6a0cd8a",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446724__213_0",
+  "menuKey": "locPageKn828l",
+  "title": "到账",
+  "titleEn": null,
+  "target": "omQ3g1wt",
+  "hasRealSpec": true,
+  "imagesVersion": "5a478937d0724b5ebef777f0c6a0cd8a",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2709,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://478564100ae2250e0bb4f4ce79abbc8f3de4ae998e9c5c8ba4c8c751ebfed981.png",
+   "config": [
+    {
+     "id": "tfXbJgQM",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 75,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "k6dK",
+      "placeholder": "",
+      "title": "交易金额",
+      "type": "text",
+      "value": "15.00",
+      "cssConfigLetterSpacing": 3.6
+     },
+     "openFrom": false,
+     "top": 541,
+     "textAlign": "center",
+     "left": 5,
+     "color": "#000000",
+     "fontFamily": "bilu7",
+     "fontWeight": "600",
+     "fieldStartImage": "tuce-asset://bdc7d33ccbe2ba385b5e86c3f7d7bb20efeded95d2fec4d0db399c5224c25d5f.png",
+     "fieldStartImageCss": {
+      "width": 105,
+      "right": 2,
+      "top": 3
+     }
+    },
+    {
+     "id": "PE1YEZ58",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "D2l7",
+      "placeholder": "",
+      "title": "交易内容",
+      "type": "text",
+      "value": "From ZW INSIGHTS LIM KJ",
+      "cssConfigLetterSpacing": 1.2
+     },
+     "openFrom": false,
+     "top": 652,
+     "textAlign": "center",
+     "color": "#000000",
+     "left": 0,
+     "fontFamily": "bilu7",
+     "fontWeight": "600"
+    },
+    {
+     "id": "8TuOoQMx",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "4vY7",
+      "placeholder": "",
+      "title": "显示为",
+      "type": "text",
+      "value": "From ZW INSIGHTS LIM KJ",
+      "cssConfigLetterSpacing": 1.8
+     },
+     "openFrom": false,
+     "top": 1147,
+     "left": 137,
+     "color": "#000100",
+     "fontWeight": "600",
+     "fontFamily": "bilu7"
+    },
+    {
+     "id": "49StM1fp",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "kOIG",
+      "placeholder": "",
+      "title": "日期",
+      "type": "date",
+      "value": "2026-01-10T12:55:05.123Z",
+      "format": "DD MMM YYYY",
+      "typeDate": "type8",
+      "cssConfigLetterSpacing": 3
+     },
+     "openFrom": false,
+     "top": 1396,
+     "left": 139,
+     "fontWeight": "600",
+     "color": "#000002",
+     "fontFamily": "bilu7"
+    },
+    {
+     "id": "nrFzWuSH",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "MBqL",
+      "placeholder": "",
+      "title": "详情",
+      "type": "text",
+      "value": "KJ",
+      "cssConfigLetterSpacing": 1.8
+     },
+     "openFrom": false,
+     "top": 1696,
+     "color": "#000000",
+     "fontWeight": "600",
+     "fontFamily": "bilu7",
+     "left": 137
+    }
+   ],
+   "topPosition": "absolute"
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "478564100ae2250e0bb4f4ce79abbc8f3de4ae998e9c5c8ba4c8c751ebfed981.png": {
+    "sha256": "478564100ae2250e0bb4f4ce79abbc8f3de4ae998e9c5c8ba4c8c751ebfed981",
+    "contentType": "image/png",
+    "bytes": 216528
+   },
+   "bdc7d33ccbe2ba385b5e86c3f7d7bb20efeded95d2fec4d0db399c5224c25d5f.png": {
+    "sha256": "bdc7d33ccbe2ba385b5e86c3f7d7bb20efeded95d2fec4d0db399c5224c25d5f",
+    "contentType": "image/png",
+    "bytes": 7782
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

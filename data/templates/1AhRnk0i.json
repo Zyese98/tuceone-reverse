@@ -1,0 +1,232 @@
+{
+ "imagesId": "1AhRnk0i",
+ "imageVersion": "be2d98e55d794e2da5a3cb53cfc77f71",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444184__312_0",
+  "menuKey": "locPagepMUQCA",
+  "title": "收款1",
+  "titleEn": null,
+  "target": "1AhRnk0i",
+  "hasRealSpec": true,
+  "imagesVersion": "be2d98e55d794e2da5a3cb53cfc77f71",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://e117413b9ad9c3ef681ab98246938994be5e90870a06c88c72ed1a20f6ec7319.png",
+   "config": [
+    {
+     "id": "Meyc2rTP",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 80,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Ts18",
+      "placeholder": "",
+      "title": "机构",
+      "type": "text",
+      "value": "제이에이주식회사",
+      "cssConfigLetterSpacing": -2.2
+     },
+     "openFrom": false,
+     "top": 48,
+     "left": 86,
+     "fontFamily": "WC_IH",
+     "fontWeight": "600",
+     "color": "#242423"
+    },
+    {
+     "id": "HpEjuZSH",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NWIu",
+      "placeholder": "",
+      "title": "备注",
+      "type": "text",
+      "value": "메모할 수 있어요. (최대 20자)",
+      "cssConfigLetterSpacing": -1.4
+     },
+     "openFrom": false,
+     "top": 189,
+     "left": 87,
+     "fontFamily": "WC_AZ",
+     "fieldEndImage": "tuce-asset://79a7b32f0f9c3284a6f4cef41557ebb6d635fde50331ae0a96a7ab79c1f48144.webp",
+     "fieldEndImageCss": {
+      "width": 53,
+      "left": 25
+     },
+     "color": "#a5a6a6"
+    },
+    {
+     "id": "dY26G2sI",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "luH1",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2025-03-01T08:18:04.761Z",
+      "format": "YYYY.MM.DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "top": 463,
+     "textAlign": "right",
+     "left": -115,
+     "fontFamily": "xianggang2",
+     "color": "#20201f"
+    },
+    {
+     "id": "FeEhZNpR",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "3lHj",
+      "placeholder": "",
+      "title": "分类",
+      "type": "text",
+      "value": "일반입금",
+      "cssConfigLetterSpacing": -1.5
+     },
+     "openFrom": false,
+     "top": 599,
+     "textAlign": "right",
+     "left": -118,
+     "fontFamily": "WC_IH",
+     "color": "#202020"
+    },
+    {
+     "id": "yNSGwIOV",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "oSpw",
+      "placeholder": "",
+      "title": "交易金额",
+      "type": "text",
+      "value": "57,500,000"
+     },
+     "openFrom": false,
+     "top": 806,
+     "textAlign": "right",
+     "left": -159,
+     "color": "#0788d9",
+     "fontFamily": "xianggang2",
+     "fontWeight": "600"
+    },
+    {
+     "id": "R7T1lBT0",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "0VJf",
+      "placeholder": "",
+      "title": "交易后余额",
+      "type": "text",
+      "value": "58,345,482원"
+     },
+     "openFrom": false,
+     "top": 941,
+     "textAlign": "right",
+     "left": -117,
+     "fontFamily": "xianggang2",
+     "color": "#2b2b2a"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "79a7b32f0f9c3284a6f4cef41557ebb6d635fde50331ae0a96a7ab79c1f48144.webp": {
+    "sha256": "79a7b32f0f9c3284a6f4cef41557ebb6d635fde50331ae0a96a7ab79c1f48144",
+    "contentType": "image/webp",
+    "bytes": 2062
+   },
+   "e117413b9ad9c3ef681ab98246938994be5e90870a06c88c72ed1a20f6ec7319.png": {
+    "sha256": "e117413b9ad9c3ef681ab98246938994be5e90870a06c88c72ed1a20f6ec7319",
+    "contentType": "image/png",
+    "bytes": 45553
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

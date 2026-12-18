@@ -1,0 +1,220 @@
+{
+ "imagesId": "BETYcBw4",
+ "imageVersion": "9c1d7d2d5879425b940f1549ccc54b29",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446712",
+  "menuKey": "locPagedGeYiz",
+  "title": "投资记录",
+  "titleEn": null,
+  "target": "BETYcBw4",
+  "hasRealSpec": true,
+  "imagesVersion": "9c1d7d2d5879425b940f1549ccc54b29",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#7b7372",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2787,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://36c936c802653fec04b68349857066d408f6eb9b81c8932cc695bd44d75de7b5.jpg",
+   "config": [
+    {
+     "id": "msbzoQX9",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "GIYo",
+      "placeholder": "",
+      "title": "援疆",
+      "type": "text",
+      "value": "援疆",
+      "cssConfigLetterSpacing": 0.6
+     },
+     "openFrom": false,
+     "color": "#8b2b33",
+     "textAlign": "center",
+     "top": 232,
+     "left": 450
+    },
+    {
+     "id": "cfBC1BgF",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "YZjw",
+      "placeholder": "",
+      "title": "新疆电",
+      "type": "text",
+      "value": "新疆电"
+     },
+     "openFrom": false,
+     "color": "#8b2b33",
+     "textAlign": "center",
+     "top": 232,
+     "left": 817
+    },
+    {
+     "id": "KVpGqrjP",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 750,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "44cW",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "对口支援 · 新疆和田地区及兵团第十四师",
+      "cssConfigLetterSpacing": 0.1,
+      "cssConfiglineHeight": 70.9
+     },
+     "openFrom": false,
+     "color": "#131014",
+     "top": 406,
+     "left": 93
+    },
+    {
+     "id": "r297MeWw",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "NBCU",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "直辖市(天津)",
+      "cssConfigLetterSpacing": 0.5
+     },
+     "openFrom": false,
+     "color": "#121214",
+     "top": 583,
+     "left": 93
+    },
+    {
+     "id": "jeWAzkwo",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "9hIl",
+      "placeholder": "",
+      "title": "日收益",
+      "type": "text",
+      "value": "5.00",
+      "cssConfigLetterSpacing": 2.6
+     },
+     "openFrom": false,
+     "color": "#8e2c29",
+     "top": 730,
+     "left": 280,
+     "fontWeight": "600",
+     "fieldEndTitle": "%",
+     "fieldEndTitleCss": {
+      "textSize": 36
+     }
+    },
+    {
+     "id": "TWCNnbEi",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "G4Fw",
+      "placeholder": "",
+      "title": "参与时间",
+      "type": "date",
+      "value": "2025-12-07T12:42:51.000Z",
+      "cssConfigLetterSpacing": -0.2,
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "color": "#77363e",
+     "top": 837,
+     "left": 327
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "36c936c802653fec04b68349857066d408f6eb9b81c8932cc695bd44d75de7b5.jpg": {
+    "sha256": "36c936c802653fec04b68349857066d408f6eb9b81c8932cc695bd44d75de7b5",
+    "contentType": "image/jpeg",
+    "bytes": 823423
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

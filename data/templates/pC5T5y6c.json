@@ -1,0 +1,98 @@
+{
+ "imagesId": "pC5T5y6c",
+ "imageVersion": "1a0510aac817463eb838426a44a5004d",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "605114786908213411",
+  "menuKey": "d82e8b3e",
+  "title": "提现申请3",
+  "titleEn": null,
+  "target": "pC5T5y6c",
+  "hasRealSpec": true,
+  "imagesVersion": "1a0510aac817463eb838426a44a5004d",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://336faf9dbf85d95be67f6e6b05a4f752d7f8f92bf5b72ea98280543559f988dd.png",
+   "config": [
+    {
+     "id": "RhB0E7Mv",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xEvx",
+      "placeholder": "",
+      "title": "兑换票数",
+      "type": "text",
+      "value": "兑换票数8,978"
+     },
+     "openFrom": false,
+     "color": "#98969f",
+     "top": 438,
+     "left": 121
+    },
+    {
+     "id": "OlNHiudg",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BPkL",
+      "placeholder": "",
+      "title": "标题",
+      "type": "text",
+      "value": "京腾文化传媒-线路一"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "top": 8,
+     "left": -3
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "336faf9dbf85d95be67f6e6b05a4f752d7f8f92bf5b72ea98280543559f988dd.png": {
+    "sha256": "336faf9dbf85d95be67f6e6b05a4f752d7f8f92bf5b72ea98280543559f988dd",
+    "contentType": "image/png",
+    "bytes": 135766
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

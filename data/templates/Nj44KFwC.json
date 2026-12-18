@@ -1,0 +1,1272 @@
+{
+ "imagesId": "Nj44KFwC",
+ "imageVersion": "f12ee477be034b5caa40e6d95e6160dc",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443572",
+  "menuKey": "locPagevMHXuo",
+  "title": "持仓",
+  "titleEn": null,
+  "target": "Nj44KFwC",
+  "hasRealSpec": true,
+  "imagesVersion": "f12ee477be034b5caa40e6d95e6160dc",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#f13035",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2731,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://d90d75f042829da078d25911547f94a007ae5f4c09f0c539ab882585fa7fcc58.png",
+   "config": [
+    {
+     "id": "OPGWtuKT",
+     "title": 32,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 64,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "41Cf",
+      "placeholder": "",
+      "title": "证券名",
+      "type": "text",
+      "value": "中国银河证券",
+      "cssConfigLetterSpacing": -2.2
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "top": 34,
+     "left": 25,
+     "fontFamily": "Microsoft JhengHei UI",
+     "fontWeight": "600",
+     "color": "#dcfafa",
+     "fieldEndImage": "tuce-asset://194427a12a1b6861bb9e8a4544f4ebf3cb3f649770b884af455c962abffa6a43.png",
+     "fieldEndImageCss": {
+      "width": 50,
+      "left": 24,
+      "top": 15
+     }
+    },
+    {
+     "id": "XLXZ5Vg7",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "AXaa",
+      "placeholder": "",
+      "title": "持有用户",
+      "type": "text",
+      "value": "暖暖夏"
+     },
+     "openFrom": false,
+     "top": 85,
+     "textAlign": "center",
+     "color": "#edeee8",
+     "left": 1,
+     "fontFamily": "zhaosangfont"
+    },
+    {
+     "id": "2R8RG1ZV",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 700,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BFJf",
+      "placeholder": "",
+      "title": "股种",
+      "type": "text",
+      "value": "人民币账户 A股"
+     },
+     "openFrom": false,
+     "top": 332,
+     "left": 119,
+     "color": "#282b23"
+    },
+    {
+     "id": "EpdPHHdx",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 400,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "orEM",
+      "placeholder": "",
+      "title": "仓位",
+      "type": "text",
+      "value": "仓位 99.0%"
+     },
+     "openFrom": false,
+     "top": 334,
+     "textAlign": "right",
+     "left": 857,
+     "color": "#464d50"
+    },
+    {
+     "id": "95z7tpqy",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 450,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 56,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "yluK",
+      "placeholder": "",
+      "title": "总资产",
+      "type": "text",
+      "value": "695,923.10",
+      "cssConfigLetterSpacing": -1.5
+     },
+     "openFrom": false,
+     "fontFamily": "zhaosangfont",
+     "top": 543,
+     "left": 26,
+     "color": "#272725",
+     "textAlign": "left"
+    },
+    {
+     "id": "a63Z6VSI",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 400,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "jHW1",
+      "placeholder": "",
+      "title": "浮动",
+      "type": "text",
+      "value": "-5,238.36"
+     },
+     "openFrom": false,
+     "top": 543,
+     "color": "#2093e7",
+     "textAlign": "left",
+     "left": 424,
+     "fontFamily": "zhaosangfont"
+    },
+    {
+     "id": "8Qv3bEgm",
+     "title": "颜色6",
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "7xZy",
+      "placeholder": "",
+      "title": "浮动盈亏",
+      "type": "radio",
+      "value": "#548cd6",
+      "itme": [
+       {
+        "title": "盈利",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏损",
+        "value": "#548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pidsSet": "a63Z6VSI",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    },
+    {
+     "id": "DrrMzQft",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": null,
+     "width": null,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "rSg6",
+      "placeholder": "",
+      "title": "参考盈亏",
+      "type": "text",
+      "value": "+31,503.00"
+     },
+     "openFrom": false,
+     "top": null,
+     "textAlign": "center",
+     "left": null,
+     "color": "#d11c41",
+     "display": "inline-block",
+     "pids": "eKIjtuAo",
+     "fontFamily": "zhaosangfont"
+    },
+    {
+     "id": "uDisqPnK",
+     "title": 8,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": null,
+     "width": null,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 40,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "XnhY",
+      "placeholder": "",
+      "title": "百分比",
+      "type": "text",
+      "value": "3.73%"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "pids": "eKIjtuAo",
+     "color": "#d11c41",
+     "fontFamily": "zhaosangfont",
+     "left": 17,
+     "top": 9
+    },
+    {
+     "id": "eKIjtuAo",
+     "title": "卡片9",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "activate": "loc",
+     "paddingTop": 30,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "display": "flex",
+     "top": 555,
+     "justifyContent": "no",
+     "textAlign": "left",
+     "marginTop": -10,
+     "marginLeft": 820,
+     "width": null
+    },
+    {
+     "id": "iljUaGaE",
+     "title": "颜色10",
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ZqXZ",
+      "placeholder": "",
+      "title": "参考盈亏",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "盈利",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏损",
+        "value": "#548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pidsSet": "DrrMzQft",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    },
+    {
+     "id": "pG7JWG1u",
+     "title": "颜色11",
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "OKj1",
+      "placeholder": "",
+      "title": "百分比颜色",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "红",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "蓝",
+        "value": "#548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pidsSet": "uDisqPnK",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    },
+    {
+     "id": "lQ12kMaq",
+     "title": 12,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 500,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 57,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "vDRA",
+      "placeholder": "",
+      "title": "总市值",
+      "type": "text",
+      "value": "688,752.00",
+      "cssConfigLetterSpacing": -2.2
+     },
+     "openFrom": false,
+     "top": 800,
+     "left": 27,
+     "color": "#2d2d2e",
+     "fontFamily": "zhaosangfont"
+    },
+    {
+     "id": "haJNlnlJ",
+     "title": 13,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 450,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "4J6j",
+      "placeholder": "",
+      "title": "可用",
+      "type": "text",
+      "value": "7,190.10"
+     },
+     "openFrom": false,
+     "top": 801,
+     "textAlign": "left",
+     "left": 423,
+     "color": "#282c2e",
+     "fontFamily": "zhaosangfont"
+    },
+    {
+     "id": "b2rHWyEK",
+     "title": 14,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 500,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "1a7V",
+      "placeholder": "",
+      "title": "可取",
+      "type": "text",
+      "value": "--"
+     },
+     "openFrom": false,
+     "top": 797,
+     "left": 825,
+     "color": "#252b2b",
+     "fontFamily": "zhaosangfont",
+     "textAlign": "left"
+    },
+    {
+     "id": "bazfPGTx",
+     "title": "盒子15",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": null,
+     "width": 1300,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "H7Dt",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "rhdo",
+        "placeholder": "",
+        "title": "股种",
+        "type": "text",
+        "value": "银叶集团 - W",
+        "cssConfigLetterSpacing": -1.5
+       },
+       {
+        "field": "Xvh1",
+        "placeholder": "",
+        "title": "市值",
+        "type": "text",
+        "value": "223,580.00"
+       },
+       {
+        "field": "mUml",
+        "placeholder": "",
+        "title": "盈亏",
+        "type": "text",
+        "value": "11.075.06"
+       },
+       {
+        "field": "mMI7",
+        "placeholder": "",
+        "title": "百分比",
+        "type": "text",
+        "value": "5.187%"
+       },
+       {
+        "field": "hSKJ",
+        "placeholder": "",
+        "title": "持仓",
+        "type": "text",
+        "value": "7600"
+       },
+       {
+        "field": "F6x8",
+        "placeholder": "",
+        "title": "可用",
+        "type": "text",
+        "value": "7600"
+       },
+       {
+        "field": "xRkl",
+        "placeholder": "",
+        "title": "成本",
+        "type": "text",
+        "value": "28.093"
+       },
+       {
+        "field": "0Mn5",
+        "placeholder": "",
+        "title": "现价",
+        "type": "text",
+        "value": "29.550"
+       },
+       {
+        "field": "Xg5H",
+        "placeholder": "",
+        "title": "全部选一遍盈亏",
+        "type": "radio",
+        "value": "#c23a3a",
+        "itme": [
+         {
+          "title": "盈",
+          "value": "#c23a3a"
+         },
+         {
+          "title": "亏",
+          "value": "#548cd6"
+         }
+        ]
+       },
+       {
+        "field": "iMCV",
+        "placeholder": "",
+        "title": "全部选一遍盈亏",
+        "type": "radio",
+        "value": "#c23a3a",
+        "itme": [
+         {
+          "title": "盈",
+          "value": "#c23a3a"
+         },
+         {
+          "title": "亏",
+          "value": "#548cd6 "
+         }
+        ]
+       },
+       {
+        "field": "Z7xu",
+        "placeholder": "",
+        "title": "全部选一遍盈亏",
+        "type": "radio",
+        "value": "#c23a3a",
+        "itme": [
+         {
+          "title": "盈",
+          "value": "#c23a3a"
+         },
+         {
+          "title": "亏",
+          "value": "#548cd6"
+         }
+        ]
+       },
+       {
+        "field": "BDXe",
+        "placeholder": "",
+        "title": "全部选一遍盈亏",
+        "type": "radio",
+        "value": "#c23a3a",
+        "itme": [
+         {
+          "title": "盈",
+          "value": "#c23a3a"
+         },
+         {
+          "title": "亏",
+          "value": " #548cd6"
+         }
+        ]
+       },
+       {
+        "field": "xuF1",
+        "placeholder": "",
+        "title": " 盈亏全部选一遍",
+        "type": "radio",
+        "value": "#c23a3a",
+        "itme": [
+         {
+          "title": " 盈 ",
+          "value": "#c23a3a"
+         },
+         {
+          "title": "亏",
+          "value": "#548cd6"
+         }
+        ]
+       },
+       {
+        "field": "HmAv",
+        "placeholder": "",
+        "title": "全部选一遍盈亏",
+        "type": "radio",
+        "value": "#c23a3a",
+        "itme": [
+         {
+          "title": "盈",
+          "value": "#c23a3a"
+         },
+         {
+          "title": "亏",
+          "value": "#548cd6"
+         }
+        ]
+       },
+       {
+        "field": "ib4J",
+        "placeholder": "",
+        "title": "盈亏",
+        "type": "radio",
+        "value": "#c23a3a",
+        "itme": [
+         {
+          "title": "盈",
+          "value": "#c23a3a"
+         },
+         {
+          "title": "亏",
+          "value": " #548cd6"
+         }
+        ]
+       },
+       {
+        "field": "eBrT",
+        "placeholder": "",
+        "title": "全部选一遍盈亏",
+        "type": "radio",
+        "value": "#c23a3a",
+        "itme": [
+         {
+          "title": "盈",
+          "value": "#c23a3a"
+         },
+         {
+          "title": "亏",
+          "value": "#548cd6"
+         }
+        ]
+       }
+      ]
+     },
+     "openFrom": false,
+     "backgroundColor": "",
+     "height": 197,
+     "marginBottom": null,
+     "fieldStartImage": "tuce-asset://82ae400e1c791ed9c3e29a00332b6ae09f2fcebfe7312b9a2553a27f3c424fd1.webp",
+     "fieldStartImageCss": {
+      "width": 1300,
+      "height": 197
+     }
+    },
+    {
+     "id": "gqrrEhPo",
+     "title": "盒子字典16",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 450,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "rhdo",
+      "placeholder": "",
+      "title": "股种",
+      "type": "text",
+      "value": "银叶集团 - W",
+      "cssConfigLetterSpacing": -1.5
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "top": 9,
+     "left": 25,
+     "color": "#cd3042",
+     "fontWeight": "600",
+     "fontFamily": "Microsoft JhengHei UI"
+    },
+    {
+     "id": "mLC2hwQq",
+     "title": "盒子字典17",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 450,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "Xvh1",
+      "placeholder": "",
+      "title": "市值",
+      "type": "text",
+      "value": "223,580.00"
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "top": 79,
+     "left": 29,
+     "fontFamily": "zhaosangfont",
+     "color": "#c73b46"
+    },
+    {
+     "id": "O5hZK2jR",
+     "title": "盒子字典18",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 400,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "mUml",
+      "placeholder": "",
+      "title": "盈亏",
+      "type": "text",
+      "value": "11.075.06"
+     },
+     "openFrom": false,
+     "color": "#cd3042",
+     "fontFamily": "zhaosangfont",
+     "pids": "bazfPGTx",
+     "left": 244,
+     "top": 6,
+     "textAlign": "right"
+    },
+    {
+     "id": "eHvs4h0s",
+     "title": "盒子字典19",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 400,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "mMI7",
+      "placeholder": "",
+      "title": "百分比",
+      "type": "text",
+      "value": "5.187%"
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "textAlign": "right",
+     "left": 247,
+     "color": "#cd3042",
+     "top": 78,
+     "fontFamily": "zhaosangfont"
+    },
+    {
+     "id": "U3aRvM9H",
+     "title": "盒子字典20",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 400,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "hSKJ",
+      "placeholder": "",
+      "title": "持仓",
+      "type": "text",
+      "value": "7600"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "pids": "bazfPGTx",
+     "left": 558,
+     "color": "#cd3042",
+     "fontFamily": "zhaosangfont",
+     "top": 6
+    },
+    {
+     "id": "MWgdjy1p",
+     "title": "盒子字典21",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 400,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "F6x8",
+      "placeholder": "",
+      "title": "可用",
+      "type": "text",
+      "value": "7600"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "color": "#cd3042",
+     "pids": "bazfPGTx",
+     "fontFamily": "zhaosangfont",
+     "left": 558,
+     "top": 78
+    },
+    {
+     "id": "FjWmXjKm",
+     "title": "盒子字典22",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 400,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "xRkl",
+      "placeholder": "",
+      "title": "成本",
+      "type": "text",
+      "value": "28.093"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "color": "#cd3042",
+     "pids": "bazfPGTx",
+     "top": 7,
+     "left": 873,
+     "fontFamily": "zhaosangfont"
+    },
+    {
+     "id": "X1hV3QAZ",
+     "title": "盒子字典23",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 400,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "0Mn5",
+      "placeholder": "",
+      "title": "现价",
+      "type": "text",
+      "value": "29.550"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "pids": "bazfPGTx",
+     "color": "#cd3042",
+     "left": 872,
+     "top": 78,
+     "fontFamily": "zhaosangfont",
+     "fontWeight": "400"
+    },
+    {
+     "id": "Aa6NzFop",
+     "title": "颜色盒子字典28",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 49,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "Xg5H",
+      "placeholder": "",
+      "title": "全部选一遍盈亏",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "盈",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏",
+        "value": "#548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "pidsSet": "U3aRvM9H",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    },
+    {
+     "id": "T9J4r4kP",
+     "title": "颜色盒子字典29",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "iMCV",
+      "placeholder": "",
+      "title": "全部选一遍盈亏",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "盈",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏",
+        "value": "#548cd6 "
+       }
+      ]
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "pidsSet": "MWgdjy1p",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    },
+    {
+     "id": "X8pb2UA6",
+     "title": "颜色盒子字典30",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "Z7xu",
+      "placeholder": "",
+      "title": "全部选一遍盈亏",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "盈",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏",
+        "value": "#548cd6"
+       }
+      ]
+     },
+     "openFrom": true,
+     "pids": "bazfPGTx",
+     "fieldShow": "none",
+     "fieldShowType": "color",
+     "pidsSet": "FjWmXjKm"
+    },
+    {
+     "id": "ERG67uN7",
+     "title": "颜色盒子字典24",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "BDXe",
+      "placeholder": "",
+      "title": "全部选一遍盈亏",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "盈",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏",
+        "value": " #548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "pidsSet": "gqrrEhPo",
+     "fieldShowType": "color",
+     "fieldShow": "none"
+    },
+    {
+     "id": "OB3UpDiw",
+     "title": "颜色盒子字典25",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "xuF1",
+      "placeholder": "",
+      "title": " 盈亏全部选一遍",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": " 盈 ",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏",
+        "value": "#548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "pidsSet": "mLC2hwQq",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    },
+    {
+     "id": "rtmnzhDu",
+     "title": "颜色盒子字典26",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "HmAv",
+      "placeholder": "",
+      "title": "全部选一遍盈亏",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "盈",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏",
+        "value": "#548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "fieldShow": "none",
+     "fieldShowType": "color",
+     "pidsSet": "O5hZK2jR",
+     "pids": "bazfPGTx"
+    },
+    {
+     "id": "jCJF7EHR",
+     "title": "颜色盒子字典31",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "ib4J",
+      "placeholder": "",
+      "title": "盈亏",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "盈",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏",
+        "value": " #548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "pidsSet": "X1hV3QAZ",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    },
+    {
+     "id": "5XWGL5hl",
+     "title": "颜色盒子字典27",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "eBrT",
+      "placeholder": "",
+      "title": "全部选一遍盈亏",
+      "type": "radio",
+      "value": "#c23a3a",
+      "itme": [
+       {
+        "title": "盈",
+        "value": "#c23a3a"
+       },
+       {
+        "title": "亏",
+        "value": "#548cd6"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pids": "bazfPGTx",
+     "fieldShowType": "color",
+     "fieldShow": "none",
+     "pidsSet": "eHvs4h0s"
+    }
+   ],
+   "boxTop": 1187,
+   "boxHeight": 1254
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "194427a12a1b6861bb9e8a4544f4ebf3cb3f649770b884af455c962abffa6a43.png": {
+    "sha256": "194427a12a1b6861bb9e8a4544f4ebf3cb3f649770b884af455c962abffa6a43",
+    "contentType": "image/png",
+    "bytes": 2634
+   },
+   "82ae400e1c791ed9c3e29a00332b6ae09f2fcebfe7312b9a2553a27f3c424fd1.webp": {
+    "sha256": "82ae400e1c791ed9c3e29a00332b6ae09f2fcebfe7312b9a2553a27f3c424fd1",
+    "contentType": "image/webp",
+    "bytes": 3470
+   },
+   "d90d75f042829da078d25911547f94a007ae5f4c09f0c539ab882585fa7fcc58.png": {
+    "sha256": "d90d75f042829da078d25911547f94a007ae5f4c09f0c539ab882585fa7fcc58",
+    "contentType": "image/png",
+    "bytes": 141494
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

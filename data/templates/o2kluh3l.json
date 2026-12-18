@@ -1,0 +1,260 @@
+{
+ "imagesId": "o2kluh3l",
+ "imageVersion": "92b5f61b79934a8eb424416f1daed51c",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445422",
+  "menuKey": "locPage0qZuzK",
+  "title": "验证3小时",
+  "titleEn": null,
+  "target": "o2kluh3l",
+  "hasRealSpec": true,
+  "imagesVersion": "92b5f61b79934a8eb424416f1daed51c",
+  "templateType": 1,
+  "sortOrder": 14,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#000000",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2664,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://949ef5e9e1d1714f648d2044be02341afe05780354ddf3eabc3420dff16bc753.jpg",
+   "config": [
+    {
+     "id": "MEKnv7cK",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 150,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 57,
+     "zIndex": 3,
+     "fieldConfig": {
+      "field": "vLqr",
+      "placeholder": "",
+      "title": "缩写",
+      "type": "text",
+      "value": "UW"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "top": 762,
+     "color": "#d3fdf9",
+     "fontFamily": "pingguofuhao",
+     "left": 97
+    },
+    {
+     "id": "AoGdPCAq",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "a6j9",
+      "placeholder": "",
+      "title": "背景色",
+      "type": "file",
+      "value": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAABWZkRUNSJJPjAOWrYpkAAAKjSURBVHgB5cRjtCVn2oDh+3mravPY57RtxLYzM0kGydi2bdu2EYxi22bbPH2szap6n2/Vj7PWXr06mWimZ773x3URn/M7fTz2+b9Xlz0Tes5v9ekwAC77b2MAXPbfxgC47L+NAXDZfxsD4LL/Ngbgf5Uo/LcCeKrAYABc9t/GALjsv40BcNl/GwPgsv82BsBl/20MgIiwLwAu2x8MgMv+2xgAl/23MQAu+29jAFz238YAuOy/jQFw2X8bIyIAPFtE4T8F4L8VGJ4qAAPgsv82BsBl/20MgMv+2xgAl/23MQAu+29jAFz238YAuOy/jQFw2X8bA+Cy/zYGwGX/bQyAy/7bGACX/bcxACLCvojCUwXgsmfKALjsv40BcNl/GwPgsv82BsBl/20MgMv+2xgAl/23MQAu+29jAFz238YAuOy/jQFw2X8bA+Cy/zYGwGX/bQyAqrIvGMFlk6zAUwXwdBgAl/23MQAu+29jAFz238YAuOy/jQFw2X8bA+Cy/zYGwGVPhojwVAE8HQbAZf9tDIDL/tsYAJf9tzEALvtvYwBc9t/GKPB4AFw2SYCnCuDpMAAu+29jAFz238YAuOy/jQFw2X8bA+Cy/zYGwGX/bQyAy/7bGACX/bcxAC77b2MAXPbfxgC47L+NAXDZfxujRng8CvwnALislgFw2X8bA+Cy/zYGwGX/bQyAy/7bGACX/bcxAC77b2MAXPbfxgC47L+NAXDZfxsD4LL/NgbAZf9tDIDL/tsYgMdjBZ4qAJc9UwbAZf9tDIDL/tsYAJf9tzEALvtvYwBc9t/GALjsv40BcNmToao8VQBPhwFw2X8bA+Cy/zYGwGX/bQyAy/7bGACX/bcxKvB4AP6/QeGpEoR9EYXHA/B0GACX/bcxAC77b/N/hMYMrregvv0AAAAASUVORK5CYII="
+     },
+     "openFrom": false,
+     "top": 724,
+     "textAlign": "right",
+     "backgroundColor": "",
+     "left": 41,
+     "imageBorderRadius": 999,
+     "imageWidth": 134,
+     "imageHeight": 134
+    },
+    {
+     "id": "5HilcFCm",
+     "title": "遮挡7",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 25,
+     "borderRadius": 30,
+     "openFrom": false,
+     "top": 555,
+     "fieldStartImage": "tuce-asset://65e1a8b98a8cb7d7f2b81d10557391bfd946a77c557476753d56d191ad106ffe.webp",
+     "fieldStartImageCss": {
+      "borderRadius": 999,
+      "width": 65,
+      "height": 65
+     },
+     "marginTop": 255,
+     "marginLeft": 191
+    },
+    {
+     "id": "KHTJ7Bp7",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 59,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "SGh7",
+      "placeholder": "",
+      "title": "到",
+      "type": "text",
+      "value": "To Unlabelled wallet",
+      "cssConfigLetterSpacing": 0.8
+     },
+     "openFrom": false,
+     "top": 732,
+     "color": "#f7f7f7",
+     "left": 294,
+     "fontFamily": "pingguofuhao",
+     "backgroundColor": ""
+    },
+    {
+     "id": "LY50alDV",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Nos7",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "Today, 14:56"
+     },
+     "openFrom": false,
+     "top": 814,
+     "color": "#b3b3b3",
+     "left": 296,
+     "fontFamily": "pingguofuhao"
+    },
+    {
+     "id": "XPsZuhid",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 57,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ffHm",
+      "placeholder": "",
+      "title": "转账数量",
+      "type": "text",
+      "value": "-0.14 ETH"
+     },
+     "openFrom": false,
+     "top": 733,
+     "textAlign": "right",
+     "color": "#fafafc",
+     "left": 793,
+     "fontFamily": "pingguofuhao"
+    },
+    {
+     "id": "hXA275hl",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "3YMJ",
+      "placeholder": "",
+      "title": "价值",
+      "type": "text",
+      "value": "481.20"
+     },
+     "openFrom": false,
+     "top": 813,
+     "textAlign": "right",
+     "color": "#ababab",
+     "left": 793,
+     "fontFamily": "pingguofuhao",
+     "fieldStartImage": "tuce-asset://723c48d2c6f1b8b20b9f9b6d7691b2611e326d8fd51b3987f0295e0b92498c78.webp",
+     "fieldStartImageCss": {
+      "width": 48,
+      "right": 4,
+      "top": 3
+     }
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "65e1a8b98a8cb7d7f2b81d10557391bfd946a77c557476753d56d191ad106ffe.webp": {
+    "sha256": "65e1a8b98a8cb7d7f2b81d10557391bfd946a77c557476753d56d191ad106ffe",
+    "contentType": "image/webp",
+    "bytes": 7030
+   },
+   "723c48d2c6f1b8b20b9f9b6d7691b2611e326d8fd51b3987f0295e0b92498c78.webp": {
+    "sha256": "723c48d2c6f1b8b20b9f9b6d7691b2611e326d8fd51b3987f0295e0b92498c78",
+    "contentType": "image/webp",
+    "bytes": 1948
+   },
+   "949ef5e9e1d1714f648d2044be02341afe05780354ddf3eabc3420dff16bc753.jpg": {
+    "sha256": "949ef5e9e1d1714f648d2044be02341afe05780354ddf3eabc3420dff16bc753",
+    "contentType": "image/jpeg",
+    "bytes": 117542
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

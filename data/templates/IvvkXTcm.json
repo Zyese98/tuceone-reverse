@@ -1,0 +1,683 @@
+{
+ "imagesId": "IvvkXTcm",
+ "imageVersion": "f1eee7cab5d54504951e437c79ad2a73",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447296",
+  "menuKey": "locPageTiXanC",
+  "title": "选择页面",
+  "titleEn": null,
+  "target": "IvvkXTcm",
+  "hasRealSpec": true,
+  "imagesVersion": "f1eee7cab5d54504951e437c79ad2a73",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2661,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://3f2c440376508e9a5a62ca18b1e7fd83e5b3dda780d60fba52f0c95e7344cd09.jpg",
+   "config": [
+    {
+     "id": "v0JFMXIJ",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Fht4",
+      "placeholder": "",
+      "title": "标题",
+      "type": "text",
+      "value": "聚丽文化传媒1",
+      "cssConfigLetterSpacing": 3.6
+     },
+     "openFrom": true,
+     "color": "#19171c",
+     "textAlign": "center",
+     "top": 47,
+     "left": 3,
+     "fontFamily": "WC_IH"
+    },
+    {
+     "id": "RA9TFWoc",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "nigf",
+      "placeholder": "",
+      "title": "项目",
+      "type": "text",
+      "value": "激情约啪",
+      "cssConfigLetterSpacing": 2.4
+     },
+     "openFrom": false,
+     "color": "#fffefd",
+     "textAlign": "center",
+     "top": 172,
+     "left": 0
+    },
+    {
+     "id": "t4wBZ5TJ",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "AUmZ",
+      "placeholder": "",
+      "title": "期数",
+      "type": "random",
+      "value": "202605130322",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'date:YYYYMMDD',4",
+      "randomFormat": [
+       "date:YYYYMMDD",
+       4
+      ],
+      "cssConfigLetterSpacing": -20
+     },
+     "openFrom": false,
+     "color": "#dfcbb0",
+     "top": 355,
+     "left": 46,
+     "fieldStartTitle": "第",
+     "fieldStartTitleCss": {
+      "right": 12,
+      "textSize": null,
+      "top": null,
+      "color": "#fbfbf9"
+     },
+     "fieldEndTitle": "期 截止",
+     "fieldEndTitleCss": {
+      "left": 10,
+      "textSize": null,
+      "color": "#fdfdfd"
+     }
+    },
+    {
+     "id": "nUOqB0pa",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "KPfZ",
+      "placeholder": "",
+      "title": "剩余时间",
+      "type": "text",
+      "value": "00:00:54",
+      "cssConfigLetterSpacing": 8.1,
+      "typeUrl": ""
+     },
+     "top": 350,
+     "left": 867,
+     "openFrom": false,
+     "color": "#e4764d",
+     "textAlign": "right"
+    },
+    {
+     "id": "JycTP6k7",
+     "title": 14,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fcob",
+      "placeholder": "",
+      "title": "单",
+      "type": "radio",
+      "value": "tuce-asset://3adba973126ae7f167b5db9ff03a3647475afa3445f4bc859d43f5c77a6d112c.webp",
+      "itme": [
+       {
+        "title": "未选中",
+        "value": "tuce-asset://3adba973126ae7f167b5db9ff03a3647475afa3445f4bc859d43f5c77a6d112c.webp"
+       },
+       {
+        "title": "选中",
+        "value": "tuce-asset://4eb619fe790cbc873a64f7c16a68f09da92b7dd0591a65ad06cc4278e7b96f47.webp"
+       }
+      ]
+     },
+     "openFrom": false,
+     "color": "",
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "top": 515,
+     "left": 34,
+     "imageWidth": 596,
+     "imageBorderRadius": 9
+    },
+    {
+     "id": "r7Q4c3Ao",
+     "title": 16,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "OGPH",
+      "placeholder": "",
+      "title": "刀",
+      "type": "radio",
+      "value": "tuce-asset://9d23cf83ead515ba4cd99f1350a3f4cd1553d4167aee11ccd308dec527c39de1.webp",
+      "itme": [
+       {
+        "title": "未选中",
+        "value": "tuce-asset://9d23cf83ead515ba4cd99f1350a3f4cd1553d4167aee11ccd308dec527c39de1.webp"
+       },
+       {
+        "title": "选中",
+        "value": "tuce-asset://3d6903e1d54061ff6958ceab91f96f7a4886cfae4bba85b34fd56ee8581796fe.webp"
+       }
+      ]
+     },
+     "openFrom": false,
+     "color": "",
+     "textAlign": "right",
+     "top": 514,
+     "left": 667,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageBorderRadius": 9,
+     "imageWidth": 596
+    },
+    {
+     "id": "bOWmdEMO",
+     "title": 15,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ZzH0",
+      "placeholder": "",
+      "title": "直",
+      "type": "radio",
+      "value": "tuce-asset://56f5e29787a66ea110399639c29f834136c166d751616dea0882c2155fdc3fef.webp",
+      "itme": [
+       {
+        "title": "未选中",
+        "value": "tuce-asset://56f5e29787a66ea110399639c29f834136c166d751616dea0882c2155fdc3fef.webp"
+       },
+       {
+        "title": "选中",
+        "value": "tuce-asset://c112a669b93405641b5dafa1e82fe323bd3fa480034b6a0b6da1f68f266480ff.webp"
+       }
+      ]
+     },
+     "openFrom": false,
+     "color": "",
+     "top": 729,
+     "left": 34,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageBorderRadius": 9,
+     "imageWidth": 596
+    },
+    {
+     "id": "Gi2VeYGW",
+     "title": 17,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Yahj",
+      "placeholder": "",
+      "title": "入",
+      "type": "radio",
+      "value": "tuce-asset://d3d8e23477ef42bcdbe52a42f552e66adae9448fb68fc1e02e8489108dece967.webp",
+      "itme": [
+       {
+        "title": "未选中",
+        "value": "tuce-asset://d3d8e23477ef42bcdbe52a42f552e66adae9448fb68fc1e02e8489108dece967.webp"
+       },
+       {
+        "title": "选中",
+        "value": "tuce-asset://e0f05593a981aa8f65cddf7ff9d44f26fe432cc899edbef3f54a298c6ca0f14f.webp"
+       }
+      ]
+     },
+     "openFrom": false,
+     "color": "",
+     "textAlign": "right",
+     "top": 728,
+     "left": 667,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageBorderRadius": 9,
+     "imageWidth": 596,
+     "imageHeight": null
+    },
+    {
+     "id": "Xv5BMqaJ",
+     "title": "顶盒子5",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 30,
+     "height": 1085,
+     "backgroundColor": "",
+     "color": ""
+    },
+    {
+     "id": "WGGfX7IT",
+     "title": "盒子6",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "eSXZ",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "B9B9",
+        "placeholder": "",
+        "title": "播报用户",
+        "type": "text",
+        "value": "hil**** ess",
+        "cssConfigLetterSpacing": -2.2
+       },
+       {
+        "field": "W3UW",
+        "placeholder": "",
+        "title": "认证名称",
+        "type": "text",
+        "value": "约炮服务",
+        "cssConfigLetterSpacing": 0.9
+       }
+      ],
+      "typeUrl": "url"
+     },
+     "openFrom": false,
+     "height": 136,
+     "backgroundColor": "",
+     "fieldStartImage": "tuce-asset://1af5103ac47f5080fd713e3a13a2a6ad22e1be87df8a8fbda3e7f44dae77a76d.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "IQEi2D2y",
+     "title": "盒子字典7",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "B9B9",
+      "placeholder": "",
+      "title": "播报用户",
+      "type": "text",
+      "value": "hil**** ess",
+      "cssConfigLetterSpacing": -2.2
+     },
+     "openFrom": false,
+     "color": "#dcba96",
+     "pids": "WGGfX7IT",
+     "fieldStartTitle": "恭喜",
+     "fieldStartTitleCss": {
+      "right": 16,
+      "textSize": 46,
+      "color": "#fefdfb"
+     },
+     "fieldEndTitle": "用户",
+     "fieldEndTitleCss": {
+      "textSize": 46,
+      "left": 11,
+      "color": "#fefdfb"
+     },
+     "top": 38,
+     "left": 87
+    },
+    {
+     "id": "SaQBVTkK",
+     "title": "盒子字典8",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "W3UW",
+      "placeholder": "",
+      "title": "认证名称",
+      "type": "text",
+      "value": "约炮服务",
+      "cssConfigLetterSpacing": 0.9
+     },
+     "openFrom": false,
+     "color": "#d7bb99",
+     "textAlign": "right",
+     "pids": "WGGfX7IT",
+     "fieldStartTitle": "完成",
+     "fieldStartTitleCss": {
+      "textSize": 44,
+      "right": 11,
+      "color": "#fefdfb"
+     },
+     "fieldEndTitle": "认证",
+     "fieldEndTitleCss": {
+      "textSize": 44,
+      "left": 11,
+      "color": "#ffffff"
+     },
+     "top": 39,
+     "left": 619
+    },
+    {
+     "id": "LLkSw0pv",
+     "title": 9,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 100,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "JZY9",
+      "placeholder": "",
+      "title": "认证个数",
+      "type": "text",
+      "value": "2"
+     },
+     "openFrom": false,
+     "color": "#e1ca9e",
+     "display": "inline-block",
+     "fieldEndTitle": "",
+     "fieldEndTitleCss": {
+      "left": 10,
+      "color": "#f9f7f6"
+     },
+     "textAlign": "center",
+     "top": 2428,
+     "left": 52,
+     "backgroundColor": ""
+    },
+    {
+     "id": "yZJBD9vx",
+     "title": 10,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "7iYk",
+      "placeholder": "",
+      "title": "总认证",
+      "type": "text",
+      "value": "0",
+      "cssConfigLetterSpacing": 0.6
+     },
+     "openFrom": false,
+     "color": "#ccb59c",
+     "display": "no",
+     "fieldStartTitle": "总认证",
+     "fieldStartTitleCss": {
+      "right": 13,
+      "color": "#fbfcfd"
+     },
+     "fieldEndTitle": "积分",
+     "fieldEndTitleCss": {
+      "left": 13,
+      "color": "#f1f1f1"
+     },
+     "left": 198,
+     "top": 2428
+    },
+    {
+     "id": "3ximL7pc",
+     "title": 12,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Wslz",
+      "placeholder": "",
+      "title": "余额",
+      "type": "text",
+      "value": "0",
+      "cssConfigLetterSpacing": 0.2
+     },
+     "openFrom": false,
+     "color": "#fdfdfd",
+     "textAlign": "right",
+     "top": 2429,
+     "left": 517,
+     "fieldStartTitle": "余额:",
+     "fieldStartTitleCss": {
+      "right": 16
+     }
+    },
+    {
+     "id": "uLJYF9SG",
+     "title": 13,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "viWb",
+      "placeholder": "",
+      "title": "积分",
+      "type": "text",
+      "value": "请输入积分",
+      "cssConfigLetterSpacing": 2
+     },
+     "openFrom": false,
+     "color": "#d9d8d3",
+     "textAlign": "center",
+     "top": 2568,
+     "left": 399,
+     "backgroundColor": ""
+    }
+   ],
+   "boxHeight": 1296
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "1af5103ac47f5080fd713e3a13a2a6ad22e1be87df8a8fbda3e7f44dae77a76d.webp": {
+    "sha256": "1af5103ac47f5080fd713e3a13a2a6ad22e1be87df8a8fbda3e7f44dae77a76d",
+    "contentType": "image/webp",
+    "bytes": 2154
+   },
+   "3adba973126ae7f167b5db9ff03a3647475afa3445f4bc859d43f5c77a6d112c.webp": {
+    "sha256": "3adba973126ae7f167b5db9ff03a3647475afa3445f4bc859d43f5c77a6d112c",
+    "contentType": "image/webp",
+    "bytes": 5568
+   },
+   "3d6903e1d54061ff6958ceab91f96f7a4886cfae4bba85b34fd56ee8581796fe.webp": {
+    "sha256": "3d6903e1d54061ff6958ceab91f96f7a4886cfae4bba85b34fd56ee8581796fe",
+    "contentType": "image/webp",
+    "bytes": 22246
+   },
+   "3f2c440376508e9a5a62ca18b1e7fd83e5b3dda780d60fba52f0c95e7344cd09.jpg": {
+    "sha256": "3f2c440376508e9a5a62ca18b1e7fd83e5b3dda780d60fba52f0c95e7344cd09",
+    "contentType": "image/jpeg",
+    "bytes": 155169
+   },
+   "4eb619fe790cbc873a64f7c16a68f09da92b7dd0591a65ad06cc4278e7b96f47.webp": {
+    "sha256": "4eb619fe790cbc873a64f7c16a68f09da92b7dd0591a65ad06cc4278e7b96f47",
+    "contentType": "image/webp",
+    "bytes": 15092
+   },
+   "56f5e29787a66ea110399639c29f834136c166d751616dea0882c2155fdc3fef.webp": {
+    "sha256": "56f5e29787a66ea110399639c29f834136c166d751616dea0882c2155fdc3fef",
+    "contentType": "image/webp",
+    "bytes": 5326
+   },
+   "9d23cf83ead515ba4cd99f1350a3f4cd1553d4167aee11ccd308dec527c39de1.webp": {
+    "sha256": "9d23cf83ead515ba4cd99f1350a3f4cd1553d4167aee11ccd308dec527c39de1",
+    "contentType": "image/webp",
+    "bytes": 4532
+   },
+   "c112a669b93405641b5dafa1e82fe323bd3fa480034b6a0b6da1f68f266480ff.webp": {
+    "sha256": "c112a669b93405641b5dafa1e82fe323bd3fa480034b6a0b6da1f68f266480ff",
+    "contentType": "image/webp",
+    "bytes": 21648
+   },
+   "d3d8e23477ef42bcdbe52a42f552e66adae9448fb68fc1e02e8489108dece967.webp": {
+    "sha256": "d3d8e23477ef42bcdbe52a42f552e66adae9448fb68fc1e02e8489108dece967",
+    "contentType": "image/webp",
+    "bytes": 3282
+   },
+   "e0f05593a981aa8f65cddf7ff9d44f26fe432cc899edbef3f54a298c6ca0f14f.webp": {
+    "sha256": "e0f05593a981aa8f65cddf7ff9d44f26fe432cc899edbef3f54a298c6ca0f14f",
+    "contentType": "image/webp",
+    "bytes": 23982
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

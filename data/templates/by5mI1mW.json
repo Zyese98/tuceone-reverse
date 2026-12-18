@@ -1,0 +1,100 @@
+{
+ "imagesId": "by5mI1mW",
+ "imageVersion": "fb63aac65e3242e9b1a1ae3504fb4bf6",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443471",
+  "menuKey": "locPagelYQWwi",
+  "title": "页面一",
+  "titleEn": null,
+  "target": "by5mI1mW",
+  "hasRealSpec": true,
+  "imagesVersion": "fb63aac65e3242e9b1a1ae3504fb4bf6",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://43c97540d65087c3765b20afd22c81fb4473f601ca8ed38e7b5e49bf12d55d27.png",
+   "config": [
+    {
+     "id": "MA9YeTLp",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 76,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "2Fqi",
+      "placeholder": "",
+      "title": "处理中",
+      "type": "text",
+      "value": "Order Pending"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "top": 408,
+     "left": -1
+    },
+    {
+     "id": "JCCHWzVg",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 58,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "hjg6",
+      "placeholder": "",
+      "title": "交易",
+      "type": "text",
+      "value": "Sell 168168 9527 Limit 0.051,  GTA"
+     },
+     "openFrom": false,
+     "top": 526,
+     "textAlign": "center",
+     "left": -3,
+     "fontFamily": "yd3",
+     "fontWeight": "400"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "43c97540d65087c3765b20afd22c81fb4473f601ca8ed38e7b5e49bf12d55d27.png": {
+    "sha256": "43c97540d65087c3765b20afd22c81fb4473f601ca8ed38e7b5e49bf12d55d27",
+    "contentType": "image/png",
+    "bytes": 116479
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

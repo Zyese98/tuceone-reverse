@@ -1,0 +1,132 @@
+{
+ "imagesId": "NkRMMRFg",
+ "imageVersion": "65384c168222499b8a23ad7b6753f89a",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446820__214_0",
+  "menuKey": "locPageD6wtzO",
+  "title": "黑",
+  "titleEn": null,
+  "target": "NkRMMRFg",
+  "hasRealSpec": true,
+  "imagesVersion": "65384c168222499b8a23ad7b6753f89a",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2650,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://5071a93f7d6043b922c195838bbdba815faac54ea205c7992e763feb9ca82a85.jpg",
+   "config": [
+    {
+     "id": "jVqo1WD0",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "oTad",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "今日",
+      "cssConfigLetterSpacing": 2.1
+     },
+     "openFrom": false,
+     "color": "#a5a29f",
+     "textAlign": "right",
+     "top": 266,
+     "left": -109
+    },
+    {
+     "id": "aysoBcs2",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "vwH9",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2026-01-31T13:38:22.122Z",
+      "cssConfigLetterSpacing": 1.5,
+      "format": "MM/DD/YYYY HH:mm:ss",
+      "typeDate": "type8"
+     },
+     "openFrom": true,
+     "color": "#a3a4a2",
+     "top": 671,
+     "left": 51
+    },
+    {
+     "id": "gVCVEGB1",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "M4VH",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "- 100.00",
+      "cssConfigLetterSpacing": -0.1
+     },
+     "openFrom": false,
+     "color": "#d3dc8c",
+     "textAlign": "right",
+     "top": 612,
+     "left": -51
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "5071a93f7d6043b922c195838bbdba815faac54ea205c7992e763feb9ca82a85.jpg": {
+    "sha256": "5071a93f7d6043b922c195838bbdba815faac54ea205c7992e763feb9ca82a85",
+    "contentType": "image/jpeg",
+    "bytes": 140203
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

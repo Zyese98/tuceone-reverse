@@ -1,0 +1,43 @@
+{
+ "imagesId": "Kj0T2pzQ",
+ "imageVersion": "aabbac8724e24ae0a4f69820b00143ee",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "598177984284746078",
+  "menuKey": "locPageOtc0Ba",
+  "title": "矿池收益",
+  "titleEn": null,
+  "target": "Kj0T2pzQ",
+  "hasRealSpec": true,
+  "imagesVersion": "aabbac8724e24ae0a4f69820b00143ee",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://e6d84295dc1333d42015e5194c057a5a84579f075e89c04ad3b82ce68b9ca2ea.webp",
+   "config": []
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "e6d84295dc1333d42015e5194c057a5a84579f075e89c04ad3b82ce68b9ca2ea.webp": {
+    "sha256": "e6d84295dc1333d42015e5194c057a5a84579f075e89c04ad3b82ce68b9ca2ea",
+    "contentType": "image/webp",
+    "bytes": 250292
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

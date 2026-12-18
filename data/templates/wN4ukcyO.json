@@ -1,0 +1,214 @@
+{
+ "imagesId": "wN4ukcyO",
+ "imageVersion": "6e1df986d11e4eab935ff42729986b3a",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447596__340_0",
+  "menuKey": "locPageHbZ880",
+  "title": "首页",
+  "titleEn": null,
+  "target": "wN4ukcyO",
+  "hasRealSpec": true,
+  "imagesVersion": "6e1df986d11e4eab935ff42729986b3a",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2650,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://1e0e8c512a42c74235e22cdbfdc942a9b691b6ab8e7ce4c3ad9d539439b621a7.png",
+   "config": [
+    {
+     "id": "PopcwRcR",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 47,
+     "width": null,
+     "paddingRight": 28,
+     "paddingBottom": 12,
+     "paddingTop": 22,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xqro",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "已连接2号服务器 · 594ms",
+      "cssConfigLetterSpacing": 1.9
+     },
+     "openFrom": false,
+     "color": "#edeef1",
+     "top": 160,
+     "left": 35,
+     "fontWeight": "600",
+     "fieldStartImage": "data:image/png;base64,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",
+     "fieldStartImageCss": {
+      "borderRadius": 99,
+      "width": 23,
+      "left": null,
+      "right": 18,
+      "height": 23,
+      "top": -1
+     },
+     "backgroundColor": "",
+     "borderRadius": 99,
+     "borderColor": "#ee4b44",
+     "borderPx": 2
+    },
+    {
+     "id": "YHU1qW4e",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ESPA",
+      "placeholder": "",
+      "title": "头像",
+      "type": "file",
+      "value": "tuce-asset://7f062f294ef1fa667256116acfc51aba6c73c7fca81010f5e243d33dee05cff7.webp"
+     },
+     "openFrom": false,
+     "color": "",
+     "top": 296,
+     "left": 114,
+     "imageBorderRadius": 999,
+     "imageWidth": 129,
+     "imageHeight": 129
+    },
+    {
+     "id": "MtWBWAU4",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "nlSB",
+      "placeholder": "",
+      "title": "账号",
+      "type": "text",
+      "value": "yy9852",
+      "cssConfigLetterSpacing": 0.5
+     },
+     "openFrom": false,
+     "color": "#fbf4fd",
+     "top": 297,
+     "left": 472,
+     "fontWeight": "400"
+    },
+    {
+     "id": "MyyOLjbl",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "G8k3",
+      "placeholder": "",
+      "title": "ID",
+      "type": "random",
+      "value": "60114",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "5",
+      "randomFormat": [
+       5
+      ],
+      "cssConfigLetterSpacing": -0.9
+     },
+     "openFrom": false,
+     "color": "#fdf6fb",
+     "top": 388,
+     "left": 432,
+     "fontWeight": "600"
+    },
+    {
+     "id": "wKCxQSwP",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 78,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "0Qkb",
+      "placeholder": "",
+      "title": "剩余积分",
+      "type": "text",
+      "value": "962.24",
+      "cssConfigLetterSpacing": 2.8
+     },
+     "openFrom": false,
+     "top": 670,
+     "left": 157,
+     "color": "#4f3307",
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "1e0e8c512a42c74235e22cdbfdc942a9b691b6ab8e7ce4c3ad9d539439b621a7.png": {
+    "sha256": "1e0e8c512a42c74235e22cdbfdc942a9b691b6ab8e7ce4c3ad9d539439b621a7",
+    "contentType": "image/png",
+    "bytes": 183256
+   },
+   "7f062f294ef1fa667256116acfc51aba6c73c7fca81010f5e243d33dee05cff7.webp": {
+    "sha256": "7f062f294ef1fa667256116acfc51aba6c73c7fca81010f5e243d33dee05cff7",
+    "contentType": "image/webp",
+    "bytes": 21614
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "imagesId": "oapvuoIX",
+ "imageVersion": "b3e8b46622fb430f9c8eebf218790ed8",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "610523583449403741",
+  "menuKey": "locPageDyeggD",
+  "title": "交易记录",
+  "titleEn": null,
+  "target": "oapvuoIX",
+  "hasRealSpec": true,
+  "imagesVersion": "b3e8b46622fb430f9c8eebf218790ed8",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#e32526",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://2415581e212b7a3db05c2bbc1ea5645fd7f72e4dc668cbab77b6d929026dba97.png",
+   "config": [
+    {
+     "id": "vdpar49f",
+     "title": "盒子1",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": null,
+     "width": 1300,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "h07C",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "zjxf",
+        "placeholder": "",
+        "title": "日期",
+        "type": "text",
+        "value": "25-Mar-2024 08:04:51 PM"
+       },
+       {
+        "field": "RHFX",
+        "placeholder": "",
+        "title": "内容1",
+        "type": "text",
+        "value": "GHS45"
+       },
+       {
+        "field": "BxGJ",
+        "placeholder": "",
+        "title": "charge",
+        "type": "text",
+        "value": "GHS0.19"
+       },
+       {
+        "field": "OrPK",
+        "placeholder": "",
+        "title": "交易ID",
+        "type": "text",
+        "value": "0000006647787688"
+       }
+      ]
+     },
+     "openFrom": false,
+     "backgroundColor": "",
+     "height": 540,
+     "marginBottom": 33,
+     "fieldStartImage": "tuce-asset://d3730e92afd8ad4e4cacdcfbcc1f7d8296e90dad20e1e32efa89a900cfcab148.png",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "O2NsHv8A",
+     "title": "盒子字典2",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 54,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "zjxf",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "25-Mar-2024 08:04:51 PM"
+     },
+     "openFrom": false,
+     "fontFamily": "jiana1",
+     "pids": "vdpar49f",
+     "top": 92,
+     "left": 56
+    },
+    {
+     "id": "zVW23a5R",
+     "title": "盒子字典3",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 55,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "RHFX",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "GHS45"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "pids": "vdpar49f",
+     "fontFamily": "jiana1",
+     "top": 91,
+     "left": -41
+    },
+    {
+     "id": "CL7j2G96",
+     "title": "盒子字典4",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 55,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "BxGJ",
+      "placeholder": "",
+      "title": "charge",
+      "type": "text",
+      "value": "GHS0.19"
+     },
+     "openFrom": false,
+     "pids": "vdpar49f",
+     "textAlign": "right",
+     "fontFamily": "jiana1",
+     "top": 280,
+     "left": -43
+    },
+    {
+     "id": "OpfV449U",
+     "title": "盒子字典5",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 55,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "OrPK",
+      "placeholder": "",
+      "title": "交易ID",
+      "type": "text",
+      "value": "0000006647787688"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "pids": "vdpar49f",
+     "fontFamily": "jiana1",
+     "top": 375,
+     "left": -42
+    }
+   ],
+   "boxTop": 190,
+   "boxHeight": 2340
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "2415581e212b7a3db05c2bbc1ea5645fd7f72e4dc668cbab77b6d929026dba97.png": {
+    "sha256": "2415581e212b7a3db05c2bbc1ea5645fd7f72e4dc668cbab77b6d929026dba97",
+    "contentType": "image/png",
+    "bytes": 127794
+   },
+   "d3730e92afd8ad4e4cacdcfbcc1f7d8296e90dad20e1e32efa89a900cfcab148.png": {
+    "sha256": "d3730e92afd8ad4e4cacdcfbcc1f7d8296e90dad20e1e32efa89a900cfcab148",
+    "contentType": "image/png",
+    "bytes": 42890
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

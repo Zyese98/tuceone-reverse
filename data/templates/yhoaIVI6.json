@@ -1,0 +1,189 @@
+{
+ "imagesId": "yhoaIVI6",
+ "imageVersion": "cc16b1656fa34b50a52b11b545d8a70d",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "598177980895748393",
+  "menuKey": "locPagegYXmNv",
+  "title": "充币提交邮件",
+  "titleEn": null,
+  "target": "yhoaIVI6",
+  "hasRealSpec": true,
+  "imagesVersion": "cc16b1656fa34b50a52b11b545d8a70d",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://3e7dbeb9e10a4d0dc6615e9e5433ab85694da0b3e5643a6b0439f7d0bc0b3674.png",
+   "config": [
+    {
+     "id": "gsoxynkZ",
+     "title": "1",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 69,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "B3On",
+      "placeholder": "标题",
+      "title": "标题",
+      "type": "text",
+      "value": "You just received 5.0000 USDT"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "fontFamily": "guangda",
+     "fontWeight": "400",
+     "top": 178,
+     "left": 19
+    },
+    {
+     "id": "7XtFn8PP",
+     "title": "2",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 40,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "gSIA",
+      "placeholder": "时间",
+      "title": "时间",
+      "type": "text",
+      "value": "29 Mar"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#71757a",
+     "top": 465,
+     "left": 408,
+     "fontWeight": "400"
+    },
+    {
+     "id": "SLn53pIu",
+     "title": "3",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 660,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "HACA",
+      "placeholder": "内容1",
+      "title": "内容1",
+      "type": "text",
+      "value": "5.0000 USDT ($5.00 USD)  via Ethereum network"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#949695",
+     "top": 1437,
+     "left": 334,
+     "fontFamily": "Microsoft Sans Serif",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    {
+     "id": "GcpW2Fbo",
+     "title": "5",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 950,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 35,
+     "marginTop": 2,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "iUlN",
+      "placeholder": "内容2",
+      "title": "内容2",
+      "type": "text",
+      "value": "You just received 5.0000 USDT($5.00       USD)from an external Tether account. It"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "top": 1734,
+     "left": 217,
+     "color": "#595d60",
+     "fontFamily": "shuziqianbao",
+     "fontWeight": "400"
+    },
+    {
+     "id": "Mhe6cV93",
+     "title": "6",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1000,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fQY9",
+      "placeholder": "",
+      "title": "",
+      "type": "text",
+      "value": " may take up to 14 network confirmations before your Tether is available to trade."
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#595d60",
+     "top": 1880,
+     "fontFamily": "shuziqianbao",
+     "fontWeight": "400",
+     "left": 176,
+     "textDecoration": "none"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "3e7dbeb9e10a4d0dc6615e9e5433ab85694da0b3e5643a6b0439f7d0bc0b3674.png": {
+    "sha256": "3e7dbeb9e10a4d0dc6615e9e5433ab85694da0b3e5643a6b0439f7d0bc0b3674",
+    "contentType": "image/png",
+    "bytes": 236587
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

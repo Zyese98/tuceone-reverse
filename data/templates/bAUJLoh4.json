@@ -1,0 +1,315 @@
+{
+ "imagesId": "bAUJLoh4",
+ "imageVersion": "dbe57dba25914be79b856ae4d30c2f1d",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445366",
+  "menuKey": "locPageNTwpMA",
+  "title": "总资产",
+  "titleEn": null,
+  "target": "bAUJLoh4",
+  "hasRealSpec": true,
+  "imagesVersion": "dbe57dba25914be79b856ae4d30c2f1d",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#121420",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2705,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://9ceea0cadb5005aee758b6b5dca32bb31d333d33c2dc85d96f5db9d51b470323.jpg",
+   "config": [
+    {
+     "id": "ob8gFJUX",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "f1Gv",
+      "placeholder": "",
+      "title": "消息数量",
+      "type": "text",
+      "value": "156"
+     },
+     "openFrom": false,
+     "top": 33,
+     "color": "#ecebed",
+     "left": 1214,
+     "fontFamily": "lmny4"
+    },
+    {
+     "id": "4KT5mmLY",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 152,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "uHxG",
+      "placeholder": "",
+      "title": "总资产",
+      "type": "text",
+      "value": "30,001",
+      "cssConfigLetterSpacing": 4.3
+     },
+     "openFrom": false,
+     "top": 383,
+     "left": 88,
+     "fontWeight": "600",
+     "color": "#f2f4f5",
+     "fontFamily": "lmny4",
+     "fieldEndImage": "tuce-asset://9a4a8ba68b0d8c1ca25bd3da38102c87f0e11fc4ce5539cb1118153c2e6e29ac.webp",
+     "fieldEndImageCss": {
+      "width": 50,
+      "top": 2,
+      "left": 11
+     }
+    },
+    {
+     "id": "c9mPNWr7",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 75,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "rKba",
+      "placeholder": "",
+      "title": "USDT涨跌",
+      "type": "text",
+      "value": "+ 0.37 %",
+      "cssConfigLetterSpacing": 1.3
+     },
+     "openFrom": false,
+     "top": 1565,
+     "left": 132,
+     "backgroundColor": "",
+     "color": "#f60404",
+     "fontWeight": "600",
+     "fontFamily": "lmny4"
+    },
+    {
+     "id": "Kje277Qa",
+     "title": "颜色4",
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "aFG6",
+      "placeholder": "",
+      "title": "USDT颜色",
+      "type": "radio",
+      "value": "#179d84",
+      "itme": [
+       {
+        "title": "绿色",
+        "value": "#179d84"
+       },
+       {
+        "title": "红色",
+        "value": "#f54751"
+       }
+      ]
+     },
+     "openFrom": true,
+     "pidsSet": "c9mPNWr7",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    },
+    {
+     "id": "iVUyqA2t",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 75,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "uaBM",
+      "placeholder": "",
+      "title": "BTC涨跌",
+      "type": "text",
+      "value": "+ 0.52 %",
+      "cssConfigLetterSpacing": 1.6
+     },
+     "openFrom": false,
+     "top": 1565,
+     "left": 626,
+     "color": "#ff0000",
+     "fontWeight": "600",
+     "fontFamily": "lmny4"
+    },
+    {
+     "id": "TkNJxDCA",
+     "title": "颜色6",
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "pZ8G",
+      "placeholder": "",
+      "title": "BTC颜色",
+      "type": "radio",
+      "value": "#179d84",
+      "itme": [
+       {
+        "title": "绿色",
+        "value": "#179d84"
+       },
+       {
+        "title": "红色",
+        "value": "#f54751"
+       }
+      ]
+     },
+     "openFrom": false,
+     "fieldShow": "none",
+     "fieldShowType": "color",
+     "pidsSet": "iVUyqA2t"
+    },
+    {
+     "id": "8bx8l7XR",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 75,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "nJmv",
+      "placeholder": "",
+      "title": "ETH涨跌",
+      "type": "text",
+      "value": "+ 1.6",
+      "cssConfigLetterSpacing": 1
+     },
+     "openFrom": false,
+     "top": 1565,
+     "fontWeight": "600",
+     "left": 1122,
+     "color": "#ff2424",
+     "fontFamily": "lmny4"
+    },
+    {
+     "id": "gxMpi7HW",
+     "title": "颜色8",
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "RFlF",
+      "placeholder": "",
+      "title": "ETH颜色",
+      "type": "radio",
+      "value": "#179d84",
+      "itme": [
+       {
+        "title": "绿色",
+        "value": "#179d84"
+       },
+       {
+        "title": "红色",
+        "value": "#f54751"
+       }
+      ]
+     },
+     "openFrom": false,
+     "pidsSet": "8bx8l7XR",
+     "fieldShow": "none",
+     "fieldShowType": "color"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "9a4a8ba68b0d8c1ca25bd3da38102c87f0e11fc4ce5539cb1118153c2e6e29ac.webp": {
+    "sha256": "9a4a8ba68b0d8c1ca25bd3da38102c87f0e11fc4ce5539cb1118153c2e6e29ac",
+    "contentType": "image/webp",
+    "bytes": 5766
+   },
+   "9ceea0cadb5005aee758b6b5dca32bb31d333d33c2dc85d96f5db9d51b470323.jpg": {
+    "sha256": "9ceea0cadb5005aee758b6b5dca32bb31d333d33c2dc85d96f5db9d51b470323",
+    "contentType": "image/jpeg",
+    "bytes": 109570
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

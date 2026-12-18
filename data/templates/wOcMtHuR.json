@@ -1,0 +1,307 @@
+{
+ "imagesId": "wOcMtHuR",
+ "imageVersion": "b0b580c47c5f466eae98ce7266bf3b76",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444951",
+  "menuKey": "locPageZnQWUG",
+  "title": "苹果点击记录",
+  "titleEn": null,
+  "target": "wOcMtHuR",
+  "hasRealSpec": true,
+  "imagesVersion": "b0b580c47c5f466eae98ce7266bf3b76",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#f6f6f6",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://dc30fa91a9cbb3bba8dbc39230161c210005c4f71e811a13e894508b9fa98e66.jpg",
+   "config": [
+    {
+     "id": "tru5W3Gd",
+     "title": "头部1",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "backgroundColor": "",
+     "width": 1300,
+     "height": 435
+    },
+    {
+     "id": "OMvDBaWx",
+     "title": "盒子2",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "4FUu",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "H5U3",
+        "placeholder": "",
+        "title": "期数",
+        "type": "text",
+        "value": "202506013208"
+       },
+       {
+        "field": "tFUN",
+        "placeholder": "",
+        "title": "种类",
+        "type": "text",
+        "value": "约炮激活一"
+       },
+       {
+        "field": "9fF9",
+        "placeholder": "",
+        "title": "选中",
+        "type": "text",
+        "value": "双,小"
+       },
+       {
+        "field": "pUTx",
+        "placeholder": "",
+        "title": "数量",
+        "type": "text",
+        "value": "700.00"
+       },
+       {
+        "field": "JqVC",
+        "placeholder": "",
+        "title": "状态",
+        "type": "text",
+        "value": "点击成功 1190"
+       }
+      ]
+     },
+     "openFrom": false,
+     "height": 246,
+     "backgroundColor": "",
+     "marginBottom": null,
+     "fieldStartImage": "tuce-asset://697f79dc35b22f4b57595ae062082e1daff3559779003179faac448ca174aabc.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "taF1OsqX",
+     "title": "盒子字典3",
+     "type": "boxList",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": null,
+     "fontSize": 41,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "H5U3",
+      "placeholder": "",
+      "title": "期数",
+      "type": "text",
+      "value": "202506013208"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "pids": "OMvDBaWx",
+     "color": "#bebad1",
+     "left": 15,
+     "marginTop": null,
+     "top": -5,
+     "fieldEndTitle": " 期",
+     "fieldEndTitleCss": {
+      "textSize": 38,
+      "left": 1,
+      "top": -1
+     }
+    },
+    {
+     "id": "FD5xNjgp",
+     "title": "盒子字典4",
+     "type": "boxList",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": null,
+     "fontSize": 52,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "tFUN",
+      "placeholder": "",
+      "title": "种类",
+      "type": "text",
+      "value": "约炮激活一"
+     },
+     "openFrom": false,
+     "display": "inline-block",
+     "pids": "OMvDBaWx",
+     "color": "#faf8fe",
+     "marginTop": 49,
+     "marginLeft": 70
+    },
+    {
+     "id": "fyUYemQA",
+     "title": "盒子字典5",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 500,
+     "fontSize": 51,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "9fF9",
+      "placeholder": "",
+      "title": "选中",
+      "type": "text",
+      "value": "双,小"
+     },
+     "openFrom": false,
+     "pids": "OMvDBaWx",
+     "top": 141,
+     "left": 69,
+     "color": "#bfbcd6"
+    },
+    {
+     "id": "VofgOsoI",
+     "title": "盒子字典6",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 500,
+     "fontSize": 45,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "pUTx",
+      "placeholder": "",
+      "title": "数量",
+      "type": "text",
+      "value": "700.00"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "color": "#de5370",
+     "pids": "OMvDBaWx",
+     "top": 51,
+     "left": 729
+    },
+    {
+     "id": "k2K0S6IG",
+     "title": "盒子字典7",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 37,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "JqVC",
+      "placeholder": "",
+      "title": "状态",
+      "type": "text",
+      "value": "点击成功 1190"
+     },
+     "openFrom": false,
+     "pids": "OMvDBaWx",
+     "textAlign": "right",
+     "top": 140,
+     "left": 628,
+     "color": "#de5370"
+    },
+    {
+     "id": "LuCAeJK1",
+     "title": 8,
+     "type": "list",
+     "activate": "loc",
+     "position": "relative",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 40,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "01bD",
+      "placeholder": "",
+      "title": "提示",
+      "type": "text",
+      "value": "没有更多了"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "color": "#9d96a7",
+     "top": 83
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "697f79dc35b22f4b57595ae062082e1daff3559779003179faac448ca174aabc.webp": {
+    "sha256": "697f79dc35b22f4b57595ae062082e1daff3559779003179faac448ca174aabc",
+    "contentType": "image/webp",
+    "bytes": 6692
+   },
+   "dc30fa91a9cbb3bba8dbc39230161c210005c4f71e811a13e894508b9fa98e66.jpg": {
+    "sha256": "dc30fa91a9cbb3bba8dbc39230161c210005c4f71e811a13e894508b9fa98e66",
+    "contentType": "image/jpeg",
+    "bytes": 30949
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

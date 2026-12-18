@@ -1,0 +1,144 @@
+{
+ "imagesId": "WiAjMyMm",
+ "imageVersion": "03655f4608724564aa0dc5b8fda5dabb",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444498",
+  "menuKey": "locPage0UEdq2",
+  "title": "模板5",
+  "titleEn": null,
+  "target": "WiAjMyMm",
+  "hasRealSpec": true,
+  "imagesVersion": "03655f4608724564aa0dc5b8fda5dabb",
+  "templateType": 1,
+  "sortOrder": 52,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2647,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://c9bf6bba48508cae393f899c26facfb73c5292a51621a4f06187fc6a19800047.png",
+   "config": [
+    {
+     "id": "ILe6CUV7",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 101,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ljiA",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "2 115"
+     },
+     "openFrom": false,
+     "top": 741,
+     "color": "#fcffff",
+     "textAlign": "center",
+     "left": -7,
+     "fontFamily": "faguo2",
+     "fontWeight": "600",
+     "fieldEndImage": "tuce-asset://de317b185fd07abed96c7a012169e03f64129a75e17e7302310245de118af85e.png",
+     "fieldEndImageCss": {
+      "width": 71,
+      "left": 20,
+      "top": 6
+     }
+    },
+    {
+     "id": "yCsgLxqO",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "bPor",
+      "placeholder": "",
+      "title": "转账说明",
+      "type": "text",
+      "value": "в ОТП Банк через СБП"
+     },
+     "openFrom": false,
+     "top": 903,
+     "textAlign": "center",
+     "color": "#fcfeff",
+     "left": -2,
+     "fontFamily": "WC_IH"
+    },
+    {
+     "id": "Tf3X6wSn",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "zJbj",
+      "placeholder": "",
+      "title": "转账说明2",
+      "type": "text",
+      "value": "Екатерина Николаевна С"
+     },
+     "openFrom": false,
+     "top": 963,
+     "textAlign": "center",
+     "color": "#feffff",
+     "fontFamily": "WC_IH",
+     "left": 0
+    }
+   ],
+   "topPosition": "absolute"
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "c9bf6bba48508cae393f899c26facfb73c5292a51621a4f06187fc6a19800047.png": {
+    "sha256": "c9bf6bba48508cae393f899c26facfb73c5292a51621a4f06187fc6a19800047",
+    "contentType": "image/png",
+    "bytes": 206611
+   },
+   "de317b185fd07abed96c7a012169e03f64129a75e17e7302310245de118af85e.png": {
+    "sha256": "de317b185fd07abed96c7a012169e03f64129a75e17e7302310245de118af85e",
+    "contentType": "image/png",
+    "bytes": 5470
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "imagesId": "I6DXhlNu",
+ "imageVersion": "54d1ff22a9264e2681568f316f63c6e9",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446470",
+  "menuKey": "locPageSIwgr4",
+  "title": "通知栏信息1",
+  "titleEn": null,
+  "target": "I6DXhlNu",
+  "hasRealSpec": true,
+  "imagesVersion": "54d1ff22a9264e2681568f316f63c6e9",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 2890,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://cbd3187103c20bcfe2453c91af165554dec6a0ee49643adec5f0bf98dcde1c77.webp",
+   "config": [
+    {
+     "id": "i4E71M0y",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 165,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "npB3",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "9:56",
+      "cssConfigLetterSpacing": 1.8
+     },
+     "openFrom": false,
+     "color": "#fafafa",
+     "top": 182,
+     "left": 88,
+     "fontFamily": "AZ-xi"
+    },
+    {
+     "id": "MK84iD3S",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Z5OF",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "Śr, 26 Lis",
+      "cssConfigLetterSpacing": 3
+     },
+     "openFrom": false,
+     "color": "#fafafa",
+     "top": 383,
+     "left": 97,
+     "fontFamily": "AZ-xi",
+     "fontWeight": "600"
+    },
+    {
+     "id": "fBiwbcKM",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "IG55",
+      "placeholder": "",
+      "title": "缩写",
+      "type": "text",
+      "value": "R"
+     },
+     "openFrom": false,
+     "color": "#f3f2f1",
+     "textAlign": "center",
+     "top": 552,
+     "left": 40,
+     "fontFamily": "WC_AZ",
+     "fontWeight": "600"
+    },
+    {
+     "id": "t1p0VEqI",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "zqpG",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "Revolut · teraz",
+      "cssConfigLetterSpacing": 1.6
+     },
+     "openFrom": false,
+     "color": "#3f3b44",
+     "top": 561,
+     "left": 220,
+     "fontFamily": "WC_AZ"
+    },
+    {
+     "id": "3KCAqxTx",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "QO9B",
+      "placeholder": "",
+      "title": "名称",
+      "type": "text",
+      "value": "Katarzyna W",
+      "cssConfigLetterSpacing": 2.9
+     },
+     "openFrom": false,
+     "color": "",
+     "top": 666,
+     "left": 220,
+     "fontFamily": "WC_AZ",
+     "fontWeight": "600"
+    },
+    {
+     "id": "t95PFD8W",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 720,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "MGBe",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "Przesyła Ci 20 zł. Stuknij tutaj, aby podziękować",
+      "cssConfigLetterSpacing": 1.1,
+      "cssConfiglineHeight": 65.5
+     },
+     "openFrom": false,
+     "color": "#3f3b44",
+     "fontFamily": "AZ-xi",
+     "top": 747,
+     "left": 220,
+     "fieldEndImage": "tuce-asset://c10cb67e5c024a86d597dbeaa47be0bc271f585bd0302d958679c910854aa9ad.webp",
+     "fieldEndImageCss": {
+      "left": 23,
+      "top": 6
+     }
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "c10cb67e5c024a86d597dbeaa47be0bc271f585bd0302d958679c910854aa9ad.webp": {
+    "sha256": "c10cb67e5c024a86d597dbeaa47be0bc271f585bd0302d958679c910854aa9ad",
+    "contentType": "image/webp",
+    "bytes": 4784
+   },
+   "cbd3187103c20bcfe2453c91af165554dec6a0ee49643adec5f0bf98dcde1c77.webp": {
+    "sha256": "cbd3187103c20bcfe2453c91af165554dec6a0ee49643adec5f0bf98dcde1c77",
+    "contentType": "image/webp",
+    "bytes": 44374
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

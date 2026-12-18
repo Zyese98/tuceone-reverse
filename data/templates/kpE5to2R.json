@@ -1,0 +1,187 @@
+{
+ "imagesId": "kpE5to2R",
+ "imageVersion": "45bc24e354a141f0a740d02911525604",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "600164715045327316",
+  "menuKey": "locPage8vVfEP",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "kpE5to2R",
+  "hasRealSpec": true,
+  "imagesVersion": "45bc24e354a141f0a740d02911525604",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#131930",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://487b1e18f031619f5937539fc3ceaaa17eaed0ed704119ca091893220f5ab24f.webp",
+   "config": [
+    {
+     "id": "VFOWAuzw",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 39,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "i0KG",
+      "placeholder": "数据已",
+      "title": "用户名用",
+      "type": "text",
+      "value": "0.065721 ETH ($163.18)"
+     },
+     "openFrom": false,
+     "color": "#ffffff",
+     "top": 602,
+     "fontFamily": "pgTop",
+     "left": 132,
+     "fontWeight": "600"
+    },
+    {
+     "id": "09W5TrE9",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 39,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "RWG0",
+      "placeholder": "数据已",
+      "title": "用户名用",
+      "type": "text",
+      "value": "0.065721 ETH ($163.18)"
+     },
+     "openFrom": false,
+     "color": "#ffffff",
+     "top": 1010,
+     "fontFamily": "pgTop",
+     "fontWeight": "600",
+     "left": 132
+    },
+    {
+     "id": "p9xudFQ2",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "MIXr",
+      "placeholder": "网络",
+      "title": "网络",
+      "type": "text",
+      "value": "Ethereum (ERC-20)"
+     },
+     "openFrom": false,
+     "color": "#ffffff",
+     "top": 1210,
+     "left": 131,
+     "fontFamily": "yunsanfu"
+    },
+    {
+     "id": "1ho1XbdG",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "agZQ",
+      "placeholder": "数据已",
+      "title": "用户名用",
+      "type": "text",
+      "value": "Queen Bee:"
+     },
+     "openFrom": false,
+     "color": "#ffffff",
+     "top": 1416,
+     "fontFamily": "longye",
+     "left": 130
+    },
+    {
+     "id": "lVeijxsQ",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "GyvX",
+      "placeholder": "内容",
+      "title": "内容",
+      "type": "text",
+      "value": "0x961a2A0Ed39a50fB5bf6217F303292c917B0B211"
+     },
+     "openFrom": false,
+     "color": "#72748a",
+     "top": 1469,
+     "fontFamily": "AlipayNumber",
+     "textDecoration": "none",
+     "left": 134
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "487b1e18f031619f5937539fc3ceaaa17eaed0ed704119ca091893220f5ab24f.webp": {
+    "sha256": "487b1e18f031619f5937539fc3ceaaa17eaed0ed704119ca091893220f5ab24f",
+    "contentType": "image/webp",
+    "bytes": 237684
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

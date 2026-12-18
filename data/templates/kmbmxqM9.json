@@ -1,0 +1,135 @@
+{
+ "imagesId": "kmbmxqM9",
+ "imageVersion": "bbcd4c08a92045ab817785ebddfd6ef9",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443696",
+  "menuKey": "locPageYgvU8X",
+  "title": "光大银行",
+  "titleEn": null,
+  "target": "kmbmxqM9",
+  "hasRealSpec": true,
+  "imagesVersion": "bbcd4c08a92045ab817785ebddfd6ef9",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 799,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://ea09d9d268f8ff4d56c9b6f4880dc77f800d300d0405d2fb1a8db287cb785039.jpg",
+   "config": [
+    {
+     "id": "QbmzkVGc",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 17,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "DbDF",
+      "placeholder": "",
+      "title": "姓名",
+      "type": "text",
+      "value": "朱玲"
+     },
+     "openFrom": false,
+     "color": "#656566",
+     "top": 303,
+     "left": 805,
+     "fontFamily": "宋体"
+    },
+    {
+     "id": "p631DOi1",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 16,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "q4aT",
+      "placeholder": "",
+      "title": "单号",
+      "type": "random",
+      "value": "532502197601090329",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "17",
+      "randomFormat": [
+       17
+      ]
+     },
+     "openFrom": false,
+     "top": 350,
+     "left": 806,
+     "fontFamily": "宋体",
+     "color": "#707072"
+    },
+    {
+     "id": "xhRE50h2",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 18,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "i2ni",
+      "placeholder": "",
+      "title": "额度",
+      "type": "text",
+      "value": "100000元"
+     },
+     "openFrom": false,
+     "top": 401,
+     "left": 896,
+     "color": "#181719",
+     "fontFamily": "宋体",
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "ea09d9d268f8ff4d56c9b6f4880dc77f800d300d0405d2fb1a8db287cb785039.jpg": {
+    "sha256": "ea09d9d268f8ff4d56c9b6f4880dc77f800d300d0405d2fb1a8db287cb785039",
+    "contentType": "image/jpeg",
+    "bytes": 201585
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

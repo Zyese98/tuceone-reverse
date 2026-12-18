@@ -1,0 +1,221 @@
+{
+ "imagesId": "yj6rXQgZ",
+ "imageVersion": "9e325c5fb8b0491d9a0b2f41d9996543",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "600164692484166033",
+  "menuKey": "locPageqParLT",
+  "title": "转账",
+  "titleEn": null,
+  "target": "yj6rXQgZ",
+  "hasRealSpec": true,
+  "imagesVersion": "9e325c5fb8b0491d9a0b2f41d9996543",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#000000",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#111111",
+   "bgImage": "tuce-asset://d5a7e9e621523aa0c247c7b2b37abc000cb86b524bb4b1af7dd4070d2a107b1c.webp",
+   "config": [
+    {
+     "id": "MNdCWAOF",
+     "title": "1",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "qF1l",
+      "placeholder": "Deposit",
+      "title": "Deposit",
+      "type": "text",
+      "value": "Ethereum"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "textAlign": "right",
+     "color": "#dcdcdc",
+     "top": 528,
+     "fontWeight": "600",
+     "left": -165
+    },
+    {
+     "id": "Ti47EobG",
+     "title": "2",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "1aaO",
+      "placeholder": "EHT",
+      "title": "EHT",
+      "type": "text",
+      "value": "0 . 01"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "textAlign": "right",
+     "color": "#979797",
+     "top": 621,
+     "left": -165,
+     "fontFamily": "arrow"
+    },
+    {
+     "id": "mqTgYgh5",
+     "title": "3",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "YLNy",
+      "placeholder": "fee",
+      "title": "fee",
+      "type": "text",
+      "value": "ETH 0 . 00"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "textAlign": "right",
+     "color": "#969696",
+     "top": 732,
+     "left": -161,
+     "fontFamily": "arrow"
+    },
+    {
+     "id": "kwTxHY0L",
+     "title": "4",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xSbh",
+      "placeholder": "时间",
+      "title": "时间",
+      "type": "text",
+      "value": "23 February 2023 04:26"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#949494",
+     "textAlign": "right",
+     "top": 982,
+     "fontFamily": "arrow",
+     "left": -167
+    },
+    {
+     "id": "jwp8o7mt",
+     "title": "5",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 41,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xcHs",
+      "placeholder": "ID",
+      "title": "ID",
+      "type": "text",
+      "value": "LA4GK4-RP6FR-OCKWJA"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "textAlign": "right",
+     "color": "#9b7bf6",
+     "top": 1071,
+     "left": -165
+    },
+    {
+     "id": "jaOjtrPN",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "A5vM",
+      "placeholder": "",
+      "title": "图片",
+      "type": "file",
+      "value": "tuce-asset://d2f92c98342ad619f1cc1ce65f347c50dc0d51a9777d7c4fa3fdb3e6989aa55e.webp"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "top": 207,
+     "left": 2,
+     "imageWidth": 160
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "d2f92c98342ad619f1cc1ce65f347c50dc0d51a9777d7c4fa3fdb3e6989aa55e.webp": {
+    "sha256": "d2f92c98342ad619f1cc1ce65f347c50dc0d51a9777d7c4fa3fdb3e6989aa55e",
+    "contentType": "image/webp",
+    "bytes": 61924
+   },
+   "d5a7e9e621523aa0c247c7b2b37abc000cb86b524bb4b1af7dd4070d2a107b1c.webp": {
+    "sha256": "d5a7e9e621523aa0c247c7b2b37abc000cb86b524bb4b1af7dd4070d2a107b1c",
+    "contentType": "image/webp",
+    "bytes": 17156
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

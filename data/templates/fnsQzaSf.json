@@ -1,0 +1,196 @@
+{
+ "imagesId": "fnsQzaSf",
+ "imageVersion": "e99e54b40d344c2fa857b5cea23516df",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444377",
+  "menuKey": "locPage7fa22g",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "fnsQzaSf",
+  "hasRealSpec": true,
+  "imagesVersion": "e99e54b40d344c2fa857b5cea23516df",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 897,
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://ae9046b8bdad90921e0c75c2854eb4a24f89e02e62928ef1bfd53d69cb609e45.png",
+   "config": [
+    {
+     "id": "xWOrZnES",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 14,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "gQvq",
+      "placeholder": "",
+      "title": "转账金额",
+      "type": "text",
+      "value": "1.00"
+     },
+     "openFrom": false,
+     "top": 432,
+     "textAlign": "right",
+     "left": 591,
+     "fontFamily": "Andalus"
+    },
+    {
+     "id": "tcEC9e3S",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 13,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "lEdD",
+      "placeholder": "",
+      "title": "手续费",
+      "type": "text",
+      "value": "免费"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 465,
+     "left": 590,
+     "fontFamily": "Andalus"
+    },
+    {
+     "id": "f7GZCG70",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 13,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "tAA7",
+      "placeholder": "",
+      "title": "余额",
+      "type": "text",
+      "value": "24677771.00",
+      "dataFormat": true,
+      "dataFormatConfigType": "money"
+     },
+     "openFrom": false,
+     "top": 499,
+     "textAlign": "right",
+     "left": 591,
+     "fontFamily": "Andalus"
+    },
+    {
+     "id": "qbbZ8xeW",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 13,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "xSFH",
+      "placeholder": "",
+      "title": "交易时间",
+      "type": "date",
+      "value": "2025-03-20T08:07:12.000Z",
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "top": 533,
+     "textAlign": "right",
+     "fontFamily": "Andalus",
+     "left": 590
+    },
+    {
+     "id": "o0hhAZLd",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 200,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 13,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "3Nzz",
+      "placeholder": "",
+      "title": "编号",
+      "type": "random",
+      "value": "TR-20240331-05",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "'TR-','date:YYYYMMDD-',2",
+      "randomFormat": [
+       "TR-",
+       "date:YYYYMMDD-",
+       2
+      ]
+     },
+     "openFrom": false,
+     "top": 655,
+     "textAlign": "left",
+     "left": 752,
+     "fontFamily": "Andalus",
+     "color": "#1e4f83"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "ae9046b8bdad90921e0c75c2854eb4a24f89e02e62928ef1bfd53d69cb609e45.png": {
+    "sha256": "ae9046b8bdad90921e0c75c2854eb4a24f89e02e62928ef1bfd53d69cb609e45",
+    "contentType": "image/png",
+    "bytes": 344385
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

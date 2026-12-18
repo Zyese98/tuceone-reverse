@@ -1,0 +1,244 @@
+{
+ "imagesId": "pnoAuDDH",
+ "imageVersion": "379be32481ab444f98fefe68a2b0dc0d",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445147",
+  "menuKey": "locPagebyELdi",
+  "title": "余额",
+  "titleEn": null,
+  "target": "pnoAuDDH",
+  "hasRealSpec": true,
+  "imagesVersion": "379be32481ab444f98fefe68a2b0dc0d",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#edf0f9",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2650,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://e87eb20b143bef3ac0a575ac27a42bfff012ce244807bf200551183a754d5669.jpg",
+   "config": [
+    {
+     "id": "w1Arr25C",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 98,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "z8FZ",
+      "placeholder": "",
+      "title": "可用余额",
+      "type": "text",
+      "value": "$50.85"
+     },
+     "openFrom": false,
+     "top": 551,
+     "left": 97,
+     "color": "#010103",
+     "fontFamily": "ydl6"
+    },
+    {
+     "id": "TK1uITlq",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "zsgn",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "text",
+      "value": "$2.54 (4.76%)",
+      "cssConfigTop": -100
+     },
+     "openFrom": false,
+     "top": 691,
+     "textAlign": "right",
+     "left": -97,
+     "fontFamily": "pf2",
+     "textDecoration": "none",
+     "fontWeight": "400",
+     "color": "#b91a34",
+     "fieldStartImage": "tuce-asset://656e0004ef718de84fd89a5f3e8ac85b6bb18ee637f7f42a51e4b17c5a4fc939.webp",
+     "fieldStartImageCss": {
+      "width": 44,
+      "right": 10,
+      "top": 3
+     }
+    },
+    {
+     "id": "dZmlj5yi",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Gtnm",
+      "placeholder": "",
+      "title": "Paypal",
+      "type": "text",
+      "value": "0.00"
+     },
+     "openFrom": false,
+     "top": 2308,
+     "left": 284,
+     "color": "#686869",
+     "fontFamily": "pf2",
+     "fieldStartTitle": "$",
+     "fieldStartTitleCss": {
+      "textSize": 40
+     }
+    },
+    {
+     "id": "pmynAg9R",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "0Yc1",
+      "placeholder": "",
+      "title": "涨跌",
+      "type": "text",
+      "value": "0.00%"
+     },
+     "openFrom": false,
+     "top": 2257,
+     "textAlign": "right",
+     "left": -98,
+     "color": "#227f6d",
+     "fontFamily": "pf2"
+    },
+    {
+     "id": "lHoH7VdH",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "KBA8",
+      "placeholder": "",
+      "title": "ETH",
+      "type": "text",
+      "value": "$50.58"
+     },
+     "openFrom": false,
+     "top": 2634,
+     "left": 282,
+     "fontFamily": "pf2",
+     "color": "#686869"
+    },
+    {
+     "id": "4cfUSNvq",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "0zXS",
+      "placeholder": "",
+      "title": "ETH涨跌",
+      "type": "text",
+      "value": "1.88%"
+     },
+     "openFrom": false,
+     "top": 2583,
+     "textAlign": "right",
+     "left": -98,
+     "fontFamily": "pf2",
+     "fieldStartImage": "tuce-asset://625615b855435f430ac9a3fa0adefb4433547737d7865ac0f009e01207c92694.webp",
+     "fieldStartImageCss": {
+      "width": 35,
+      "right": 4,
+      "top": 1
+     },
+     "color": "#247e6d"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "625615b855435f430ac9a3fa0adefb4433547737d7865ac0f009e01207c92694.webp": {
+    "sha256": "625615b855435f430ac9a3fa0adefb4433547737d7865ac0f009e01207c92694",
+    "contentType": "image/webp",
+    "bytes": 7390
+   },
+   "656e0004ef718de84fd89a5f3e8ac85b6bb18ee637f7f42a51e4b17c5a4fc939.webp": {
+    "sha256": "656e0004ef718de84fd89a5f3e8ac85b6bb18ee637f7f42a51e4b17c5a4fc939",
+    "contentType": "image/webp",
+    "bytes": 6086
+   },
+   "e87eb20b143bef3ac0a575ac27a42bfff012ce244807bf200551183a754d5669.jpg": {
+    "sha256": "e87eb20b143bef3ac0a575ac27a42bfff012ce244807bf200551183a754d5669",
+    "contentType": "image/jpeg",
+    "bytes": 84754
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "imagesId": "l5wstryz",
+ "imageVersion": "a02bbcee4bd347f984771d8599996506",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445467",
+  "menuKey": "locPageGu89jS",
+  "title": "新-转账8",
+  "titleEn": null,
+  "target": "l5wstryz",
+  "hasRealSpec": true,
+  "imagesVersion": "a02bbcee4bd347f984771d8599996506",
+  "templateType": 1,
+  "sortOrder": 51,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#000000",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://ace2c11a548fa3bcc1ac696027ac305df1d5dec75d65b60dc74023e8db54b350.jpg",
+   "config": [
+    {
+     "id": "RW5Qpp7K",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "DCio",
+      "placeholder": "",
+      "title": "收款方",
+      "type": "text",
+      "value": "オオツボ    タイセイ"
+     },
+     "openFrom": false,
+     "top": 1115,
+     "color": "#f5f5f5",
+     "fontWeight": "600",
+     "left": 76
+    },
+    {
+     "id": "0UDjMuCQ",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 100,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "oFao",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "¥50,000",
+      "cssConfigLeft": -100,
+      "cssConfigLetterSpacing": 1.6
+     },
+     "openFrom": false,
+     "top": 1212,
+     "fontWeight": "600",
+     "color": "#fcfcfa",
+     "fontFamily": "pingguocu",
+     "left": 74
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "ace2c11a548fa3bcc1ac696027ac305df1d5dec75d65b60dc74023e8db54b350.jpg": {
+    "sha256": "ace2c11a548fa3bcc1ac696027ac305df1d5dec75d65b60dc74023e8db54b350",
+    "contentType": "image/jpeg",
+    "bytes": 103118
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

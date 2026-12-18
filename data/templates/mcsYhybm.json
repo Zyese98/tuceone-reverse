@@ -1,0 +1,193 @@
+{
+ "imagesId": "mcsYhybm",
+ "imageVersion": "547e223730b34e1c94aebbc51373a0c5",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "600164689510404488",
+  "menuKey": "locPageA99Zmf",
+  "title": "收款",
+  "titleEn": null,
+  "target": "mcsYhybm",
+  "hasRealSpec": true,
+  "imagesVersion": "547e223730b34e1c94aebbc51373a0c5",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2700",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://9adafd2bc1ccfc91bf9041ff84f5d814981a0d08141516fab02c48ed896e2bbe.webp",
+   "config": [
+    {
+     "id": "NnSw5dvw",
+     "title": "1",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 86,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "PG59",
+      "placeholder": "数量",
+      "title": "数量",
+      "type": "text",
+      "value": "+10.00000000 USDT"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "color": "#0173e5",
+     "top": 215,
+     "left": 56,
+     "fontWeight": "600",
+     "fontFamily": "shuziqianbao"
+    },
+    {
+     "id": "GNfrhg3O",
+     "title": "2",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "g19E",
+      "placeholder": "类型",
+      "title": "类型",
+      "type": "text",
+      "value": "Ordinary Deposit"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "textAlign": "right",
+     "fontFamily": "shuziqianbao",
+     "top": 403,
+     "left": -65
+    },
+    {
+     "id": "HIkJqXz6",
+     "title": "3",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 40,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "sBf6",
+      "placeholder": "状态",
+      "title": "状态",
+      "type": "text",
+      "value": "Completed"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "textAlign": "right",
+     "fontFamily": "shuziqianbao",
+     "top": 545,
+     "left": -70
+    },
+    {
+     "id": "a6NnFUAL",
+     "title": "4",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 620,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ygwz",
+      "placeholder": "哈希",
+      "title": "哈希",
+      "type": "random",
+      "value": "c4d28f091505c0382ad0f31fbf6f20d674c625ead699db0f755bca979883cea6",
+      "dataFormat": false,
+      "randomType": "",
+      "randomFormatString": "64",
+      "randomFormat": [
+       64
+      ]
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "textAlign": "right",
+     "fontFamily": "shuziqianbao",
+     "top": 688,
+     "left": 615
+    },
+    {
+     "id": "PIAVWdPb",
+     "title": "5",
+     "type": "list",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "qxU3",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2024-07-05T05:44:47.000Z",
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "activate": "loc",
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 987,
+     "left": -59,
+     "fontWeight": "600",
+     "fontFamily": "shuziqianbao"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "9adafd2bc1ccfc91bf9041ff84f5d814981a0d08141516fab02c48ed896e2bbe.webp": {
+    "sha256": "9adafd2bc1ccfc91bf9041ff84f5d814981a0d08141516fab02c48ed896e2bbe",
+    "contentType": "image/webp",
+    "bytes": 36914
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "imagesId": "HM29923n",
+ "imageVersion": "e183c77280044e159f7ab9549cda808a",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "613615938851312166",
+  "menuKey": "locPageWhVR0a",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "HM29923n",
+  "hasRealSpec": true,
+  "imagesVersion": "e183c77280044e159f7ab9549cda808a",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 1780,
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://d12a10b3cb546b6cf0e6e245a9210a37d3e28757bad5ea34727ae3ce00a348d9.png",
+   "config": [
+    {
+     "id": "dHdwccP7",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "QKBD",
+      "placeholder": "",
+      "title": "编号",
+      "type": "random",
+      "value": "4253082434",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "10",
+      "randomFormat": [
+       10
+      ]
+     },
+     "openFrom": false,
+     "top": 344,
+     "color": "#000000",
+     "left": 629
+    },
+    {
+     "id": "wWys5v6N",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Hx9I",
+      "placeholder": "",
+      "title": "发件人",
+      "type": "text",
+      "value": "404243******4333"
+     },
+     "openFrom": false,
+     "top": 541,
+     "left": 563
+    },
+    {
+     "id": "WVZYI7Wx",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "hasL",
+      "placeholder": "",
+      "title": "收件人",
+      "type": "text",
+      "value": "404243******4333"
+     },
+     "openFrom": false,
+     "top": 634,
+     "left": 563
+    },
+    {
+     "id": "sxqlJIC2",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "6YfX",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "9 990 KZT"
+     },
+     "openFrom": false,
+     "top": 728,
+     "left": 563
+    },
+    {
+     "id": "QcjePpJX",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ULHJ",
+      "placeholder": "",
+      "title": "手续费",
+      "type": "text",
+      "value": "150KZT"
+     },
+     "openFrom": false,
+     "top": 818,
+     "left": 562
+    },
+    {
+     "id": "xb6p3ztV",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "HdHh",
+      "placeholder": "",
+      "title": "总计",
+      "type": "text",
+      "value": "10 140KZT"
+     },
+     "openFrom": false,
+     "top": 910,
+     "left": 562,
+     "fontWeight": "600"
+    },
+    {
+     "id": "9J5juKR4",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "3aBF",
+      "placeholder": "",
+      "title": "操作类型",
+      "type": "text",
+      "value": "4253082434"
+     },
+     "openFrom": false,
+     "top": 1141,
+     "left": 627
+    },
+    {
+     "id": "bPKOBq0i",
+     "title": 8,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BA3L",
+      "placeholder": "",
+      "title": "内容",
+      "type": "text",
+      "value": "П ере B о д"
+     },
+     "openFrom": false,
+     "top": 1239,
+     "left": 567
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "d12a10b3cb546b6cf0e6e245a9210a37d3e28757bad5ea34727ae3ce00a348d9.png": {
+    "sha256": "d12a10b3cb546b6cf0e6e245a9210a37d3e28757bad5ea34727ae3ce00a348d9",
+    "contentType": "image/png",
+    "bytes": 740889
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

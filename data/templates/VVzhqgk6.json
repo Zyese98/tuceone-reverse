@@ -1,0 +1,193 @@
+{
+ "imagesId": "VVzhqgk6",
+ "imageVersion": "e92312e11df2477192102a6146a21a5d",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "613615782449909980",
+  "menuKey": "locPagesJ7gqR",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "VVzhqgk6",
+  "hasRealSpec": true,
+  "imagesVersion": "e92312e11df2477192102a6146a21a5d",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#0137b3",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2200,
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://a38eeda2498e82795339da89514213bf12af6b1924d0b2ca41dfa4df04aba1b6.png",
+   "config": [
+    {
+     "id": "FF6G7WhA",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fCI4",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "ACES."
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "top": 664,
+     "color": "#828186",
+     "left": -2,
+     "fontWeight": "600"
+    },
+    {
+     "id": "vFNV0EEW",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 72,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "yebu",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "php20.00"
+     },
+     "openFrom": false,
+     "top": 748,
+     "color": "#807f84",
+     "left": -13,
+     "textAlign": "center",
+     "fontWeight": "600"
+    },
+    {
+     "id": "Bho0Hdei",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "gOp2",
+      "placeholder": "",
+      "title": "手机号码",
+      "type": "text",
+      "value": "0997 372 1319"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 1029,
+     "color": "#807f84",
+     "left": -125,
+     "fontFamily": "flb1"
+    },
+    {
+     "id": "ShDFSomX",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "qcT8",
+      "placeholder": "",
+      "title": "编号",
+      "type": "text",
+      "value": "Ref.No.7004 0730 38016",
+      "cssConfigLetterSpacing": 1.6
+     },
+     "openFrom": false,
+     "top": 1269,
+     "textAlign": "center",
+     "color": "#807f84",
+     "left": 9,
+     "fontFamily": "flb1",
+     "fontWeight": "400"
+    },
+    {
+     "id": "VHiAJFd8",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "UdAH",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "Apr4,20222:26PM",
+      "cssConfigLetterSpacing": 2.3
+     },
+     "openFrom": false,
+     "top": 1362,
+     "textAlign": "center",
+     "color": "#86868a",
+     "left": 0,
+     "fontFamily": "flb1",
+     "textDecoration": "none"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "a38eeda2498e82795339da89514213bf12af6b1924d0b2ca41dfa4df04aba1b6.png": {
+    "sha256": "a38eeda2498e82795339da89514213bf12af6b1924d0b2ca41dfa4df04aba1b6",
+    "contentType": "image/png",
+    "bytes": 161998
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

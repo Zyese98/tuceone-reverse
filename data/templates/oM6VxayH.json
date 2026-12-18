@@ -1,0 +1,303 @@
+{
+ "imagesId": "oM6VxayH",
+ "imageVersion": "dcd87eeef6114b4895b7a847fb9ac698",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446999",
+  "menuKey": "locPage0DKPrs",
+  "title": "兑换记录",
+  "titleEn": null,
+  "target": "oM6VxayH",
+  "hasRealSpec": true,
+  "imagesVersion": "dcd87eeef6114b4895b7a847fb9ac698",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2664,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://d1c3c92d2448ed3c4444b345e8e7a5b333df3123ba38d578159ffb021b1b795c.jpg",
+   "config": [
+    {
+     "id": "Cd8BlH7N",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 52,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "C2Qi",
+      "placeholder": "",
+      "title": "名称",
+      "type": "text",
+      "value": "杜杜-두두",
+      "cssConfigLetterSpacing": 1.5
+     },
+     "openFrom": false,
+     "color": "#090003",
+     "textAlign": "center",
+     "top": 55,
+     "left": 2,
+     "fontWeight": "600"
+    },
+    {
+     "id": "NDPWmYS4",
+     "title": "顶盒子2",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 30,
+     "backgroundColor": "",
+     "height": 306
+    },
+    {
+     "id": "SiFu8gWW",
+     "title": "盒子3",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "AX0E",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "MtTd",
+        "placeholder": "",
+        "title": "兑换积分",
+        "type": "text",
+        "value": "兑换积分 10积分",
+        "cssConfigLetterSpacing": 2
+       },
+       {
+        "field": "fYrq",
+        "placeholder": "",
+        "title": "时间",
+        "type": "date",
+        "value": "2026-03-31 08:13:55",
+        "cssConfigLetterSpacing": 2,
+        "format": "YYYY-MM-DD HH:mm:ss",
+        "typeDate": "type8"
+       },
+       {
+        "field": "OrtX",
+        "placeholder": "",
+        "title": "是否打款",
+        "type": "radio",
+        "value": "tuce-asset://f4f64b166d6e7dcf577a8742d2f059030506f53ba6e30531c9b59594e8b26b2d.webp",
+        "itme": [
+         {
+          "title": "未打款",
+          "value": "tuce-asset://f4f64b166d6e7dcf577a8742d2f059030506f53ba6e30531c9b59594e8b26b2d.webp"
+         },
+         {
+          "title": "已打款",
+          "value": "tuce-asset://c26a0c122dc85ab88bf4876271c4e91296a8490fdc27bb47468696f65f2e3e6e.webp"
+         }
+        ]
+       }
+      ]
+     },
+     "openFrom": false,
+     "backgroundColor": "",
+     "height": 257,
+     "fieldStartImage": "tuce-asset://afee61de954194b8a54dc232cf930169e8fb0a08c55f06cb790b59e9d74cb86e.png",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "9WzzRVvq",
+     "title": "盒子字典4",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 46,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "MtTd",
+      "placeholder": "",
+      "title": "兑换积分",
+      "type": "text",
+      "value": "兑换积分 10积分",
+      "cssConfigLetterSpacing": 2
+     },
+     "openFrom": false,
+     "color": "#beb6cf",
+     "pids": "SiFu8gWW",
+     "top": 67,
+     "left": 51,
+     "fontWeight": "400"
+    },
+    {
+     "id": "961FdqbI",
+     "title": "盒子字典5",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 41,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "fYrq",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2026-03-31 08:13:55",
+      "cssConfigLetterSpacing": 2,
+      "format": "YYYY-MM-DD HH:mm:ss",
+      "typeDate": "type8"
+     },
+     "openFrom": false,
+     "color": "#989a9c",
+     "pids": "SiFu8gWW",
+     "top": 143,
+     "left": 51,
+     "fontWeight": "400"
+    },
+    {
+     "id": "YAQWiQkN",
+     "title": "盒子字典6",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "OrtX",
+      "placeholder": "",
+      "title": "是否打款",
+      "type": "radio",
+      "value": "tuce-asset://f4f64b166d6e7dcf577a8742d2f059030506f53ba6e30531c9b59594e8b26b2d.webp",
+      "itme": [
+       {
+        "title": "未打款",
+        "value": "tuce-asset://f4f64b166d6e7dcf577a8742d2f059030506f53ba6e30531c9b59594e8b26b2d.webp"
+       },
+       {
+        "title": "已打款",
+        "value": "tuce-asset://c26a0c122dc85ab88bf4876271c4e91296a8490fdc27bb47468696f65f2e3e6e.webp"
+       }
+      ]
+     },
+     "openFrom": false,
+     "color": "#d80303",
+     "textAlign": "right",
+     "pids": "SiFu8gWW",
+     "top": 103,
+     "left": 613,
+     "fieldShow": "show",
+     "fieldShowType": "none",
+     "applyType": "file",
+     "imageWidth": 143
+    },
+    {
+     "id": "7O4YnLB0",
+     "title": "随动7",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "fieldStartImage": "tuce-asset://877a03757b7b655f9e8cb6ff712b6b6adb1d95299bf653dca03af18b049874a7.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     },
+     "marginTop": null,
+     "marginLeft": 0,
+     "top": 35
+    }
+   ],
+   "boxHeight": null
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "877a03757b7b655f9e8cb6ff712b6b6adb1d95299bf653dca03af18b049874a7.webp": {
+    "sha256": "877a03757b7b655f9e8cb6ff712b6b6adb1d95299bf653dca03af18b049874a7",
+    "contentType": "image/webp",
+    "bytes": 40062
+   },
+   "afee61de954194b8a54dc232cf930169e8fb0a08c55f06cb790b59e9d74cb86e.png": {
+    "sha256": "afee61de954194b8a54dc232cf930169e8fb0a08c55f06cb790b59e9d74cb86e",
+    "contentType": "image/png",
+    "bytes": 53304
+   },
+   "c26a0c122dc85ab88bf4876271c4e91296a8490fdc27bb47468696f65f2e3e6e.webp": {
+    "sha256": "c26a0c122dc85ab88bf4876271c4e91296a8490fdc27bb47468696f65f2e3e6e",
+    "contentType": "image/webp",
+    "bytes": 8028
+   },
+   "d1c3c92d2448ed3c4444b345e8e7a5b333df3123ba38d578159ffb021b1b795c.jpg": {
+    "sha256": "d1c3c92d2448ed3c4444b345e8e7a5b333df3123ba38d578159ffb021b1b795c",
+    "contentType": "image/jpeg",
+    "bytes": 120103
+   },
+   "f4f64b166d6e7dcf577a8742d2f059030506f53ba6e30531c9b59594e8b26b2d.webp": {
+    "sha256": "f4f64b166d6e7dcf577a8742d2f059030506f53ba6e30531c9b59594e8b26b2d",
+    "contentType": "image/webp",
+    "bytes": 5526
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

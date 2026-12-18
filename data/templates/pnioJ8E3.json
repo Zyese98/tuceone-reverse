@@ -1,0 +1,205 @@
+{
+ "imagesId": "pnioJ8E3",
+ "imageVersion": "7d290fa8cdcb400b929bb438280c284e",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444047",
+  "menuKey": "locPageL7EUHU",
+  "title": "安逸花",
+  "titleEn": null,
+  "target": "pnioJ8E3",
+  "hasRealSpec": true,
+  "imagesVersion": "7d290fa8cdcb400b929bb438280c284e",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://df8534d9654d4067799c638e5ffec700295dbd5284025b8af6bf13ecf6452ce1.png",
+   "config": [
+    {
+     "id": "lkI0b4aB",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 130,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "DoqJ",
+      "placeholder": "",
+      "title": "可用额度",
+      "type": "text",
+      "value": "1000.00",
+      "dataFormat": true,
+      "dataFormatConfigType": "money",
+      "cssConfigLetterSpacing": -5.4
+     },
+     "openFrom": false,
+     "top": 538,
+     "left": 76,
+     "fontFamily": "AlipayNumber",
+     "fontWeight": "400",
+     "color": "#ffffff"
+    },
+    {
+     "id": "D1tHkRtK",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "OjTM",
+      "placeholder": "",
+      "title": "安逸花额度",
+      "type": "text",
+      "value": "1,000.00"
+     },
+     "openFrom": false,
+     "top": 737,
+     "left": 308,
+     "fontWeight": "400",
+     "color": "#ffffff",
+     "fieldEndImage": "data:image/png;base64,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",
+     "fieldEndImageCss": {
+      "left": 27,
+      "width": 33,
+      "top": 2
+     }
+    },
+    {
+     "id": "9lIKl6rF",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 39,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "oFFS",
+      "placeholder": "",
+      "title": "赚",
+      "type": "text",
+      "value": "110"
+     },
+     "openFrom": false,
+     "top": 1512,
+     "left": 51,
+     "textAlign": "center",
+     "fieldStartTitle": "赚",
+     "fieldStartTitleCss": {},
+     "fieldEndTitle": "元",
+     "fieldEndTitleCss": {},
+     "color": "#3b4251"
+    },
+    {
+     "id": "KfY4R5Ds",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "hMFW",
+      "placeholder": "",
+      "title": "福利",
+      "type": "text",
+      "value": "每邀1位好友，最高可赚150元！",
+      "cssConfigLetterSpacing": 2.1
+     },
+     "openFrom": false,
+     "top": 1688,
+     "left": 177,
+     "color": "#232731"
+    },
+    {
+     "id": "IB4VU10X",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 500,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 130,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "YHKt",
+      "placeholder": "",
+      "title": "免息券",
+      "type": "text",
+      "value": "100",
+      "cssConfigScaley": 1.05
+     },
+     "openFrom": false,
+     "top": 1994,
+     "left": 21,
+     "textAlign": "center",
+     "color": "#d97a5a",
+     "fontFamily": "AlipayNumber",
+     "fieldStartTitle": "￥",
+     "fieldStartTitleCss": {
+      "textSize": 60
+     }
+    }
+   ],
+   "topPosition": "absolute"
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "df8534d9654d4067799c638e5ffec700295dbd5284025b8af6bf13ecf6452ce1.png": {
+    "sha256": "df8534d9654d4067799c638e5ffec700295dbd5284025b8af6bf13ecf6452ce1",
+    "contentType": "image/png",
+    "bytes": 291781
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

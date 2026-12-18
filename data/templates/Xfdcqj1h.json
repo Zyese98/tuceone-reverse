@@ -1,0 +1,253 @@
+{
+ "imagesId": "Xfdcqj1h",
+ "imageVersion": "b0eb2f2640fa4cf6b5632118f04dc2c1",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444497",
+  "menuKey": "locPage0UEdq2",
+  "title": "模板4",
+  "titleEn": null,
+  "target": "Xfdcqj1h",
+  "hasRealSpec": true,
+  "imagesVersion": "b0eb2f2640fa4cf6b5632118f04dc2c1",
+  "templateType": 1,
+  "sortOrder": 51,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://33fe4c82dfea337105e6bcae7fa99ed029cf654c2f98d154c4b5d2d74f234990.png",
+   "config": [
+    {
+     "id": "dgn4PgID",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 86,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "VbBq",
+      "placeholder": "",
+      "title": "数量",
+      "type": "text",
+      "value": "2 857"
+     },
+     "openFrom": false,
+     "top": 517,
+     "left": 101,
+     "color": "#069333",
+     "fontFamily": "shuziqianbao",
+     "fieldEndImage": "tuce-asset://f3737ff11acd703438e71a877de33fd3890663a1320e0ca21bcb45e385bd8510.png",
+     "fieldEndImageCss": {
+      "width": 64,
+      "left": 21,
+      "top": -7
+     }
+    },
+    {
+     "id": "1YIYYQfv",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "T3jt",
+      "placeholder": "",
+      "title": "名称",
+      "type": "text",
+      "value": "Ангелина М."
+     },
+     "openFrom": false,
+     "top": 674,
+     "color": "#0f1112",
+     "fontFamily": "WC_AZ",
+     "left": 53
+    },
+    {
+     "id": "0c3XpilO",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "E0MA",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "31 марта, 18:13"
+     },
+     "openFrom": false,
+     "top": 773,
+     "left": 54,
+     "fontFamily": "WC_AZ",
+     "color": "#545455"
+    },
+    {
+     "id": "clc6NcDp",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "KOyt",
+      "placeholder": "",
+      "title": "类别",
+      "type": "text",
+      "value": "Пополнения"
+     },
+     "openFrom": false,
+     "top": 1258,
+     "left": 264,
+     "fontFamily": "WC_AZ",
+     "color": "#141313"
+    },
+    {
+     "id": "asnmXJhx",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "wJ28",
+      "placeholder": "",
+      "title": "存款账户",
+      "type": "text",
+      "value": "Текущий зарплатный счёт ··9513"
+     },
+     "openFrom": false,
+     "top": 2044,
+     "left": 53,
+     "fontFamily": "WC_AZ",
+     "color": "#131212"
+    },
+    {
+     "id": "awvgJXYX",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "TuR6",
+      "placeholder": "",
+      "title": "付款详情",
+      "type": "text",
+      "value": "Перевод С173103252145618 через Систему",
+      "cssConfigLetterSpacing": 0.7
+     },
+     "openFrom": false,
+     "top": 2276,
+     "left": 51,
+     "color": "#171817",
+     "fontFamily": "WC_AZ"
+    },
+    {
+     "id": "yudiUVcB",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "HXid",
+      "placeholder": "",
+      "title": "付款详情2",
+      "type": "text",
+      "value": "быстрых платежей от +79184624459. Без НДС.",
+      "cssConfigLetterSpacing": 0.7
+     },
+     "openFrom": false,
+     "top": 2356,
+     "left": 51,
+     "color": "#171817",
+     "fontFamily": "WC_AZ"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "33fe4c82dfea337105e6bcae7fa99ed029cf654c2f98d154c4b5d2d74f234990.png": {
+    "sha256": "33fe4c82dfea337105e6bcae7fa99ed029cf654c2f98d154c4b5d2d74f234990",
+    "contentType": "image/png",
+    "bytes": 82902
+   },
+   "f3737ff11acd703438e71a877de33fd3890663a1320e0ca21bcb45e385bd8510.png": {
+    "sha256": "f3737ff11acd703438e71a877de33fd3890663a1320e0ca21bcb45e385bd8510",
+    "contentType": "image/png",
+    "bytes": 5214
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "imagesId": "eJW2konT",
+ "imageVersion": "d1c30103c94c4560805f067caa44f942",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447822",
+  "menuKey": "locPagertC9Dw",
+  "title": "转账",
+  "titleEn": null,
+  "target": "eJW2konT",
+  "hasRealSpec": true,
+  "imagesVersion": "d1c30103c94c4560805f067caa44f942",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#f5f5f5",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2650,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://682cab55d1188602406397c0af84be9d32bc2544402a42aac490def1d5c96fc5.jpg",
+   "config": [
+    {
+     "id": "6qGJD9vY",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "axLO",
+      "placeholder": "",
+      "title": "可用金额",
+      "type": "text",
+      "value": "700.00",
+      "cssConfigLetterSpacing": 0.7
+     },
+     "openFrom": false,
+     "color": "#020001",
+     "textAlign": "center",
+     "top": 403,
+     "left": -79,
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "eYX3ny3N",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "9Wlh",
+      "placeholder": "",
+      "title": "冻结金额",
+      "type": "text",
+      "value": "1000.00",
+      "cssConfigLetterSpacing": 1
+     },
+     "openFrom": false,
+     "color": "#020000",
+     "textAlign": "center",
+     "top": 403,
+     "left": 334,
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "D3C80L9j",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 400,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "GH6F",
+      "placeholder": "",
+      "title": "同等",
+      "type": "text",
+      "value": "700.00",
+      "cssConfigLetterSpacing": 0.9
+     },
+     "openFrom": false,
+     "color": "#020000",
+     "textAlign": "center",
+     "top": 403,
+     "left": 978,
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "CyCKEJx4",
+     "title": "顶盒子4",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 30,
+     "height": 781,
+     "backgroundColor": ""
+    },
+    {
+     "id": "KICyDtCY",
+     "title": "盒子5",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "egZD",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "4FMC",
+        "placeholder": "",
+        "title": "内容1",
+        "type": "text",
+        "value": "Vertragsabschluss",
+        "cssConfigLetterSpacing": 1.3
+       },
+       {
+        "field": "OGNT",
+        "placeholder": "",
+        "title": "内容2",
+        "type": "text",
+        "value": "Menge",
+        "cssConfigLetterSpacing": 2
+       },
+       {
+        "field": "vQAe",
+        "placeholder": "",
+        "title": "金额",
+        "type": "text",
+        "value": "+700.00",
+        "cssConfigLetterSpacing": 0.5
+       },
+       {
+        "field": "ZSy3",
+        "placeholder": "",
+        "title": "时间",
+        "type": "date",
+        "value": "2026-06-09 14:52:30",
+        "cssConfigLetterSpacing": 0.4,
+        "format": "YYYY-MM-DD HH:mm:ss"
+       }
+      ]
+     },
+     "openFrom": false,
+     "height": 302,
+     "backgroundColor": "",
+     "fieldStartImage": "tuce-asset://7abd8c82479d2fa8c90fe33e870148236a907956b48f505f6bf38ed6c9715af7.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "YLv9OMd8",
+     "title": "盒子字典6",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 44,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "4FMC",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "Vertragsabschluss",
+      "cssConfigLetterSpacing": 1.3
+     },
+     "openFrom": false,
+     "color": "#020202",
+     "pids": "KICyDtCY",
+     "top": 46,
+     "left": 67,
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "2FQhLOzV",
+     "title": "盒子字典7",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 44,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "OGNT",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "Menge",
+      "cssConfigLetterSpacing": 2
+     },
+     "openFrom": false,
+     "color": "#686b79",
+     "pids": "KICyDtCY",
+     "top": 130,
+     "left": 67,
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "RepYz01Y",
+     "title": "盒子字典8",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 39,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "vQAe",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "+700.00",
+      "cssConfigLetterSpacing": 0.5
+     },
+     "openFrom": false,
+     "color": "#020101",
+     "pids": "KICyDtCY",
+     "top": 218,
+     "left": 67,
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "e9mT7CHQ",
+     "title": "盒子字典9",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 39,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "ZSy3",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2026-06-09 14:52:30",
+      "cssConfigLetterSpacing": 0.4,
+      "format": "YYYY-MM-DD HH:mm:ss"
+     },
+     "openFrom": false,
+     "color": "#060605",
+     "textAlign": "right",
+     "pids": "KICyDtCY",
+     "top": 218,
+     "left": 632,
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "SKUQqtCS",
+     "title": "随动10",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "fieldStartImage": "tuce-asset://79b5bc19ea84b6ed321f0ac873334bd4b39d181e17cc3b85f9a3ad116e4b8d19.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     },
+     "marginTop": 14,
+     "marginLeft": null
+    },
+    {
+     "id": "wnVOnQGs",
+     "title": "固定11",
+     "type": "cred",
+     "position": "fixed",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 3,
+     "borderRadius": 30,
+     "openFrom": false,
+     "fieldStartImage": "tuce-asset://6b30786e63879958a246f4722b99d0f3a5913b0496826168d113b3a297fa8e41.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     },
+     "top": 2368,
+     "left": 0
+    }
+   ],
+   "boxHeight": null
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "682cab55d1188602406397c0af84be9d32bc2544402a42aac490def1d5c96fc5.jpg": {
+    "sha256": "682cab55d1188602406397c0af84be9d32bc2544402a42aac490def1d5c96fc5",
+    "contentType": "image/jpeg",
+    "bytes": 108917
+   },
+   "6b30786e63879958a246f4722b99d0f3a5913b0496826168d113b3a297fa8e41.webp": {
+    "sha256": "6b30786e63879958a246f4722b99d0f3a5913b0496826168d113b3a297fa8e41",
+    "contentType": "image/webp",
+    "bytes": 284690
+   },
+   "79b5bc19ea84b6ed321f0ac873334bd4b39d181e17cc3b85f9a3ad116e4b8d19.webp": {
+    "sha256": "79b5bc19ea84b6ed321f0ac873334bd4b39d181e17cc3b85f9a3ad116e4b8d19",
+    "contentType": "image/webp",
+    "bytes": 117380
+   },
+   "7abd8c82479d2fa8c90fe33e870148236a907956b48f505f6bf38ed6c9715af7.webp": {
+    "sha256": "7abd8c82479d2fa8c90fe33e870148236a907956b48f505f6bf38ed6c9715af7",
+    "contentType": "image/webp",
+    "bytes": 15356
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

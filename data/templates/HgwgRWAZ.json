@@ -1,0 +1,189 @@
+{
+ "imagesId": "HgwgRWAZ",
+ "imageVersion": "ef80345746424d018022fafa46d1d695",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447558",
+  "menuKey": "locPagePHEoAv",
+  "title": "Google Pay",
+  "titleEn": null,
+  "target": "HgwgRWAZ",
+  "hasRealSpec": true,
+  "imagesVersion": "ef80345746424d018022fafa46d1d695",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": false,
+   "topFromShow": false
+  },
+  "page": {
+   "height": 1799,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://7a7e3f012142b24d303c9bbd9809fd7478f27ea41aad765f5c5661e9844b1c27.jpg",
+   "config": [
+    {
+     "id": "oyvkEKfi",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 122,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "H0jQ",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "999.42",
+      "cssConfigLetterSpacing": -5.9
+     },
+     "openFrom": false,
+     "color": "#1f1f1f",
+     "textAlign": "center",
+     "top": 1041,
+     "left": 0,
+     "fontFamily": "yd3",
+     "fieldStartImage": "tuce-asset://2bbb7a903f2fbcada13cde0c963715eb8a61932d0f06f56a21592e239de35b5d.webp",
+     "fieldStartImageCss": {
+      "width": 62,
+      "left": null,
+      "right": 2,
+      "top": 17
+     }
+    },
+    {
+     "id": "fQcChXo8",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 72,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "lnJd",
+      "placeholder": "",
+      "title": "姓名",
+      "type": "text",
+      "value": "ASADI SIREESHA",
+      "cssConfigLetterSpacing": -0.4
+     },
+     "openFrom": false,
+     "color": "#2b2223",
+     "textAlign": "center",
+     "top": 1378,
+     "left": 0,
+     "fontFamily": "yd3"
+    },
+    {
+     "id": "gwx1iLLS",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ludl",
+      "placeholder": "",
+      "title": "银行名称",
+      "type": "text",
+      "value": "Banking name: ASADI SIREESHA",
+      "cssConfigLetterSpacing": 2.2
+     },
+     "openFrom": false,
+     "color": "#313030",
+     "textAlign": "center",
+     "top": 1482,
+     "fontFamily": "yd3",
+     "left": 14,
+     "fieldStartImage": "tuce-asset://0d5dfd6f6ecf5e80b7361c3072407c23e94cf468b99cb59e6fa38762a661bee0.webp",
+     "fieldStartImageCss": {
+      "width": 45,
+      "right": 21,
+      "top": 6
+     }
+    },
+    {
+     "id": "E8r39l0j",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 46,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Huy1",
+      "placeholder": "4 May 2026, 1:54pm",
+      "title": "时间",
+      "type": "date",
+      "value": "2026-05-06T06:07:56.483Z",
+      "cssConfigLetterSpacing": 0.9,
+      "format": "D MMMM YYYY, HH:mma",
+      "typeDate": "type8"
+     },
+     "openFrom": false,
+     "color": "#313030",
+     "textAlign": "center",
+     "top": 1580,
+     "left": 0,
+     "fontFamily": "yd3"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "0d5dfd6f6ecf5e80b7361c3072407c23e94cf468b99cb59e6fa38762a661bee0.webp": {
+    "sha256": "0d5dfd6f6ecf5e80b7361c3072407c23e94cf468b99cb59e6fa38762a661bee0",
+    "contentType": "image/webp",
+    "bytes": 2360
+   },
+   "2bbb7a903f2fbcada13cde0c963715eb8a61932d0f06f56a21592e239de35b5d.webp": {
+    "sha256": "2bbb7a903f2fbcada13cde0c963715eb8a61932d0f06f56a21592e239de35b5d",
+    "contentType": "image/webp",
+    "bytes": 2512
+   },
+   "7a7e3f012142b24d303c9bbd9809fd7478f27ea41aad765f5c5661e9844b1c27.jpg": {
+    "sha256": "7a7e3f012142b24d303c9bbd9809fd7478f27ea41aad765f5c5661e9844b1c27",
+    "contentType": "image/jpeg",
+    "bytes": 134832
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

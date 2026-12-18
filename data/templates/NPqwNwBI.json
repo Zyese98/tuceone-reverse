@@ -1,0 +1,159 @@
+{
+ "imagesId": "NPqwNwBI",
+ "imageVersion": "59d54de692d24ed998f29ee78c60f739",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "610523555355955457",
+  "menuKey": "locPagezVMdEe",
+  "title": "N26转账",
+  "titleEn": null,
+  "target": "NPqwNwBI",
+  "hasRealSpec": true,
+  "imagesVersion": "59d54de692d24ed998f29ee78c60f739",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#070707",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#111111",
+   "bgImage": "tuce-asset://36cc40b9f194d58a380b17f7612a16ebf6f7be73d81f747d9bcec55f9ccb2f30.png",
+   "config": [
+    {
+     "id": "mQcsrJDo",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 23,
+     "fieldConfig": {
+      "field": "oROX",
+      "placeholder": "",
+      "title": "姓名简拼",
+      "type": "text",
+      "value": "XX"
+     },
+     "openFrom": false,
+     "top": 238,
+     "color": "#263c39",
+     "left": -515,
+     "textAlign": "center"
+    },
+    {
+     "id": "H02cApZL",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "1pWg",
+      "placeholder": "",
+      "title": "姓名",
+      "type": "text",
+      "value": "XIAO XIONG"
+     },
+     "openFrom": false,
+     "color": "#5d5d5d",
+     "top": 239,
+     "left": 212
+    },
+    {
+     "id": "36ZC0ati",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "0ORL",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "450 €"
+     },
+     "openFrom": false,
+     "textAlign": "right",
+     "top": 238,
+     "color": "#595959",
+     "left": -29
+    },
+    {
+     "id": "fbjFbEub",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "m68m",
+      "placeholder": "",
+      "title": "转账用途",
+      "type": "text",
+      "value": "UAPULT22"
+     },
+     "openFrom": false,
+     "top": 636,
+     "color": "#545454",
+     "left": 79,
+     "fieldEndImage": "data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCACXABEDASIAAhEBAxEB/8QAGwABAAIDAQEAAAAAAAAAAAAAAAEFAgMIBwr/xAAtEAACAgIBAgMFCQAAAAAAAAAAAQIDBBEFEiEXUZEGMVOS0RMiM0FSYXKisv/EABkBAQADAQEAAAAAAAAAAAAAAAACAwQFAf/EACYRAAEDAgUDBQAAAAAAAAAAAAABERJRYQIDEyGRQaHRFCIxUrH/2gAMAwEAAhEDEQA/APjy4jh8HhcOvEwqK6oxjH7ScYRU7bEl1WWSS3KTffbb17l2RHMcLg83h24ebTXNThJVWuKdlFjX3bKp66oyT03prqW4vsy2BoZPhtqHAlilJ1k7u+71c578Ocz439JA6C6Ifpj8q+gIww07r5NHq86qdOiWtZeVMgASMwAAAAAAAABLWm15Nr0IM7PxJ/zl/pmAAAABLe235tv1IAAAAAAAAAAAAN2RRbi33Y18HXdj2zptg2m4WVycJxbTabjJNPTa7GkAAAAuPaJp8/zTTTT5XPaa7pp5Vumn+aZTgAAAAAAAAEbXmvVAAr+K5GjlcHHzaG+i6qE9SjKLi5RTcX1Jb09ra2v3fvI5bk6OIwMjOv240VSnGEYybnJaUYdk9dUnFNvSSbe+wB4/tez9iyKasN21I3aTcseDeIWf8NfNL6AApdaryp1tDL+qcJ4t+1U//9k=",
+     "fieldEndImageCss": {
+      "width": 7,
+      "top": -6
+     }
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "36cc40b9f194d58a380b17f7612a16ebf6f7be73d81f747d9bcec55f9ccb2f30.png": {
+    "sha256": "36cc40b9f194d58a380b17f7612a16ebf6f7be73d81f747d9bcec55f9ccb2f30",
+    "contentType": "image/png",
+    "bytes": 175667
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

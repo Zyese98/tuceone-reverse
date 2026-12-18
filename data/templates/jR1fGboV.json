@@ -1,0 +1,313 @@
+{
+ "imagesId": "jR1fGboV",
+ "imageVersion": "6245928e7aed43edaa107e2a4113834e",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443940",
+  "menuKey": "locPageHrfxrd",
+  "title": "交易记录",
+  "titleEn": null,
+  "target": "jR1fGboV",
+  "hasRealSpec": true,
+  "imagesVersion": "6245928e7aed43edaa107e2a4113834e",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#757575",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://642f894faf1128015a82e6cc33493508cca7818bd59d185a8a51dd19c7942acf.webp",
+   "config": [
+    {
+     "id": "LJH0QJna",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 36,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "wCeS",
+      "placeholder": "",
+      "title": "日期",
+      "type": "text",
+      "value": "1st July 2024",
+      "dataFormat": false,
+      "typeDate": "type8"
+     },
+     "openFrom": false,
+     "top": 874,
+     "left": 116,
+     "color": "#040404",
+     "fontFamily": "alianqiu3",
+     "fontWeight": "600"
+    },
+    {
+     "id": "kqQan6UW",
+     "title": "盒子2",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": null,
+     "width": 1300,
+     "paddingRight": null,
+     "paddingBottom": null,
+     "paddingTop": null,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ADc0",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "990j",
+        "placeholder": "",
+        "title": "编号",
+        "type": "random",
+        "value": "033OIP1241839855",
+        "dataFormat": false,
+        "randomType": "number",
+        "randomFormatString": "3,'OIP',10",
+        "randomFormat": [
+         "ok",
+         "date:YYYYMMDD",
+         9
+        ],
+        "cssConfigLetterSpacing": 1.7
+       },
+       {
+        "field": "MjSN",
+        "placeholder": "",
+        "title": "金额",
+        "type": "text",
+        "value": "- AED 0.48"
+       },
+       {
+        "field": "rpnC",
+        "placeholder": "",
+        "title": "说明",
+        "type": "text",
+        "value": "Funds Transfer Charges"
+       },
+       {
+        "field": "xdmB",
+        "placeholder": "",
+        "title": "内容1",
+        "type": "text",
+        "value": "TOC-MAE-014626474-240701151518 FUND TRANSFER-MOBILE BANKINC AE300530000017329345001",
+        "cssConfiglineHeight": 49.1
+       },
+       {
+        "field": "EZpY",
+        "placeholder": "",
+        "title": "内容2",
+        "type": "text",
+        "value": "SAMIM AL NAMUN HLALAEAAXXX SRN: MLC01072454104"
+       }
+      ]
+     },
+     "openFrom": false,
+     "backgroundColor": "",
+     "marginBottom": null,
+     "height": 391,
+     "fieldStartImage": "tuce-asset://89462c531e6b6ac6db2d2ec4b01c2a4e743919da53e754c99778a3abcceb0137.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "INIQWvpz",
+     "title": "盒子字典3",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 600,
+     "fontSize": 42,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "990j",
+      "placeholder": "",
+      "title": "编号",
+      "type": "random",
+      "value": "033OIP1241839855",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "3,'OIP',10",
+      "randomFormat": [
+       "ok",
+       "date:YYYYMMDD",
+       9
+      ],
+      "cssConfigLetterSpacing": 1.7
+     },
+     "openFrom": false,
+     "pids": "kqQan6UW",
+     "color": "#0c0c0c",
+     "top": 14,
+     "left": 43,
+     "fontFamily": "alianqiu3",
+     "fontWeight": "600"
+    },
+    {
+     "id": "Ql9X2WIu",
+     "title": "盒子字典4",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 500,
+     "fontSize": 42,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "MjSN",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "- AED 0.48"
+     },
+     "openFrom": false,
+     "pids": "kqQan6UW",
+     "textAlign": "right",
+     "top": 15,
+     "left": 754,
+     "fontFamily": "alianqiu3",
+     "fontWeight": "600",
+     "color": "#0c0c0c"
+    },
+    {
+     "id": "6SkoU5Mo",
+     "title": "盒子字典5",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 900,
+     "fontSize": 35,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "rpnC",
+      "placeholder": "",
+      "title": "说明",
+      "type": "text",
+      "value": "Funds Transfer Charges"
+     },
+     "openFrom": false,
+     "pids": "kqQan6UW",
+     "top": 106,
+     "fontFamily": "alianqiu3",
+     "fontWeight": "600",
+     "left": 44,
+     "color": "#0c0c0c"
+    },
+    {
+     "id": "at4vf4da",
+     "title": "盒子字典6",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": null,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1260,
+     "fontSize": 30,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "xdmB",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "TOC-MAE-014626474-240701151518 FUND TRANSFER-MOBILE BANKINC AE300530000017329345001",
+      "cssConfiglineHeight": 49.1
+     },
+     "openFrom": false,
+     "pids": "kqQan6UW",
+     "top": 177,
+     "color": "#0c0c0c",
+     "fontFamily": "alianqiu3",
+     "left": 41
+    },
+    {
+     "id": "W1qs3OQ4",
+     "title": "盒子字典7",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 30,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "EZpY",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "SAMIM AL NAMUN HLALAEAAXXX SRN: MLC01072454104"
+     },
+     "openFrom": false,
+     "pids": "kqQan6UW",
+     "top": 283,
+     "color": "#0c0c0c",
+     "fontFamily": "alianqiu3",
+     "left": 41
+    }
+   ],
+   "boxTop": 980,
+   "boxHeight": 1575
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "642f894faf1128015a82e6cc33493508cca7818bd59d185a8a51dd19c7942acf.webp": {
+    "sha256": "642f894faf1128015a82e6cc33493508cca7818bd59d185a8a51dd19c7942acf",
+    "contentType": "image/webp",
+    "bytes": 148932
+   },
+   "89462c531e6b6ac6db2d2ec4b01c2a4e743919da53e754c99778a3abcceb0137.webp": {
+    "sha256": "89462c531e6b6ac6db2d2ec4b01c2a4e743919da53e754c99778a3abcceb0137",
+    "contentType": "image/webp",
+    "bytes": 1316
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

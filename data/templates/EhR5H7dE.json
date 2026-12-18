@@ -1,0 +1,137 @@
+{
+ "imagesId": "EhR5H7dE",
+ "imageVersion": "e2063a1325d84296bec718bc4ea663dc",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "610523542802403534",
+  "menuKey": "locPagePASs1c",
+  "title": "余额",
+  "titleEn": null,
+  "target": "EhR5H7dE",
+  "hasRealSpec": true,
+  "imagesVersion": "e2063a1325d84296bec718bc4ea663dc",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#000000",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://92f9291b41beead7de404d211281a55fbed7f989dc5fc249e9696ceff6524213.png",
+   "config": [
+    {
+     "id": "UZjYm2Zz",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 55,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "4KNY",
+      "placeholder": "",
+      "title": "姓名",
+      "type": "text",
+      "value": "BLASDIMIR"
+     },
+     "openFrom": false,
+     "color": "#ffffff",
+     "top": 57,
+     "left": 181,
+     "fontWeight": "600",
+     "fieldEndImage": "tuce-asset://08469fe9ea73418fd21e12c2b546964f9c149ac2dec024b5fabaa53f7335d6bb.png",
+     "fieldEndImageCss": {
+      "width": 75,
+      "left": 12
+     }
+    },
+    {
+     "id": "Y8QgqkTZ",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 110,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "V3Ka",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "963.84"
+     },
+     "openFrom": false,
+     "top": 364,
+     "color": "#ffffff",
+     "left": 296,
+     "fontWeight": "600"
+    },
+    {
+     "id": "0hhO41Vw",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "iZto",
+      "placeholder": "",
+      "title": "我的账户",
+      "type": "text",
+      "value": " 4299783255"
+     },
+     "openFrom": false,
+     "top": 521,
+     "color": "#ffffff",
+     "left": 601
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "08469fe9ea73418fd21e12c2b546964f9c149ac2dec024b5fabaa53f7335d6bb.png": {
+    "sha256": "08469fe9ea73418fd21e12c2b546964f9c149ac2dec024b5fabaa53f7335d6bb",
+    "contentType": "image/png",
+    "bytes": 9428
+   },
+   "92f9291b41beead7de404d211281a55fbed7f989dc5fc249e9696ceff6524213.png": {
+    "sha256": "92f9291b41beead7de404d211281a55fbed7f989dc5fc249e9696ceff6524213",
+    "contentType": "image/png",
+    "bytes": 207309
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "imagesId": "VxCFKRGU",
+ "imageVersion": "4f9cb945872344ff80d4a074ec0746c6",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447373",
+  "menuKey": "locPageN70OeM",
+  "title": "模板1",
+  "titleEn": null,
+  "target": "VxCFKRGU",
+  "hasRealSpec": true,
+  "imagesVersion": "4f9cb945872344ff80d4a074ec0746c6",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#0c1013",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2670,
+   "backgroundColor": "",
+   "bgImage": "tuce-asset://5fd1382054203e70bd9fdb5230ff77b5eb38ce912358572e1fa1f697f82a2d8e.jpg",
+   "config": [
+    {
+     "id": "XzXdF2PY",
+     "title": "顶盒子1",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 30,
+     "height": 666,
+     "backgroundColor": ""
+    },
+    {
+     "id": "d5CQbUO1",
+     "title": "盒子2",
+     "type": "box",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "1Y9l",
+      "placeholder": "",
+      "title": "用户名用",
+      "type": "list",
+      "itme": [
+       {
+        "field": "g1ML",
+        "placeholder": "",
+        "title": "头像",
+        "type": "file",
+        "value": "tuce-asset://41b4fc44e86746ce99b1b862584e1f1fd7dec893a4202e920508ce032820e336.webp"
+       },
+       {
+        "field": "Veew",
+        "placeholder": "",
+        "title": "名称",
+        "type": "text",
+        "value": "西索",
+        "cssConfigLetterSpacing": 1.4
+       },
+       {
+        "field": "6nos",
+        "placeholder": "",
+        "title": "内容",
+        "type": "text",
+        "value": "273792929022",
+        "cssConfigLetterSpacing": 3.9
+       },
+       {
+        "field": "nzrB",
+        "placeholder": "",
+        "title": "时间",
+        "type": "text",
+        "value": "2分鐘",
+        "cssConfigLetterSpacing": 4.3
+       }
+      ]
+     },
+     "openFrom": false,
+     "height": 250,
+     "backgroundColor": "",
+     "fieldStartImage": "tuce-asset://e9fa60119170ba0bb0996b7f5e6a6d90409bdc68774bcef1826bfe6255569503.webp",
+     "fieldStartImageCss": {
+      "width": 1300
+     }
+    },
+    {
+     "id": "0khZc7PC",
+     "title": "盒子字典3",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 200,
+     "fontSize": 50,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "g1ML",
+      "placeholder": "",
+      "title": "头像",
+      "type": "file",
+      "value": "tuce-asset://41b4fc44e86746ce99b1b862584e1f1fd7dec893a4202e920508ce032820e336.webp"
+     },
+     "openFrom": false,
+     "color": "#d02525",
+     "pids": "d5CQbUO1",
+     "imageBorderRadius": 999,
+     "top": 25,
+     "left": 55,
+     "imageWidth": 195,
+     "imageHeight": 195
+    },
+    {
+     "id": "MUgkwq60",
+     "title": "盒子字典4",
+     "type": "boxList",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": 1300,
+     "fontSize": 46,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "Veew",
+      "placeholder": "",
+      "title": "名称",
+      "type": "text",
+      "value": "西索",
+      "cssConfigLetterSpacing": 1.4
+     },
+     "openFrom": false,
+     "color": "#f7f9fb",
+     "pids": "d5CQbUO1",
+     "top": 65,
+     "left": 292
+    },
+    {
+     "id": "RLzR5SEr",
+     "title": "盒子字典5",
+     "type": "boxList",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": null,
+     "fontSize": 48,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "6nos",
+      "placeholder": "",
+      "title": "内容",
+      "type": "text",
+      "value": "273792929022",
+      "cssConfigLetterSpacing": 3.9
+     },
+     "openFrom": false,
+     "color": "#fffdfe",
+     "display": "inline-block",
+     "pids": "aaaK6EXz",
+     "fontFamily": "pingguofuhao",
+     "fieldEndImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAkAAAALCAYAAACtWacbAAAABWZkRUNSJJPjAOWrYpkAAAAJcEhZcwAAGdYAABnWARjRyu0AAAFaSURBVHgB5cRjtCVn2oDh+3mravPY57RtxLYzM0kGydi2bdu2EYxi22bbPH2szap6n2/Vj7PWXr06mWimZ773x3VR39Suk+oa27S+qVPzDe3a0NChjY2dWtfYpkZESIDgeT4AxhhiFBVBxMOoKigYMfjGJ5PJYIwhYdUCYEDwjM/CBQs47fTTeMlLXsy5576IhQsXYIwBwHiez/z583n1a17DOc8/hxNPPIHTTz+Nt7/z7fT0dKFqMZ7ncchhh9DV3UldfR3pbIZ8fZ6GhnoWLlyIqsWk02mmTO0mnUlhPCEIfJQYPzBYjUn5HiauhlhVYmtRlFhixPcAGBkZIgxDTDWuctMNt9C7q49qKUJiHyKPbVt3s3nLTlR8TBiG3HvvPXz2s5/lG9/8Bj/96U/59re/zZe+9CXGR8dQVYyIEMcRY2MjPPjgA1x77dXcccdtjI2NEschnif8HxScd+AvmvjyAAAAAElFTkSuQmCC",
+     "fieldEndImageCss": {
+      "borderRadius": 999,
+      "left": 20,
+      "width": 9
+     },
+     "fontWeight": "600"
+    },
+    {
+     "id": "qheHrWbR",
+     "title": "盒子字典6",
+     "type": "boxList",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "activate": "loc",
+     "width": null,
+     "fontSize": 48,
+     "zIndex": 2,
+     "titleWidth": 30,
+     "fieldConfig": {
+      "field": "nzrB",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "2分鐘",
+      "cssConfigLetterSpacing": 4.3
+     },
+     "openFrom": false,
+     "color": "#b8c2cb",
+     "display": "inline-block",
+     "pids": "aaaK6EXz",
+     "left": 41,
+     "fontFamily": "pingguofuhao",
+     "bottom": 0
+    },
+    {
+     "id": "aaaK6EXz",
+     "title": "盒卡片7",
+     "type": "cred",
+     "position": "relative",
+     "paddingLeft": 0,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "activate": "loc",
+     "paddingTop": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "borderRadius": 30,
+     "openFrom": false,
+     "width": 1300,
+     "height": 50,
+     "display": "flex",
+     "pids": "d5CQbUO1",
+     "left": 294,
+     "top": 130
+    }
+   ],
+   "boxHeight": 1714
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "41b4fc44e86746ce99b1b862584e1f1fd7dec893a4202e920508ce032820e336.webp": {
+    "sha256": "41b4fc44e86746ce99b1b862584e1f1fd7dec893a4202e920508ce032820e336",
+    "contentType": "image/webp",
+    "bytes": 52618
+   },
+   "5fd1382054203e70bd9fdb5230ff77b5eb38ce912358572e1fa1f697f82a2d8e.jpg": {
+    "sha256": "5fd1382054203e70bd9fdb5230ff77b5eb38ce912358572e1fa1f697f82a2d8e",
+    "contentType": "image/jpeg",
+    "bytes": 165893
+   },
+   "e9fa60119170ba0bb0996b7f5e6a6d90409bdc68774bcef1826bfe6255569503.webp": {
+    "sha256": "e9fa60119170ba0bb0996b7f5e6a6d90409bdc68774bcef1826bfe6255569503",
+    "contentType": "image/webp",
+    "bytes": 10554
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

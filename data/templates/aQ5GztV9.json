@@ -1,0 +1,243 @@
+{
+ "imagesId": "aQ5GztV9",
+ "imageVersion": "cc0d026915b246b99cee113d11744fe3",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213445460",
+  "menuKey": "locPageTTfCWP",
+  "title": "新-收款2",
+  "titleEn": null,
+  "target": "aQ5GztV9",
+  "hasRealSpec": true,
+  "imagesVersion": "cc0d026915b246b99cee113d11744fe3",
+  "templateType": 1,
+  "sortOrder": 51,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fefefe",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://8aa09f6196118b0fbd0624450015656c47151a5fb0ab1af8a3f35a40348243b5.jpg",
+   "config": [
+    {
+     "id": "ydPB5HHI",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 41,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "iXPj",
+      "placeholder": "",
+      "title": "代发",
+      "type": "text",
+      "value": "(由 010001986074418...@amazonses.com代发)"
+     },
+     "openFrom": false,
+     "top": 385,
+     "left": 209,
+     "color": "#a0a0a0"
+    },
+    {
+     "id": "N6VMZTUJ",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "JYpt",
+      "placeholder": "",
+      "title": "收件人",
+      "type": "random",
+      "value": "2476285603",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "10",
+      "randomFormat": [
+       10
+      ]
+     },
+     "openFrom": false,
+     "top": 449,
+     "left": 206,
+     "color": "#070204"
+    },
+    {
+     "id": "gWmlDScD",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 41,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "u9qz",
+      "placeholder": "",
+      "title": "邮箱",
+      "type": "text",
+      "value": "2476285603@QQ.COM"
+     },
+     "openFrom": false,
+     "top": 504,
+     "left": 207,
+     "color": "#a5a5a5"
+    },
+    {
+     "id": "6qXC5IT7",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "BmQJ",
+      "placeholder": "",
+      "title": "时间",
+      "type": "date",
+      "value": "2025-08-10T06:34:11.598Z",
+      "format": "YYYY年M月D日 HH:mm"
+     },
+     "openFrom": false,
+     "top": 577,
+     "left": 205,
+     "color": "#9e9ea0"
+    },
+    {
+     "id": "VE7Rpnf9",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "GIXA",
+      "placeholder": "",
+      "title": "内容1",
+      "type": "text",
+      "value": "You have received SGD 130.00 on 31 Ju 20:28 (SGT)"
+     },
+     "openFrom": false,
+     "top": 1448,
+     "left": 59,
+     "color": "#262626",
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "0YwS7U25",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "H5Hz",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "from KHEKE ROHMANNlAR to your account via"
+     },
+     "openFrom": false,
+     "top": 1505,
+     "left": 60,
+     "color": "#262626",
+     "fontFamily": "Arial"
+    },
+    {
+     "id": "bBM4lcBZ",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "3n0d",
+      "placeholder": "",
+      "title": "内容3",
+      "type": "text",
+      "value": "PayNow."
+     },
+     "openFrom": false,
+     "top": 1563,
+     "left": 59,
+     "color": "#262626",
+     "fontFamily": "Arial"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "8aa09f6196118b0fbd0624450015656c47151a5fb0ab1af8a3f35a40348243b5.jpg": {
+    "sha256": "8aa09f6196118b0fbd0624450015656c47151a5fb0ab1af8a3f35a40348243b5",
+    "contentType": "image/jpeg",
+    "bytes": 179481
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

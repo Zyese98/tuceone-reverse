@@ -1,0 +1,197 @@
+{
+ "imagesId": "lI7kwYQ9",
+ "imageVersion": "32c7bbdfdd79417393fd26d844002af7",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213444330",
+  "menuKey": "1b887352",
+  "title": "黑夜扫码2",
+  "titleEn": null,
+  "target": "lI7kwYQ9",
+  "hasRealSpec": true,
+  "imagesVersion": "32c7bbdfdd79417393fd26d844002af7",
+  "templateType": 1,
+  "sortOrder": 52,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#212320",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": 2650,
+   "backgroundColor": "#22231e",
+   "bgImage": "tuce-asset://23a35c3c7fb1ce75f453dc079aab837d4ebc0ff10d0511668921463c1ea9db29.webp",
+   "config": [
+    {
+     "id": "ZUgcGyrY",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 47,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "jm3E",
+      "placeholder": "",
+      "title": "顶部",
+      "type": "text",
+      "value": "微信支付"
+     },
+     "openFrom": false,
+     "color": "#f6f8f5",
+     "top": 52,
+     "left": 254,
+     "fontFamily": "WC_IH"
+    },
+    {
+     "id": "qcaf1yr6",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 49,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "PB0r",
+      "placeholder": "",
+      "title": "支付金额",
+      "type": "text",
+      "value": "￥1087.83"
+     },
+     "openFrom": false,
+     "top": 121,
+     "left": 253,
+     "color": "#8f908e",
+     "fieldStartTitle": "已支付",
+     "fieldStartTitleCss": {
+      "textSize": 47,
+      "top": -1
+     }
+    },
+    {
+     "id": "w4rHLWS7",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 50,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "D4xv",
+      "placeholder": "",
+      "title": "图标",
+      "type": "file",
+      "value": "tuce-asset://9370eced62742f68933fdc235f2d26ec45b27471bf5f183d73ff634d3dfaac23.jpg"
+     },
+     "openFrom": false,
+     "top": 391,
+     "textAlign": "center",
+     "imageBorderRadius": 999,
+     "imageWidth": 156,
+     "left": 1,
+     "imageHeight": 156
+    },
+    {
+     "id": "KvFf6s0w",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 58,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Ieqd",
+      "placeholder": "",
+      "title": "收款方",
+      "type": "text",
+      "value": "美好未来  (**禄)"
+     },
+     "openFrom": false,
+     "top": 610,
+     "textAlign": "center",
+     "left": -21,
+     "fontFamily": "WC_IH",
+     "color": "#d9d7d4"
+    },
+    {
+     "id": "epe1RFBM",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 162,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "HEht",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "¥1087.83"
+     },
+     "openFrom": false,
+     "top": 780,
+     "textAlign": "center",
+     "left": null,
+     "fontFamily": "WeChatNum",
+     "color": "#cdcecb"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "23a35c3c7fb1ce75f453dc079aab837d4ebc0ff10d0511668921463c1ea9db29.webp": {
+    "sha256": "23a35c3c7fb1ce75f453dc079aab837d4ebc0ff10d0511668921463c1ea9db29",
+    "contentType": "image/webp",
+    "bytes": 114080
+   },
+   "9370eced62742f68933fdc235f2d26ec45b27471bf5f183d73ff634d3dfaac23.jpg": {
+    "sha256": "9370eced62742f68933fdc235f2d26ec45b27471bf5f183d73ff634d3dfaac23",
+    "contentType": "image/jpeg",
+    "bytes": 62762
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

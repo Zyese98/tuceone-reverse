@@ -1,0 +1,319 @@
+{
+ "imagesId": "x2ZJ7AVU",
+ "imageVersion": "a17752f641ed4bd79396387bc8e5f55f",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "610523433263962035",
+  "menuKey": "locPagebCValm",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "x2ZJ7AVU",
+  "hasRealSpec": true,
+  "imagesVersion": "a17752f641ed4bd79396387bc8e5f55f",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#009ee3",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#ededed",
+   "bgImage": "tuce-asset://117d867e53e0a9cb4c72bff68cc37dd4b04d7e6b8b097c19fb8f9518352407ef.png",
+   "config": [
+    {
+     "id": "9iXohBUS",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fEA0",
+      "placeholder": "",
+      "title": "时间",
+      "type": "text",
+      "value": "Criada em 28 de abril - 17:42 h"
+     },
+     "openFrom": false,
+     "textAlign": "center",
+     "top": 179,
+     "color": "#333333",
+     "left": -1
+    },
+    {
+     "id": "tySghC6A",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 42,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "i3y7",
+      "placeholder": "",
+      "title": "编号",
+      "type": "random",
+      "value": "57407802833",
+      "dataFormat": false,
+      "randomType": "number",
+      "randomFormatString": "11",
+      "randomFormat": [
+       11
+      ]
+     },
+     "openFrom": false,
+     "top": 268,
+     "color": "#3f93c1",
+     "left": 677,
+     "fieldEndImage": "tuce-asset://4366d855d6216efb3998408bcfc9ba3a716afb64da9b8d33b100a5a410e7edde.webp",
+     "fieldEndImageCss": {
+      "left": 5,
+      "width": 46,
+      "top": -4
+     },
+     "fontFamily": "WC_IH"
+    },
+    {
+     "id": "xShF4Obg",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "6jgF",
+      "placeholder": "",
+      "title": "金额",
+      "type": "text",
+      "value": "20,00"
+     },
+     "openFrom": true,
+     "textAlign": "right",
+     "top": 419,
+     "left": -67,
+     "fontWeight": "600",
+     "color": "#333333",
+     "fieldStartTitle": "R$",
+     "fieldStartTitleCss": {
+      "right": 6
+     }
+    },
+    {
+     "id": "vPXl5jGO",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "bRcX",
+      "placeholder": "",
+      "title": "内容2",
+      "type": "text",
+      "value": "Aprovada"
+     },
+     "openFrom": false,
+     "top": 625,
+     "left": 146,
+     "fontWeight": "600"
+    },
+    {
+     "id": "Ks7W3oqn",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 35,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "l0Ag",
+      "placeholder": "",
+      "title": "内容3",
+      "type": "text",
+      "value": "JA"
+     },
+     "openFrom": false,
+     "top": 1262,
+     "color": "#5c5c5c",
+     "left": -432,
+     "textAlign": "center"
+    },
+    {
+     "id": "VD50dhep",
+     "title": 6,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "6aqr",
+      "placeholder": "",
+      "title": "内容4",
+      "type": "text",
+      "value": "JosuÃ© Akula Ferreira De Miranda"
+     },
+     "openFrom": false,
+     "top": 1229,
+     "color": "#363636",
+     "left": 266
+    },
+    {
+     "id": "m7e1bk9Q",
+     "title": 7,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 43,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "VUbH",
+      "placeholder": "",
+      "title": "内容5",
+      "type": "text",
+      "value": "467295176 · PAGSEGURO INTERNET S.A."
+     },
+     "openFrom": false,
+     "top": 1291,
+     "color": "#7c7c7c",
+     "left": 266
+    },
+    {
+     "id": "y2UYWzk4",
+     "title": 8,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 44,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "HxFE",
+      "placeholder": "",
+      "title": "内容6",
+      "type": "text",
+      "value": "ID de transação Pix:"
+     },
+     "openFrom": false,
+     "top": 1346,
+     "color": "#7c7c7c",
+     "left": 265
+    },
+    {
+     "id": "4qFHG4Ug",
+     "title": 9,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "LTJy",
+      "placeholder": "",
+      "title": "内容7",
+      "type": "random",
+      "value": "E085617012023042820425CUN3Y2AMU6",
+      "dataFormat": false,
+      "randomType": "",
+      "randomFormatString": "32",
+      "randomFormat": [
+       32
+      ]
+     },
+     "openFrom": false,
+     "top": 1406,
+     "color": "#7c7c7c",
+     "left": 265
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "117d867e53e0a9cb4c72bff68cc37dd4b04d7e6b8b097c19fb8f9518352407ef.png": {
+    "sha256": "117d867e53e0a9cb4c72bff68cc37dd4b04d7e6b8b097c19fb8f9518352407ef",
+    "contentType": "image/png",
+    "bytes": 162143
+   },
+   "4366d855d6216efb3998408bcfc9ba3a716afb64da9b8d33b100a5a410e7edde.webp": {
+    "sha256": "4366d855d6216efb3998408bcfc9ba3a716afb64da9b8d33b100a5a410e7edde",
+    "contentType": "image/webp",
+    "bytes": 2148
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

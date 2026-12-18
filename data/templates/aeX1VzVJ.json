@@ -1,0 +1,142 @@
+{
+ "imagesId": "aeX1VzVJ",
+ "imageVersion": "cbc8e7ced87c4d3ab534fffe9df6cc3a",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213447229__337_0",
+  "menuKey": "locPagenIqIak",
+  "title": "兑换中心",
+  "titleEn": null,
+  "target": "aeX1VzVJ",
+  "hasRealSpec": true,
+  "imagesVersion": "cbc8e7ced87c4d3ab534fffe9df6cc3a",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#000000",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://0a4ec971a8ba579c26f85cf624eb6c62925ee73802a9ffeb186546920fe109d3.jpg",
+   "config": [
+    {
+     "id": "R5g1QxzI",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fOvo",
+      "placeholder": "",
+      "title": "积分数量",
+      "type": "text",
+      "value": "4889.00"
+     },
+     "openFrom": false,
+     "top": 491,
+     "color": "#d086a7",
+     "textAlign": "center",
+     "left": -42,
+     "fieldEndTitle": "元",
+     "fieldEndTitleCss": {}
+    },
+    {
+     "id": "lYadPhGV",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 500,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 45,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "U9iE",
+      "placeholder": "",
+      "title": "手续费",
+      "type": "text",
+      "value": "0"
+     },
+     "openFrom": false,
+     "top": 491,
+     "textAlign": "center",
+     "left": 789,
+     "color": "#cc86a7",
+     "fieldEndTitle": "元",
+     "fieldEndTitleCss": {}
+    },
+    {
+     "id": "b4zd9NIt",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 48,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "73Wd",
+      "placeholder": "",
+      "title": "名称",
+      "type": "text",
+      "value": "老**"
+     },
+     "openFrom": false,
+     "top": 680,
+     "left": 430,
+     "color": "#eeeaee",
+     "fieldEndImage": "tuce-asset://6cadc5867bd94a9ea25bebe3d7583c526bec99721bc5d9c77b807635f22fea09.png",
+     "fieldEndImageCss": {
+      "width": 45,
+      "left": 4,
+      "top": 1
+     }
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "0a4ec971a8ba579c26f85cf624eb6c62925ee73802a9ffeb186546920fe109d3.jpg": {
+    "sha256": "0a4ec971a8ba579c26f85cf624eb6c62925ee73802a9ffeb186546920fe109d3",
+    "contentType": "image/jpeg",
+    "bytes": 322859
+   },
+   "6cadc5867bd94a9ea25bebe3d7583c526bec99721bc5d9c77b807635f22fea09.png": {
+    "sha256": "6cadc5867bd94a9ea25bebe3d7583c526bec99721bc5d9c77b807635f22fea09",
+    "contentType": "image/png",
+    "bytes": 4092
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

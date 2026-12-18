@@ -1,0 +1,44 @@
+{
+ "imagesId": "4KvRe0Il",
+ "imageVersion": "ec3ced882cf240fbaa1e6051fb8099f0",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213443505__222_0",
+  "menuKey": "locPageHiOTC5",
+  "title": "搜索tinder",
+  "titleEn": null,
+  "target": "4KvRe0Il",
+  "hasRealSpec": true,
+  "imagesVersion": "ec3ced882cf240fbaa1e6051fb8099f0",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://3548ae48a957a3eca7880c0bdabd698cbb47f43d3ec51cd5414ec700ac8e2928.jpg",
+   "config": [],
+   "topPosition": "absolute"
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "3548ae48a957a3eca7880c0bdabd698cbb47f43d3ec51cd5414ec700ac8e2928.jpg": {
+    "sha256": "3548ae48a957a3eca7880c0bdabd698cbb47f43d3ec51cd5414ec700ac8e2928",
+    "contentType": "image/jpeg",
+    "bytes": 506100
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

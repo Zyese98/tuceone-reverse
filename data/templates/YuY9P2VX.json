@@ -1,0 +1,210 @@
+{
+ "imagesId": "YuY9P2VX",
+ "imageVersion": "c6c92fa56db54b3aa30dee36f33dbd43",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "613616022905164481",
+  "menuKey": "locPageJjHaCa",
+  "title": "转账1",
+  "titleEn": null,
+  "target": "YuY9P2VX",
+  "hasRealSpec": true,
+  "imagesVersion": "c6c92fa56db54b3aa30dee36f33dbd43",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#fff",
+   "style": 1,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://b438f257af9038307e64efd86bedcd928fd5c7051a999c08701058e1f4141157.webp",
+   "config": [
+    {
+     "id": "RTQUztlP",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 39,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "fWLl",
+      "placeholder": "",
+      "title": "总计",
+      "type": "text",
+      "value": "15,030.00"
+     },
+     "openFrom": false,
+     "top": 677,
+     "textAlign": "right",
+     "left": -85,
+     "fieldStartTitle": "",
+     "fieldStartTitleCss": {},
+     "color": "#454746",
+     "fieldStartImage": "tuce-asset://5828baaa697d474f47f40e0d49dc50b9fa3d38b5d784cd1d5370f8f3a07b9e7f.webp",
+     "fieldStartImageCss": {
+      "width": 40,
+      "right": 32,
+      "top": -3
+     }
+    },
+    {
+     "id": "41NHefsX",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 39,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "UOmb",
+      "placeholder": "",
+      "title": "手续费",
+      "type": "text",
+      "value": "30.00"
+     },
+     "openFrom": false,
+     "top": 805,
+     "textAlign": "right",
+     "color": "#454746",
+     "left": -84,
+     "fieldStartImage": "tuce-asset://5828baaa697d474f47f40e0d49dc50b9fa3d38b5d784cd1d5370f8f3a07b9e7f.webp",
+     "fieldStartImageCss": {
+      "width": 40,
+      "height": null,
+      "right": 24,
+      "top": -3
+     }
+    },
+    {
+     "id": "XbM7khSR",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 39,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "ZwpZ",
+      "placeholder": "",
+      "title": "数量",
+      "type": "text",
+      "value": "15,000.00"
+     },
+     "openFrom": false,
+     "top": 928,
+     "textAlign": "right",
+     "left": -86,
+     "color": "#454746",
+     "fieldStartImage": "tuce-asset://5828baaa697d474f47f40e0d49dc50b9fa3d38b5d784cd1d5370f8f3a07b9e7f.webp",
+     "fieldStartImageCss": {
+      "top": -3,
+      "right": 34,
+      "width": 40
+     }
+    },
+    {
+     "id": "WC5on1AU",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 38,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "1DVa",
+      "placeholder": "",
+      "title": "收款账户",
+      "type": "text",
+      "value": "OL AGUNJU TEMITOPE"
+     },
+     "openFrom": false,
+     "top": 1059,
+     "textAlign": "right",
+     "left": -86,
+     "color": "#454746"
+    },
+    {
+     "id": "BdCWbs0S",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 30,
+     "width": 1300,
+     "paddingRight": 30,
+     "paddingBottom": 30,
+     "paddingTop": 30,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 39,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "m6rs",
+      "placeholder": "",
+      "title": "账户",
+      "type": "text",
+      "value": "NAFISAT:2088901445"
+     },
+     "openFrom": false,
+     "top": 1110,
+     "textAlign": "right",
+     "left": -85,
+     "color": "#454746"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "5828baaa697d474f47f40e0d49dc50b9fa3d38b5d784cd1d5370f8f3a07b9e7f.webp": {
+    "sha256": "5828baaa697d474f47f40e0d49dc50b9fa3d38b5d784cd1d5370f8f3a07b9e7f",
+    "contentType": "image/webp",
+    "bytes": 1324
+   },
+   "b438f257af9038307e64efd86bedcd928fd5c7051a999c08701058e1f4141157.webp": {
+    "sha256": "b438f257af9038307e64efd86bedcd928fd5c7051a999c08701058e1f4141157",
+    "contentType": "image/webp",
+    "bytes": 295496
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "imagesId": "eN0rkXli",
+ "imageVersion": "5faa8380f82047ebbef12f7569ddad47",
+ "assetBaseUrl": "/api/v2/assets/",
+ "meta": {
+  "id": "5972349632213446338",
+  "menuKey": "locPagevXWJ94",
+  "title": "首页（黑）",
+  "titleEn": null,
+  "target": "eN0rkXli",
+  "hasRealSpec": true,
+  "imagesVersion": "5faa8380f82047ebbef12f7569ddad47",
+  "templateType": 1,
+  "sortOrder": 1,
+  "enabled": true,
+  "deleted": false,
+  "revision": 1,
+  "updatedAt": 1796314071609
+ },
+ "template": {
+  "topConfig": {
+   "backgroundColor": "#010004",
+   "style": 2,
+   "topShow": true,
+   "topFromShow": true
+  },
+  "page": {
+   "height": "2650",
+   "backgroundColor": "#fff",
+   "bgImage": "tuce-asset://70bb6b0d7227cb3e71d11d7ef480979e6fbe3511518c39154e32bae9a0a7c1e5.jpg",
+   "config": [
+    {
+     "id": "JO5Rplqo",
+     "title": 1,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 87,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "sfsu",
+      "placeholder": "",
+      "title": "总资产",
+      "type": "text",
+      "value": "0.00",
+      "cssConfigLetterSpacing": 1.9
+     },
+     "openFrom": false,
+     "color": "#faf8fc",
+     "top": 380,
+     "left": 113,
+     "fontFamily": "pingguofuhao",
+     "fontWeight": "600"
+    },
+    {
+     "id": "soKuxAqd",
+     "title": 2,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 54,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "448H",
+      "placeholder": "",
+      "title": "今日收益",
+      "type": "text",
+      "value": "0.00"
+     },
+     "openFrom": false,
+     "color": "#f3f5f7",
+     "top": 595,
+     "left": 113,
+     "fontFamily": "pingguofuhao",
+     "fieldEndImage": "tuce-asset://aba0edc7899f0058ca8252dd752cfc65368ad828f3bdfdf8ac90764ff4613c75.webp",
+     "fieldEndImageCss": {
+      "left": 16,
+      "top": 1
+     }
+    },
+    {
+     "id": "q1wuBlny",
+     "title": 3,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 600,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 53,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "6JAf",
+      "placeholder": "",
+      "title": "交易量",
+      "type": "text",
+      "value": "0.00",
+      "cssConfigLetterSpacing": 1
+     },
+     "openFrom": false,
+     "color": "#ecf6f4",
+     "top": 597,
+     "left": 651,
+     "fontFamily": "pingguofuhao",
+     "fieldEndImage": "tuce-asset://fd2f6f887ecf6373850ec018f2170da49bafcfbbca7a141b1d77d54a8ede5643.webp",
+     "fieldEndImageCss": {
+      "left": 14,
+      "top": 2
+     }
+    },
+    {
+     "id": "sP0tBR4B",
+     "title": 4,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 61,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "Kzwe",
+      "placeholder": "",
+      "title": "币币",
+      "type": "text",
+      "value": "0.00",
+      "cssConfigLetterSpacing": 3.8
+     },
+     "openFrom": false,
+     "color": "#fefeff",
+     "textAlign": "right",
+     "top": 1410,
+     "left": -186,
+     "fontFamily": "pingguofuhao",
+     "fontWeight": "600"
+    },
+    {
+     "id": "HCfbtFGO",
+     "title": 5,
+     "type": "list",
+     "activate": "loc",
+     "position": "absolute",
+     "paddingLeft": 0,
+     "width": 1300,
+     "paddingRight": 0,
+     "paddingBottom": 0,
+     "paddingTop": 0,
+     "marginTop": 0,
+     "marginLeft": 0,
+     "fontSize": 61,
+     "zIndex": 2,
+     "fieldConfig": {
+      "field": "x24W",
+      "placeholder": "",
+      "title": "交割合约",
+      "type": "text",
+      "value": "0.00",
+      "cssConfigLetterSpacing": 3.8
+     },
+     "openFrom": false,
+     "color": "#fefeff",
+     "textAlign": "right",
+     "top": 1636,
+     "left": -187,
+     "fontFamily": "pingguofuhao",
+     "fontWeight": "600"
+    }
+   ]
+  },
+  "$tuceFormat": 2,
+  "$assets": {
+   "70bb6b0d7227cb3e71d11d7ef480979e6fbe3511518c39154e32bae9a0a7c1e5.jpg": {
+    "sha256": "70bb6b0d7227cb3e71d11d7ef480979e6fbe3511518c39154e32bae9a0a7c1e5",
+    "contentType": "image/jpeg",
+    "bytes": 266488
+   },
+   "aba0edc7899f0058ca8252dd752cfc65368ad828f3bdfdf8ac90764ff4613c75.webp": {
+    "sha256": "aba0edc7899f0058ca8252dd752cfc65368ad828f3bdfdf8ac90764ff4613c75",
+    "contentType": "image/webp",
+    "bytes": 3774
+   },
+   "fd2f6f887ecf6373850ec018f2170da49bafcfbbca7a141b1d77d54a8ede5643.webp": {
+    "sha256": "fd2f6f887ecf6373850ec018f2170da49bafcfbbca7a141b1d77d54a8ede5643",
+    "contentType": "image/webp",
+    "bytes": 3786
+   }
+  },
+  "_trace": "9e8c6a44b8f995d3"
+ }
+}
