@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>图册One 复刻 · 本地复现器</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="dot"></span> 图册One <small>本地复刻 (reverse)</small></div>
+  <div class="stats" id="stats">加载中…</div>
+</header>
+<main class="layout">
+  <aside class="sidebar">
+    <input id="menuSearch" placeholder="搜索菜单 / 分类…" />
+    <div id="cats"></div>
+  </aside>
+  <section class="tplcol">
+    <div class="colhead" id="menuTitle">选择一个菜单</div>
+    <div id="tplList" class="tpllist"></div>
+  </section>
+  <section class="stage">
+    <div class="stagebar">
+      <div id="tplMeta">未选择模板</div>
+      <div>
+        <button id="btnReset">还原</button>
+        <button id="btnJson">导出 JSON</button>
+      </div>
+    </div>
+    <div class="stagebody">
+      <div id="canvasWrap" class="canvaswrap"></div>
+      <div id="fields" class="fields"></div>
+    </div>
+  </section>
+</main>
+<script src="./app.js"></script>
+</body>
+</html>
