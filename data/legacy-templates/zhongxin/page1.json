@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+    <title>图册One</title>
+    <link rel="icon" href="/favicon.ico?v=20261205" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20261205" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=20261205" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261205" />
+    <link rel="preload" as="style" href="/client-assets/legacy-fonts.css" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="/client-assets/legacy-fonts.css" /></noscript>
+    <link rel="manifest" href="./manifest.json" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="图册One" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('tuce_theme');
+          if (t !== 'dark' && t !== 'light') {
+            var legacy = localStorage.getItem('tuce_appearance_theme_v1');
+            if (legacy) {
+              var parsed = JSON.parse(legacy);
+              if (parsed && (parsed.theme === 'dark' || parsed.theme === 'light')) t = parsed.theme;
+            }
+          }
+          if (t === 'dark' || t === 'light') {
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.style.colorScheme = t;
+          }
+          if (localStorage.getItem('tuce_reduced_motion') === '1') {
+            document.documentElement.setAttribute('data-motion', 'reduced');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-C8DkqKCC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-e5Pgqlx0.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-idb-3fiotb5A.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-D0Os53zP.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

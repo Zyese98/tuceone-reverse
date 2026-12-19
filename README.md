@@ -1,4 +1,4 @@
-# 图册One (tuceone.com) 全量逆向 · 模板 / 编辑器 / 素材
+﻿# 图册One (tuceone.com) 全量逆向 · 模板 / 编辑器 / 素材
 
 > 目标软件: 图册One — 桌面启动器 `C:\Program Files\Google\Chrome\Application\chrome_proxy.exe`
 > `--profile-directory="Profile 2" --app-id=iognbbaldljhjfmffikkeamlbnniilhd`
@@ -58,10 +58,10 @@ node crawl.js assets      # 模板引用资产 → assets/template/
 | 目录 categories / menus / templates | 9 / 375 / 6787 | ✅ 完整（`data/catalog.json`） |
 | 模板正文 data/templates/*.json | 358 / 6787 | ⚠️ 部分（WASM 解封成功，结构与官方一致） |
 | 菜单图标 assets/menu | 288 / 288 | ✅ 完整 |
-| client-assets 静态素材 | 11 / 694 | ⚠️ 部分 |
-| 模板引用资源 assets/template | 0 / 688（已识别） | ⏳ 待拉（`tools/assets_static.js`） |
-| 懒加载 chunk | 0 / 23 | ⏳ 待拉 |
-| legacy 模板 /images/pages | 0 / 202 | ⏳ 待拉 |
+| client-assets 静态素材 | 694 / 694 | ✅ 完整 |
+| 模板引用资源 assets/template | 688 / 688 | ✅ 完整 |
+| 懒加载 chunk | 23 / 23 | ✅ 完整 |
+| legacy 模板 /images/pages | 201 / 202 | ✅ 基本完整 |
 
 ### ⚠️ 抓取期间触发的风控（真实记录）
 
@@ -84,3 +84,4 @@ node crawl.js assets             # (等价的纯 node 版本)
 ```
 
 `tools/auto_resume.js` 会在后台每 3 分钟探测一次，解封后自动跑完上述步骤。
+
