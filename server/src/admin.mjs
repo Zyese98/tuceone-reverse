@@ -121,8 +121,8 @@ export async function adminRoutes({ req, res, u, p, m, db, json, readBody, SECRE
     const out = [];
     for (const bk of list) {
       if (!bk) continue;
-      db.prepare('INSERT INTO releases(brand_key,os,version,url,sha256,size,mandatory,notes,ts) VALUES(?,?,?,?,?,?,?,?,?)')
-        .run(bk, b.os || 'win', b.version, b.url || '', b.sha256 || '', Number(b.size || 0), b.mandatory ? 1 : 0, b.notes || '', now());
+      db.prepare('INSERT INTO releases(brand_key,os,version,url,sha256,size,mandatory,notes,ts,signature) VALUES(?,?,?,?,?,?,?,?,?,?)')
+        .run(bk, b.os || 'win', b.version, b.url || '', b.sha256 || '', Number(b.size || 0), b.mandatory ? 1 : 0, b.notes || '', now(), b.signature || '');
       out.push(bk);
     }
     return json(res, 200, { ok: true, brands: out });

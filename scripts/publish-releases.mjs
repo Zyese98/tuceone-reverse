@@ -16,12 +16,14 @@ for (const f of files) {
   const key = f.split('_')[0];
   const buf = fs.readFileSync(path.join(DIST, f));
   const sha = crypto.createHash('sha256').update(buf).digest('hex');
-  man.push({ key, file: f, version: VERSION, size: buf.length, sha256: sha, url: API + '/dl/' + f });
+  const sigPath = path.join(DIST, f + '.sig');
+  const signature = fs.existsSync(sigPath) ? fs.readFileSync(sigPath, 'utf8').trim() : '';
+  man.push({ key, file: f, version: VERSION, size: buf.length, sha256: sha, signature, url: API + '/dl/' + f });
 }
 fs.writeFileSync(path.join(DIST, 'MANIFEST.json'), JSON.stringify(man, null, 2));
 let ok = 0;
 for (const m of man) {
-  const r = await fetch(API + '/api/admin/releases', { method: 'POST', headers: { 'content-type': 'application/json', 'x-admin': KEY }, body: JSON.stringify({ brands: [m.key], version: m.version, url: m.url, sha256: m.sha256, size: m.size, notes: 'init build' }) }).then((x) => x.json());
+  const r = await fetch(API + '/api/admin/releases', { method: 'POST', headers: { 'content-type': 'application/json', 'x-admin': KEY }, body: JSON.stringify({ brands: [m.key], version: m.version, url: m.url, sha256: m.sha256, size: m.size, signature: m.signature, notes: 'init build' }) }).then((x) => x.json());
   if (r.ok) ok++;
 }
 console.log('published', ok, 'of', man.length);

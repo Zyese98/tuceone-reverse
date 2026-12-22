@@ -1,1 +1,1 @@
-window.__BRAND__ = {"key":"xingyu","name":"星宇绘图","api":"http://127.0.0.1:8787","theme":{"brand":"#4338CA","brand2":"#A5B4FC","dark":false},"copy":{"tagline":"星宇绘图 · 模板一键成稿","support":""}};
+window.__BRAND__ = {"key":"hongtu","name":"鸿图","api":"http://127.0.0.1:8787","theme":{"brand":"#C0392B","brand2":"#F1C40F","dark":false},"copy":{"tagline":"鸿图 · 模板一键成稿","support":""}};

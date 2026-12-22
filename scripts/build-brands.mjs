@@ -9,7 +9,7 @@ const BRANDS = path.join(ROOT, 'brands');
 const CLIENT = path.join(ROOT, 'client');
 const DIST = path.join(ROOT, 'dist');
 const CLI = path.join(CLIENT, 'node_modules', '.bin', 'tauri.cmd');
-const VERSION = '0.1.0';
+const VERSION = process.env.VERSION || '0.1.0';
 const API = process.env.TUCE_API || 'http://127.0.0.1:8787';
 fs.mkdirSync(DIST, { recursive: true });
 
@@ -42,7 +42,8 @@ for (const key of keys) {
     identifier: bj.packageId,
     version: VERSION,
     app: { windows: [{ title: bj.name, width: 1320, height: 880, minWidth: 1000, minHeight: 660 }] },
-    bundle: { active: true, targets: ['nsis'], icon: ['icons/32x32.png', 'icons/128x128.png', 'icons/icon.ico'] }
+    bundle: { active: true, targets: ['nsis'], icon: ['icons/32x32.png', 'icons/128x128.png', 'icons/icon.ico'], createUpdaterArtifacts: true },
+    plugins: { updater: { endpoints: [API + '/updater/latest?brand=' + bj.key] } }
   };
   const confPath = path.join(CLIENT, '.brand.conf.json');
   fs.writeFileSync(confPath, JSON.stringify(conf, null, 2));
@@ -52,7 +53,12 @@ for (const key of keys) {
   const setupName = (bj.exeName || bj.key) + '_' + VERSION + '_x64-setup.exe';
   const src = path.join(CLIENT, 'src-tauri', 'target', 'release', 'bundle', 'nsis', setupName);
   const dst = path.join(DIST, key + '_' + VERSION + '_x64-setup.exe');
-  if (fs.existsSync(src)) { fs.copyFileSync(src, dst); console.log('OK  ->', dst, (fs.statSync(dst).size / 1048576).toFixed(2) + ' MB'); }
+  if (fs.existsSync(src)) {
+    fs.copyFileSync(src, dst);
+    const sig = src + '.sig';
+    if (fs.existsSync(sig)) fs.copyFileSync(sig, dst + '.sig');
+    console.log('OK  ->', dst, (fs.statSync(dst).size / 1048576).toFixed(2) + ' MB', fs.existsSync(sig) ? '(sig ok)' : '(NO SIG)');
+  }
   else console.log('MISS 产物未找到:', src);
 }
 console.log('\nDONE', keys.length, 'brands');

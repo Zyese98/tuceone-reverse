@@ -20,9 +20,11 @@ CREATE TABLE IF NOT EXISTS brands(key TEXT PRIMARY KEY, name TEXT, package_id TE
 CREATE TABLE IF NOT EXISTS plans(code TEXT PRIMARY KEY, name TEXT, days INTEGER, price_cents INTEGER);
 CREATE TABLE IF NOT EXISTS cards(code TEXT PRIMARY KEY, plan_code TEXT, brand_key TEXT, status TEXT DEFAULT 'unused', used_by INTEGER, used_at TEXT, created_at TEXT);
 CREATE TABLE IF NOT EXISTS subscriptions(id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER, plan_code TEXT, card_code TEXT, starts_at TEXT, ends_at TEXT);
-CREATE TABLE IF NOT EXISTS releases(id INTEGER PRIMARY KEY AUTOINCREMENT, brand_key TEXT, os TEXT, version TEXT, url TEXT, sha256 TEXT, size INTEGER, mandatory INTEGER DEFAULT 0, notes TEXT, ts TEXT);
+CREATE TABLE IF NOT EXISTS releases(id INTEGER PRIMARY KEY AUTOINCREMENT, brand_key TEXT, os TEXT, version TEXT, url TEXT, sha256 TEXT, size INTEGER, mandatory INTEGER DEFAULT 0, notes TEXT, ts TEXT, signature TEXT DEFAULT '');
 CREATE TABLE IF NOT EXISTS devices(id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER, fp TEXT, name TEXT, last_seen TEXT);
 `);
+
+try { db.exec("ALTER TABLE releases ADD COLUMN signature TEXT DEFAULT ''"); } catch {}
 
 // ---- seed plans + brands ----
 const seedPlans = [['trial','体验 3 天',3,0],['m7','7 天',7,900],['m30','30 天',30,3900],['forever','永久',36500,19900]];
@@ -57,6 +59,15 @@ const server = http.createServer(async (req, res) => {
     if (m === 'OPTIONS') { res.writeHead(204, { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'content-type,authorization,x-brand', 'Access-Control-Allow-Methods': 'GET,POST,OPTIONS' }); return res.end(); }
     if (p === '/' || p === '/admin' || p === '/admin/') { res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }); return res.end(fs.readFileSync(path.join(__dirname, '..', 'public', 'admin.html'))); }
     if (p.startsWith('/api/admin/')) return adminRoutes({ req, res, u, p, m, db, json, readBody, SECRET });
+    if (p === '/updater/latest' && m === 'GET') {
+      const brand = u.searchParams.get('brand') || '';
+      const r1 = db.prepare('SELECT * FROM releases WHERE brand_key=? ORDER BY id DESC LIMIT 1').get(brand);
+      if (!r1) return json(res, 404, { ok: false, msg: 'no release' });
+      return json(res, 200, {
+        version: r1.version, notes: r1.notes || '', pub_date: r1.ts,
+        platforms: { 'windows-x86_64': { signature: r1.signature || '', url: r1.url } }
+      });
+    }
     if (p === '/api/health') return json(res, 200, { ok: true, ts: now(), brands: db.prepare('SELECT COUNT(*) c FROM brands').get().c });
 
     // 品牌配置（热更新）
