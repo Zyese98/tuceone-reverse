@@ -68,4 +68,13 @@ async function doAuth(mode){ const email=document.getElementById("le").value.tri
 async function refreshMe(){ if(!TOKEN) return; const r = await fetch(API + "/api/me", { headers: { authorization: "Bearer " + TOKEN } }).then(x=>x.json());
   if(!r.ok) { TOKEN=""; localStorage.removeItem("tuce_token"); return; } document.getElementById("who").textContent = r.user.email + (r.subscription && r.subscription.active ? " · 有效" : " · 未订阅"); document.getElementById("loginBtn").textContent = "已登录"; }
 load(1); refreshMe();
+const CUR_VER = (window.__BRAND__ && window.__BRAND__.version) || "0.1.0";
+(async function checkUpdate(){ try { const b = window.__BRAND__ || {};
+  const r = await fetch(API + "/api/releases/latest?brand=" + encodeURIComponent(b.key || "")).then(x => x.json());
+  if (r.ok && r.release && r.release.version !== CUR_VER) {
+    const bar = document.createElement("div");
+    bar.style.cssText = "position:fixed;right:18px;bottom:18px;background:#111827;color:#fff;padding:10px 16px;border-radius:12px;font-size:13px;z-index:99";
+    bar.innerHTML = "发现新版本 " + r.release.version + " <a href=\"" + r.release.url + "\" style=\"color:#93c5fd\">下载</a>";
+    document.body.appendChild(bar);
+  } } catch(e){} })();
 </script></body></html>

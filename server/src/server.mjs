@@ -50,6 +50,7 @@ const activeSub = (uid) => db.prepare('SELECT * FROM subscriptions WHERE user_id
 
 const server = http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://localhost');
+  try { fs.appendFileSync(path.join(DATA_DIR, 'access.log'), new Date().toISOString() + ' ' + req.method + ' ' + u.pathname + '\n'); } catch {}
   const p = u.pathname;
   const m = req.method;
   try {
