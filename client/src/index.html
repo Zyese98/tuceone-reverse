@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>图册</title>
+<style>
+:root{--brand:#2563eb;--brand2:#7c3aed;--ink:#0f172a;--dim:#64748b;--line:#e6eaf0;--soft:#f8fafc}
+*{box-sizing:border-box}body{margin:0;font:14px/1.55 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#f6f8fb}
+header{display:flex;align-items:center;gap:14px;padding:12px 18px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0}
+.logo{width:26px;height:26px;border-radius:8px;background:linear-gradient(140deg,var(--brand),var(--brand2))}
+.grow{flex:1}
+input,button,select{font:inherit}input{padding:8px 12px;border:1px solid var(--line);border-radius:10px;outline:0;min-width:0}
+button{padding:8px 14px;border:0;border-radius:10px;background:var(--brand);color:#fff;cursor:pointer}
+button.ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
+main{padding:16px 18px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:.15s}
+.card:hover{box-shadow:0 12px 28px rgba(15,23,42,.10);transform:translateY(-2px)}
+.card .th{height:210px;background:var(--soft);display:flex;align-items:center;justify-content:center}
+.card .th img{max-width:100%;max-height:100%;object-fit:contain}
+.card .cp{padding:9px 11px}.card .cp b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .cp span{font-size:12px;color:#94a3b8}
+.mask{position:fixed;inset:0;background:rgba(15,23,42,.45);display:flex;align-items:center;justify-content:center;padding:24px}
+.modal{background:#fff;border-radius:16px;max-width:920px;width:100%;max-height:88vh;overflow:auto;padding:20px}
+.hide{display:none}.row{display:flex;gap:10px;align-items:center}
+.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+.fields div{display:flex;gap:8px;align-items:center;font-size:12.5px}.fields label{color:#94a3b8;min-width:70px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:#111827;color:#fff;padding:8px 16px;border-radius:10px;font-size:13px}
+</style></head><body>
+<header>
+  <div class="logo"></div><b id="bname">图册</b>
+  <span class="grow"></span>
+  <input id="q" placeholder="搜索模板：银行 / 交易所 / 支付宝…" style="width:340px" onkeydown="if(event.key==='Enter')load(1)">
+  <button class="ghost" onclick="load(1)">搜索</button>
+  <span id="who" style="color:#64748b;font-size:13px">未登录</span>
+  <button id="loginBtn" onclick="openLogin()">登录</button>
+</header>
+<main><div class="row" style="margin-bottom:12px"><span id="total" style="color:#64748b;font-size:13px">加载中…</span></div>
+<div class="grid" id="grid"></div></main>
+<div class="mask hide" id="loginMask"><div class="modal" style="max-width:380px">
+  <h3 style="margin:0 0 10px">登录 / 注册</h3>
+  <input id="le" placeholder="邮箱" style="width:100%;margin-bottom:8px"><input id="lp" type="password" placeholder="密码" style="width:100%;margin-bottom:12px">
+  <div class="row"><button onclick="doAuth('login')">登录</button><button class="ghost" onclick="doAuth('register')">注册</button>
+  <span class="grow"></span><button class="ghost" onclick="closeLogin()">关闭</button></div>
+  <p style="color:#94a3b8;font-size:12px;margin:10px 0 0">登录后可兑换激活码；本地测试服 127.0.0.1:8787</p>
+</div></div>
+<div class="mask hide" id="detailMask"><div class="modal" id="detailBody"></div></div>
+<div class="toast hide" id="toast"></div>
+<script src="brand.js"></script>
+<script>
+const API = (window.__BRAND__ && window.__BRAND__.api) || "http://127.0.0.1:8787";
+let TOKEN = localStorage.getItem("tuce_token") || "";
+try { const b = window.__BRAND__ || {}; document.title = b.name || "图册"; document.getElementById("bname").textContent = b.name || "图册";
+  if (b.theme) { document.documentElement.style.setProperty("--brand", b.theme.brand || "#2563eb"); document.documentElement.style.setProperty("--brand2", b.theme.brand2 || "#7c3aed"); } } catch(e){}
+function toast(m){ const t=document.getElementById("toast"); t.textContent=m; t.classList.remove("hide"); setTimeout(()=>t.classList.add("hide"), 1800); }
+function imgUrl(bg){ return API + "/img/" + encodeURIComponent(String(bg||"").replace(/^images\//, "")); }
+async function load(page=1){ const q=document.getElementById("q").value.trim(); const r = await fetch(API + "/api/templates?q=" + encodeURIComponent(q) + "&size=24&page=" + page).then(x=>x.json());
+  document.getElementById("total").textContent = "共 " + r.total + " 套模板" + (q ? ("（搜索：" + q + "）") : "");
+  document.getElementById("grid").innerHTML = (r.items||[]).map(t=>`<div class="card" onclick="openDetail('${t.id}')"><div class="th"><img loading="lazy" src="${imgUrl(t.bg)}"></div><div class="cp"><b>${t.title||t.id}</b><span>${t.l1} · ${t.grp} · ${t.n} 字段</span></div></div>`).join(""); }
+async function openDetail(id){ const r = await fetch(API + "/api/templates/" + id).then(x=>x.json()); if(!r.ok) return toast("模板不存在"); const t = r.template;
+  document.getElementById("detailBody").innerHTML = `<div class="row"><h3 style="margin:0">${t.title||t.id}</h3><span class="grow"></span><button class="ghost" onclick="closeDetail()">关闭</button></div>` +
+   `<p style="color:#64748b;font-size:13px">${t.l1} · ${t.grp} · ${t.w}×${t.h} · ${t.n} 字段 · ${t.hasSb?"含状态栏":"无状态栏"}</p>` +
+   `<div style="display:flex;justify-content:center;background:#f8fafc;border-radius:12px;padding:10px"><img src="${imgUrl(t.bg)}" style="max-height:60vh"></div>` +
+   `<div class="fields">` + (t.fields||[]).map(f=>`<div><label>${f.ti||f.ty}</label><input value="${String(f.v||"").replace(/"/g,"&quot;")}" onchange="copyVal(this.value)"></div>`).join("") + `</div>`;
+  document.getElementById("detailMask").classList.remove("hide"); }
+function copyVal(v){ navigator.clipboard && navigator.clipboard.writeText(v).then(()=>toast("已复制: " + v)); }
+function closeDetail(){ document.getElementById("detailMask").classList.add("hide"); }
+function openLogin(){ document.getElementById("loginMask").classList.remove("hide"); }
+function closeLogin(){ document.getElementById("loginMask").classList.add("hide"); }
+async function doAuth(mode){ const email=document.getElementById("le").value.trim(), password=document.getElementById("lp").value; const r = await fetch(API + "/api/auth/" + mode, { method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify({email,password}) }).then(x=>x.json());
+  if(!r.ok) return toast(r.msg||"失败"); TOKEN = r.token; localStorage.setItem("tuce_token", TOKEN); closeLogin(); refreshMe(); }
+async function refreshMe(){ if(!TOKEN) return; const r = await fetch(API + "/api/me", { headers: { authorization: "Bearer " + TOKEN } }).then(x=>x.json());
+  if(!r.ok) { TOKEN=""; localStorage.removeItem("tuce_token"); return; } document.getElementById("who").textContent = r.user.email + (r.subscription && r.subscription.active ? " · 有效" : " · 未订阅"); document.getElementById("loginBtn").textContent = "已登录"; }
+load(1); refreshMe();
+</script></body></html>

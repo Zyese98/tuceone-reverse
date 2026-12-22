@@ -4,3 +4,11 @@ server/data/
 server/scripts/*.log
 server/scripts/*.out
 server/scripts/groups.txt
+node_modules/
+dist/
+client/src-tauri/target/
+client/.brand.conf.json
+*.log
+*.rc
+client/help.txt
+client/src-tauri/icons/32x32.png
