@@ -1,0 +1,7 @@
+api.example.com {
+    encode zstd gzip
+    reverse_proxy tuce-server:8787
+    header {
+        Access-Control-Allow-Origin "*"
+    }
+}

@@ -1,0 +1,23 @@
+services:
+  tuce-server:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    restart: unless-stopped
+    environment:
+      TUCE_SECRET: ${TUCE_SECRET:-change-me-in-prod}
+      PORT: "8787"
+    volumes:
+      - ./data:/app/data
+      - ./images:/app/images:ro
+    ports:
+      - "127.0.0.1:8787:8787"
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - ./caddy-data:/data
+    ports:
+      - "80:80"
+      - "443:443"

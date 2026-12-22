@@ -162,6 +162,15 @@ const server = http.createServer(async (req, res) => {
       return json(res, 200, { ok: true, cursor: rows.length ? rows[rows.length - 1].revision : maxRev, latest: maxRev, hasMore: rows.length === 500, events: rows.map((r) => ({ revision: r.revision, op: 'upsert', id: r.id, title: r.title, grp: r.grp, l1: r.l1 })) });
     }
 
+    // 客户端安装包下载：/dl/<file>
+    if (p.startsWith('/dl/') && m === 'GET') {
+      const fn = decodeURIComponent(p.slice(4)).replace(/[^A-Za-z0-9_.\-]/g, '');
+      const fp = path.join(__dirname, '..', '..', 'dist', fn);
+      if (!fs.existsSync(fp)) return json(res, 404, { ok: false, msg: 'file not found' });
+      res.writeHead(200, { 'Content-Type': 'application/octet-stream', 'Content-Length': fs.statSync(fp).size, 'Access-Control-Allow-Origin': '*' });
+      return fs.createReadStream(fp).pipe(res);
+    }
+
     // 静态图片：/img/<grp>/<file>  -> 图册模板站/images/
     if (p.startsWith('/img/') && m === 'GET') {
       const rel = decodeURIComponent(p.slice(5));

@@ -1,0 +1,15 @@
+[Unit]
+Description=Tuce API Server
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/tuce/server
+ExecStart=/usr/bin/node src/server.mjs
+Environment=PORT=8787
+Environment=TUCE_SECRET=change-me-in-prod
+Restart=always
+RestartSec=3
+User=www-data
+
+[Install]
+WantedBy=multi-user.target
