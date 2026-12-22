@@ -172,6 +172,16 @@ const server = http.createServer(async (req, res) => {
       return fs.createReadStream(fp).pipe(res);
     }
 
+    // 缩略图：/thumb/<grp>/<file>.webp -> 图册模板站/thumbs/
+    if (p.startsWith('/thumb/') && m === 'GET') {
+      const rel = decodeURIComponent(p.slice(7));
+      const base = path.join('C:/Users/Administrator/Documents/图册/图册模板站/thumbs');
+      const fp = path.join(base, rel);
+      if (!fp.startsWith(base) || !fs.existsSync(fp)) return json(res, 404, { ok: false, msg: 'thumb not found' });
+      res.writeHead(200, { 'Content-Type': 'image/webp', 'Cache-Control': 'public, max-age=2592000', 'Access-Control-Allow-Origin': '*' });
+      return fs.createReadStream(fp).pipe(res);
+    }
+
     // 静态图片：/img/<grp>/<file>  -> 图册模板站/images/
     if (p.startsWith('/img/') && m === 'GET') {
       const rel = decodeURIComponent(p.slice(5));

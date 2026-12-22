@@ -50,7 +50,13 @@ try { const b = window.__BRAND__ || {}; document.title = b.name || "图册"; doc
   if (b.theme) { document.documentElement.style.setProperty("--brand", b.theme.brand || "#2563eb"); document.documentElement.style.setProperty("--brand2", b.theme.brand2 || "#7c3aed"); } } catch(e){}
 function toast(m){ const t=document.getElementById("toast"); t.textContent=m; t.classList.remove("hide"); setTimeout(()=>t.classList.add("hide"), 1800); }
 function imgUrl(bg){ return API + "/img/" + encodeURIComponent(String(bg||"").replace(/^images\//, "")); }
-async function load(page=1){ const q=document.getElementById("q").value.trim(); const r = await fetch(API + "/api/templates?q=" + encodeURIComponent(q) + "&size=24&page=" + page).then(x=>x.json());
+function thumbUrl(bg){ return API + "/thumb/" + encodeURIComponent(String(bg||"").replace(/^images\//, "").replace(/\.(png|jpe?g|webp)$/i, ".webp")); }
+const cacheGet = (k) => { try { const s = localStorage.getItem("tuce_cache_" + k); return s ? JSON.parse(s) : null; } catch(e){ return null; } };
+const cacheSet = (k, v) => { try { localStorage.setItem("tuce_cache_" + k, JSON.stringify(v)); } catch(e){} };
+function renderList(r, q){ document.getElementById("total").textContent = "共 " + r.total + " 套模板" + (q ? ("（搜索：" + q + "）") : "");
+  document.getElementById("grid").innerHTML = (r.items||[]).map(t=>`<div class="card" onclick="openDetail('\''\'' + t.id + '\''\'')"><div class="th"><img loading="lazy" src="${thumbUrl(t.bg)}"></div><div class="cp"><b>${t.title||t.id}</b><span>${t.l1} · ${t.grp} · ${t.n} 字段</span></div></div>`).join(""); }
+async function load(page=1){ const q=document.getElementById("q").value.trim(); const ck = q + "|" + page; const cached = cacheGet(ck); if (cached) renderList(cached, q);
+  const r = await fetch(API + "/api/templates?q=" + encodeURIComponent(q) + "&size=24&page=" + page).then(x=>x.json()); if (!r.ok) return; cacheSet(ck, r); renderList(r, q); }
   document.getElementById("total").textContent = "共 " + r.total + " 套模板" + (q ? ("（搜索：" + q + "）") : "");
   document.getElementById("grid").innerHTML = (r.items||[]).map(t=>`<div class="card" onclick="openDetail('${t.id}')"><div class="th"><img loading="lazy" src="${imgUrl(t.bg)}"></div><div class="cp"><b>${t.title||t.id}</b><span>${t.l1} · ${t.grp} · ${t.n} 字段</span></div></div>`).join(""); }
 async function openDetail(id){ const r = await fetch(API + "/api/templates/" + id).then(x=>x.json()); if(!r.ok) return toast("模板不存在"); const t = r.template;
