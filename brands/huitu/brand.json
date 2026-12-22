@@ -1,0 +1,18 @@
+{
+  "key": "huitu",
+  "name": "绘图",
+  "exeName": "Huitu",
+  "packageId": "com.tuce.huitu",
+  "theme": {
+    "brand": "#2563EB",
+    "brand2": "#93C5FD",
+    "dark": false
+  },
+  "icon": "brands/huitu/icons/",
+  "copy": {
+    "tagline": "绘图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HTU",
+  "placeholderIcon": true
+}

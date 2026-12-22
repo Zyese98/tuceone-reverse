@@ -1,0 +1,18 @@
+{
+  "key": "hongtu",
+  "name": "鸿图",
+  "exeName": "Hongtu",
+  "packageId": "com.tuce.hongtu",
+  "theme": {
+    "brand": "#C0392B",
+    "brand2": "#F1C40F",
+    "dark": false
+  },
+  "icon": "brands/hongtu/icons/",
+  "copy": {
+    "tagline": "鸿图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HGT",
+  "placeholderIcon": true
+}

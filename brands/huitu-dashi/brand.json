@@ -1,0 +1,18 @@
+{
+  "key": "huitu-dashi",
+  "name": "绘图大师",
+  "exeName": "HuituDashi",
+  "packageId": "com.tuce.huitu.dashi",
+  "theme": {
+    "brand": "#1F2937",
+    "brand2": "#F59E0B",
+    "dark": false
+  },
+  "icon": "brands/huitu-dashi/icons/",
+  "copy": {
+    "tagline": "绘图大师 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HDS",
+  "placeholderIcon": true
+}

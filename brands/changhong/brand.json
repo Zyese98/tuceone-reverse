@@ -1,0 +1,18 @@
+{
+  "key": "changhong",
+  "name": "长虹钻图",
+  "exeName": "Changhong",
+  "packageId": "com.tuce.changhong",
+  "theme": {
+    "brand": "#06B6D4",
+    "brand2": "#A5F3FC",
+    "dark": false
+  },
+  "icon": "brands/changhong/icons/",
+  "copy": {
+    "tagline": "长虹钻图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "CHZ",
+  "placeholderIcon": true
+}

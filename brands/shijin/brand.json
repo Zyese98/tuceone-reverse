@@ -1,0 +1,18 @@
+{
+  "key": "shijin",
+  "name": "拾金绘图",
+  "exeName": "Shijin",
+  "packageId": "com.tuce.shijin",
+  "theme": {
+    "brand": "#CA8A04",
+    "brand2": "#FEF08A",
+    "dark": false
+  },
+  "icon": "brands/shijin/icons/",
+  "copy": {
+    "tagline": "拾金绘图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "SJN",
+  "placeholderIcon": true
+}

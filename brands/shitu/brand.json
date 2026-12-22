@@ -1,0 +1,18 @@
+{
+  "key": "shitu",
+  "name": "仕图",
+  "exeName": "Shitu",
+  "packageId": "com.tuce.shitu",
+  "theme": {
+    "brand": "#6D28D9",
+    "brand2": "#C4B5FD",
+    "dark": false
+  },
+  "icon": "brands/shitu/icons/",
+  "copy": {
+    "tagline": "仕图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "STU",
+  "placeholderIcon": true
+}

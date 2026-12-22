@@ -1,0 +1,266 @@
+[
+  {
+    "key": "hongtu",
+    "name": "鸿图",
+    "exe": "Hongtu",
+    "pkg": "com.tuce.hongtu",
+    "brand": "#C0392B",
+    "cardPrefix": "HGT"
+  },
+  {
+    "key": "batu",
+    "name": "霸图",
+    "exe": "Batu",
+    "pkg": "com.tuce.batu",
+    "brand": "#111827",
+    "cardPrefix": "BAT"
+  },
+  {
+    "key": "dingfeng",
+    "name": "鼎峰制图",
+    "exe": "Dingfeng",
+    "pkg": "com.tuce.dingfeng",
+    "brand": "#7C5C2E",
+    "cardPrefix": "DFG"
+  },
+  {
+    "key": "jiguang",
+    "name": "极光制图",
+    "exe": "Jiguang",
+    "pkg": "com.tuce.jiguang",
+    "brand": "#22D3EE",
+    "cardPrefix": "JGT"
+  },
+  {
+    "key": "huixu",
+    "name": "绘序制图",
+    "exe": "Huixu",
+    "pkg": "com.tuce.huixu",
+    "brand": "#4F46E5",
+    "cardPrefix": "HXU"
+  },
+  {
+    "key": "huajie",
+    "name": "画界制图",
+    "exe": "Huajie",
+    "pkg": "com.tuce.huajie",
+    "brand": "#0F766E",
+    "cardPrefix": "HJI"
+  },
+  {
+    "key": "yinhui",
+    "name": "银绘制图",
+    "exe": "Yinhui",
+    "pkg": "com.tuce.yinhui",
+    "brand": "#94A3B8",
+    "cardPrefix": "YHT"
+  },
+  {
+    "key": "hongtu2",
+    "name": "虹图",
+    "exe": "Hongtu2",
+    "pkg": "com.tuce.hongtu2",
+    "brand": "#F472B6",
+    "cardPrefix": "HRT"
+  },
+  {
+    "key": "yaotu",
+    "name": "耀图",
+    "exe": "Yaotu",
+    "pkg": "com.tuce.yaotu",
+    "brand": "#F59E0B",
+    "cardPrefix": "YGT"
+  },
+  {
+    "key": "huitu",
+    "name": "绘图",
+    "exe": "Huitu",
+    "pkg": "com.tuce.huitu",
+    "brand": "#2563EB",
+    "cardPrefix": "HTU"
+  },
+  {
+    "key": "shitu",
+    "name": "仕图",
+    "exe": "Shitu",
+    "pkg": "com.tuce.shitu",
+    "brand": "#6D28D9",
+    "cardPrefix": "STU"
+  },
+  {
+    "key": "tuotu",
+    "name": "拓图",
+    "exe": "Tuotu",
+    "pkg": "com.tuce.tuotu",
+    "brand": "#0891B2",
+    "cardPrefix": "TTO"
+  },
+  {
+    "key": "xuantu",
+    "name": "炫图",
+    "exe": "Xuantu",
+    "pkg": "com.tuce.xuantu",
+    "brand": "#DB2777",
+    "cardPrefix": "XTU"
+  },
+  {
+    "key": "kantuwang",
+    "name": "看图王",
+    "exe": "Kantuwang",
+    "pkg": "com.tuce.kantuwang",
+    "brand": "#16A34A",
+    "cardPrefix": "KTW"
+  },
+  {
+    "key": "hongtu4",
+    "name": "洪图大师",
+    "exe": "Hongtu4",
+    "pkg": "com.tuce.hongtu4",
+    "brand": "#B91C1C",
+    "cardPrefix": "HHD"
+  },
+  {
+    "key": "zhancai",
+    "name": "绽彩做图",
+    "exe": "Zhancai",
+    "pkg": "com.tuce.zhancai",
+    "brand": "#EC4899",
+    "cardPrefix": "ZHC"
+  },
+  {
+    "key": "huishi",
+    "name": "绘世·墨韵制图",
+    "exe": "Huishi",
+    "pkg": "com.tuce.huishi",
+    "brand": "#475569",
+    "cardPrefix": "HSH"
+  },
+  {
+    "key": "xiangrikui",
+    "name": "向日葵制图",
+    "exe": "Xiangrikui",
+    "pkg": "com.tuce.xiangrikui",
+    "brand": "#EAB308",
+    "cardPrefix": "XRK"
+  },
+  {
+    "key": "hongtu3",
+    "name": "宏图制图",
+    "exe": "Hongtu3",
+    "pkg": "com.tuce.hongtu3",
+    "brand": "#DC2626",
+    "cardPrefix": "HHT"
+  },
+  {
+    "key": "youtu",
+    "name": "优图制图",
+    "exe": "Youtu",
+    "pkg": "com.tuce.youtu",
+    "brand": "#0EA5E9",
+    "cardPrefix": "YTU"
+  },
+  {
+    "key": "caishen",
+    "name": "财神制图",
+    "exe": "Caishen",
+    "pkg": "com.tuce.caishen",
+    "brand": "#D97706",
+    "cardPrefix": "CSH"
+  },
+  {
+    "key": "huishenyu",
+    "name": "绘神谕制图",
+    "exe": "Huishenyu",
+    "pkg": "com.tuce.huishenyu",
+    "brand": "#7E22CE",
+    "cardPrefix": "HSY"
+  },
+  {
+    "key": "chuangshi",
+    "name": "创世制图",
+    "exe": "Chuangshi",
+    "pkg": "com.tuce.chuangshi",
+    "brand": "#1D4ED8",
+    "cardPrefix": "CSS"
+  },
+  {
+    "key": "bitu",
+    "name": "币图制图",
+    "exe": "Bitu",
+    "pkg": "com.tuce.bitu",
+    "brand": "#F97316",
+    "cardPrefix": "BTU"
+  },
+  {
+    "key": "yaoshi",
+    "name": "耀世制图",
+    "exe": "Yaoshi",
+    "pkg": "com.tuce.yaoshi",
+    "brand": "#A16207",
+    "cardPrefix": "YSS"
+  },
+  {
+    "key": "shiji",
+    "name": "世纪绘图",
+    "exe": "Shiji",
+    "pkg": "com.tuce.shiji",
+    "brand": "#1E3A8A",
+    "cardPrefix": "SJJ"
+  },
+  {
+    "key": "qingtian",
+    "name": "晴天绘图",
+    "exe": "Qingtian",
+    "pkg": "com.tuce.qingtian",
+    "brand": "#38BDF8",
+    "cardPrefix": "QTT"
+  },
+  {
+    "key": "zhineng",
+    "name": "智能绘图",
+    "exe": "Zhineng",
+    "pkg": "com.tuce.zhineng",
+    "brand": "#8B5CF6",
+    "cardPrefix": "ZNN"
+  },
+  {
+    "key": "huitu-dashi",
+    "name": "绘图大师",
+    "exe": "HuituDashi",
+    "pkg": "com.tuce.huitu.dashi",
+    "brand": "#1F2937",
+    "cardPrefix": "HDS"
+  },
+  {
+    "key": "shijin",
+    "name": "拾金绘图",
+    "exe": "Shijin",
+    "pkg": "com.tuce.shijin",
+    "brand": "#CA8A04",
+    "cardPrefix": "SJN"
+  },
+  {
+    "key": "changhong",
+    "name": "长虹钻图",
+    "exe": "Changhong",
+    "pkg": "com.tuce.changhong",
+    "brand": "#06B6D4",
+    "cardPrefix": "CHZ"
+  },
+  {
+    "key": "danqing",
+    "name": "丹青绘图",
+    "exe": "Danqing",
+    "pkg": "com.tuce.danqing",
+    "brand": "#B45309",
+    "cardPrefix": "DQH"
+  },
+  {
+    "key": "xingyu",
+    "name": "星宇绘图",
+    "exe": "Xingyu",
+    "pkg": "com.tuce.xingyu",
+    "brand": "#4338CA",
+    "cardPrefix": "XYH"
+  }
+]

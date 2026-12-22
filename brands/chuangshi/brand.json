@@ -1,0 +1,18 @@
+{
+  "key": "chuangshi",
+  "name": "创世制图",
+  "exeName": "Chuangshi",
+  "packageId": "com.tuce.chuangshi",
+  "theme": {
+    "brand": "#1D4ED8",
+    "brand2": "#93C5FD",
+    "dark": false
+  },
+  "icon": "brands/chuangshi/icons/",
+  "copy": {
+    "tagline": "创世制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "CSS",
+  "placeholderIcon": true
+}

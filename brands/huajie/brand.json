@@ -1,0 +1,18 @@
+{
+  "key": "huajie",
+  "name": "画界制图",
+  "exeName": "Huajie",
+  "packageId": "com.tuce.huajie",
+  "theme": {
+    "brand": "#0F766E",
+    "brand2": "#5EEAD4",
+    "dark": false
+  },
+  "icon": "brands/huajie/icons/",
+  "copy": {
+    "tagline": "画界制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HJI",
+  "placeholderIcon": true
+}

@@ -1,0 +1,18 @@
+{
+  "key": "xiangrikui",
+  "name": "向日葵制图",
+  "exeName": "Xiangrikui",
+  "packageId": "com.tuce.xiangrikui",
+  "theme": {
+    "brand": "#EAB308",
+    "brand2": "#FEF08A",
+    "dark": false
+  },
+  "icon": "brands/xiangrikui/icons/",
+  "copy": {
+    "tagline": "向日葵制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "XRK",
+  "placeholderIcon": true
+}

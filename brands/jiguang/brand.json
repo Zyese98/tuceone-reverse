@@ -1,0 +1,18 @@
+{
+  "key": "jiguang",
+  "name": "极光制图",
+  "exeName": "Jiguang",
+  "packageId": "com.tuce.jiguang",
+  "theme": {
+    "brand": "#22D3EE",
+    "brand2": "#7C3AED",
+    "dark": false
+  },
+  "icon": "brands/jiguang/icons/",
+  "copy": {
+    "tagline": "极光制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "JGT",
+  "placeholderIcon": true
+}

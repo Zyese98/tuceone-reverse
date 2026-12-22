@@ -1,0 +1,18 @@
+{
+  "key": "caishen",
+  "name": "财神制图",
+  "exeName": "Caishen",
+  "packageId": "com.tuce.caishen",
+  "theme": {
+    "brand": "#D97706",
+    "brand2": "#FCD34D",
+    "dark": false
+  },
+  "icon": "brands/caishen/icons/",
+  "copy": {
+    "tagline": "财神制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "CSH",
+  "placeholderIcon": true
+}

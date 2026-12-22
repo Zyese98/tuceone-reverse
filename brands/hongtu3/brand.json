@@ -1,0 +1,18 @@
+{
+  "key": "hongtu3",
+  "name": "宏图制图",
+  "exeName": "Hongtu3",
+  "packageId": "com.tuce.hongtu3",
+  "theme": {
+    "brand": "#DC2626",
+    "brand2": "#FCA5A5",
+    "dark": false
+  },
+  "icon": "brands/hongtu3/icons/",
+  "copy": {
+    "tagline": "宏图制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HHT",
+  "placeholderIcon": true
+}

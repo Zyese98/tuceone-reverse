@@ -1,0 +1,18 @@
+{
+  "key": "youtu",
+  "name": "优图制图",
+  "exeName": "Youtu",
+  "packageId": "com.tuce.youtu",
+  "theme": {
+    "brand": "#0EA5E9",
+    "brand2": "#7DD3FC",
+    "dark": false
+  },
+  "icon": "brands/youtu/icons/",
+  "copy": {
+    "tagline": "优图制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "YTU",
+  "placeholderIcon": true
+}

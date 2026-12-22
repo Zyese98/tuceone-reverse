@@ -1,0 +1,18 @@
+{
+  "key": "qingtian",
+  "name": "晴天绘图",
+  "exeName": "Qingtian",
+  "packageId": "com.tuce.qingtian",
+  "theme": {
+    "brand": "#38BDF8",
+    "brand2": "#BAE6FD",
+    "dark": false
+  },
+  "icon": "brands/qingtian/icons/",
+  "copy": {
+    "tagline": "晴天绘图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "QTT",
+  "placeholderIcon": true
+}

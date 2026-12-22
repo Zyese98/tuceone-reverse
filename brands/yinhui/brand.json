@@ -1,0 +1,18 @@
+{
+  "key": "yinhui",
+  "name": "银绘制图",
+  "exeName": "Yinhui",
+  "packageId": "com.tuce.yinhui",
+  "theme": {
+    "brand": "#94A3B8",
+    "brand2": "#E2E8F0",
+    "dark": false
+  },
+  "icon": "brands/yinhui/icons/",
+  "copy": {
+    "tagline": "银绘制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "YHT",
+  "placeholderIcon": true
+}

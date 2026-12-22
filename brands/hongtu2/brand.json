@@ -1,0 +1,18 @@
+{
+  "key": "hongtu2",
+  "name": "虹图",
+  "exeName": "Hongtu2",
+  "packageId": "com.tuce.hongtu2",
+  "theme": {
+    "brand": "#F472B6",
+    "brand2": "#A78BFA",
+    "dark": false
+  },
+  "icon": "brands/hongtu2/icons/",
+  "copy": {
+    "tagline": "虹图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HRT",
+  "placeholderIcon": true
+}

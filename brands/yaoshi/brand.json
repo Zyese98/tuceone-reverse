@@ -1,0 +1,18 @@
+{
+  "key": "yaoshi",
+  "name": "耀世制图",
+  "exeName": "Yaoshi",
+  "packageId": "com.tuce.yaoshi",
+  "theme": {
+    "brand": "#A16207",
+    "brand2": "#FDE68A",
+    "dark": false
+  },
+  "icon": "brands/yaoshi/icons/",
+  "copy": {
+    "tagline": "耀世制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "YSS",
+  "placeholderIcon": true
+}

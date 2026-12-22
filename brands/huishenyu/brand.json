@@ -1,0 +1,18 @@
+{
+  "key": "huishenyu",
+  "name": "绘神谕制图",
+  "exeName": "Huishenyu",
+  "packageId": "com.tuce.huishenyu",
+  "theme": {
+    "brand": "#7E22CE",
+    "brand2": "#D8B4FE",
+    "dark": false
+  },
+  "icon": "brands/huishenyu/icons/",
+  "copy": {
+    "tagline": "绘神谕制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HSY",
+  "placeholderIcon": true
+}

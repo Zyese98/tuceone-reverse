@@ -1,0 +1,18 @@
+{
+  "key": "dingfeng",
+  "name": "鼎峰制图",
+  "exeName": "Dingfeng",
+  "packageId": "com.tuce.dingfeng",
+  "theme": {
+    "brand": "#7C5C2E",
+    "brand2": "#E8C07D",
+    "dark": false
+  },
+  "icon": "brands/dingfeng/icons/",
+  "copy": {
+    "tagline": "鼎峰制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "DFG",
+  "placeholderIcon": true
+}

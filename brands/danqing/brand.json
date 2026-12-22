@@ -1,0 +1,18 @@
+{
+  "key": "danqing",
+  "name": "丹青绘图",
+  "exeName": "Danqing",
+  "packageId": "com.tuce.danqing",
+  "theme": {
+    "brand": "#B45309",
+    "brand2": "#FDE68A",
+    "dark": false
+  },
+  "icon": "brands/danqing/icons/",
+  "copy": {
+    "tagline": "丹青绘图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "DQH",
+  "placeholderIcon": true
+}

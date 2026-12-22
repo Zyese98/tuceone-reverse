@@ -1,0 +1,18 @@
+{
+  "key": "zhancai",
+  "name": "绽彩做图",
+  "exeName": "Zhancai",
+  "packageId": "com.tuce.zhancai",
+  "theme": {
+    "brand": "#EC4899",
+    "brand2": "#FBCFE8",
+    "dark": false
+  },
+  "icon": "brands/zhancai/icons/",
+  "copy": {
+    "tagline": "绽彩做图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "ZHC",
+  "placeholderIcon": true
+}

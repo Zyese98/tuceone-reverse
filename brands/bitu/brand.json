@@ -1,0 +1,18 @@
+{
+  "key": "bitu",
+  "name": "币图制图",
+  "exeName": "Bitu",
+  "packageId": "com.tuce.bitu",
+  "theme": {
+    "brand": "#F97316",
+    "brand2": "#FDBA74",
+    "dark": false
+  },
+  "icon": "brands/bitu/icons/",
+  "copy": {
+    "tagline": "币图制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "BTU",
+  "placeholderIcon": true
+}

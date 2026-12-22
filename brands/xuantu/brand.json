@@ -1,0 +1,18 @@
+{
+  "key": "xuantu",
+  "name": "炫图",
+  "exeName": "Xuantu",
+  "packageId": "com.tuce.xuantu",
+  "theme": {
+    "brand": "#DB2777",
+    "brand2": "#F9A8D4",
+    "dark": false
+  },
+  "icon": "brands/xuantu/icons/",
+  "copy": {
+    "tagline": "炫图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "XTU",
+  "placeholderIcon": true
+}

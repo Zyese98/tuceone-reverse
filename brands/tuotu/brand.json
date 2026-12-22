@@ -1,0 +1,18 @@
+{
+  "key": "tuotu",
+  "name": "拓图",
+  "exeName": "Tuotu",
+  "packageId": "com.tuce.tuotu",
+  "theme": {
+    "brand": "#0891B2",
+    "brand2": "#67E8F9",
+    "dark": false
+  },
+  "icon": "brands/tuotu/icons/",
+  "copy": {
+    "tagline": "拓图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "TTO",
+  "placeholderIcon": true
+}

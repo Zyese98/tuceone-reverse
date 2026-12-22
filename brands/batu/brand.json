@@ -1,0 +1,18 @@
+{
+  "key": "batu",
+  "name": "霸图",
+  "exeName": "Batu",
+  "packageId": "com.tuce.batu",
+  "theme": {
+    "brand": "#111827",
+    "brand2": "#D4AF37",
+    "dark": false
+  },
+  "icon": "brands/batu/icons/",
+  "copy": {
+    "tagline": "霸图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "BAT",
+  "placeholderIcon": true
+}

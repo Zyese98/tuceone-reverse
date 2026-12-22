@@ -1,0 +1,18 @@
+{
+  "key": "kantuwang",
+  "name": "看图王",
+  "exeName": "Kantuwang",
+  "packageId": "com.tuce.kantuwang",
+  "theme": {
+    "brand": "#16A34A",
+    "brand2": "#BBF7D0",
+    "dark": false
+  },
+  "icon": "brands/kantuwang/icons/",
+  "copy": {
+    "tagline": "看图王 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "KTW",
+  "placeholderIcon": true
+}

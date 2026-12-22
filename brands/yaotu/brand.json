@@ -1,0 +1,18 @@
+{
+  "key": "yaotu",
+  "name": "耀图",
+  "exeName": "Yaotu",
+  "packageId": "com.tuce.yaotu",
+  "theme": {
+    "brand": "#F59E0B",
+    "brand2": "#FDE68A",
+    "dark": false
+  },
+  "icon": "brands/yaotu/icons/",
+  "copy": {
+    "tagline": "耀图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "YGT",
+  "placeholderIcon": true
+}

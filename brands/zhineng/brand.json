@@ -1,0 +1,18 @@
+{
+  "key": "zhineng",
+  "name": "智能绘图",
+  "exeName": "Zhineng",
+  "packageId": "com.tuce.zhineng",
+  "theme": {
+    "brand": "#8B5CF6",
+    "brand2": "#DDD6FE",
+    "dark": false
+  },
+  "icon": "brands/zhineng/icons/",
+  "copy": {
+    "tagline": "智能绘图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "ZNN",
+  "placeholderIcon": true
+}

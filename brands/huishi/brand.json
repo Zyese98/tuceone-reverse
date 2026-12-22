@@ -1,0 +1,18 @@
+{
+  "key": "huishi",
+  "name": "绘世·墨韵制图",
+  "exeName": "Huishi",
+  "packageId": "com.tuce.huishi",
+  "theme": {
+    "brand": "#475569",
+    "brand2": "#CBD5E1",
+    "dark": false
+  },
+  "icon": "brands/huishi/icons/",
+  "copy": {
+    "tagline": "绘世·墨韵制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HSH",
+  "placeholderIcon": true
+}

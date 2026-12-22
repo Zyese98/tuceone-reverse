@@ -1,0 +1,18 @@
+{
+  "key": "hongtu4",
+  "name": "洪图大师",
+  "exeName": "Hongtu4",
+  "packageId": "com.tuce.hongtu4",
+  "theme": {
+    "brand": "#B91C1C",
+    "brand2": "#FCA5A5",
+    "dark": false
+  },
+  "icon": "brands/hongtu4/icons/",
+  "copy": {
+    "tagline": "洪图大师 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HHD",
+  "placeholderIcon": true
+}

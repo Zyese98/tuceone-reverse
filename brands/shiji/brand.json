@@ -1,0 +1,18 @@
+{
+  "key": "shiji",
+  "name": "世纪绘图",
+  "exeName": "Shiji",
+  "packageId": "com.tuce.shiji",
+  "theme": {
+    "brand": "#1E3A8A",
+    "brand2": "#93C5FD",
+    "dark": false
+  },
+  "icon": "brands/shiji/icons/",
+  "copy": {
+    "tagline": "世纪绘图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "SJJ",
+  "placeholderIcon": true
+}

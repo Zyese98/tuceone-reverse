@@ -1,0 +1,18 @@
+{
+  "key": "xingyu",
+  "name": "星宇绘图",
+  "exeName": "Xingyu",
+  "packageId": "com.tuce.xingyu",
+  "theme": {
+    "brand": "#4338CA",
+    "brand2": "#A5B4FC",
+    "dark": false
+  },
+  "icon": "brands/xingyu/icons/",
+  "copy": {
+    "tagline": "星宇绘图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "XYH",
+  "placeholderIcon": true
+}

@@ -1,0 +1,18 @@
+{
+  "key": "huixu",
+  "name": "绘序制图",
+  "exeName": "Huixu",
+  "packageId": "com.tuce.huixu",
+  "theme": {
+    "brand": "#4F46E5",
+    "brand2": "#A5B4FC",
+    "dark": false
+  },
+  "icon": "brands/huixu/icons/",
+  "copy": {
+    "tagline": "绘序制图 · 模板一键成稿",
+    "support": ""
+  },
+  "cardPrefix": "HXU",
+  "placeholderIcon": true
+}

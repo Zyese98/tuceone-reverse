@@ -1,0 +1,18 @@
+const B = 'http://127.0.0.1:8787';
+const j = async (r) => ({ s: r.status, b: await r.json().catch(() => null) });
+const post = (p, body, hdr = {}) => fetch(B + p, { method: 'POST', headers: { 'content-type': 'application/json', ...hdr }, body: JSON.stringify(body) }).then(j);
+const get = (p, hdr = {}) => fetch(B + p, { headers: hdr }).then(j);
+let r;
+r = await get('/api/health'); console.log('health', r.s, JSON.stringify(r.b));
+r = await get('/api/brand/hongtu'); console.log('brand', r.s, JSON.stringify(r.b).slice(0, 200));
+const email = 'u' + Date.now() + '@test.com';
+r = await post('/api/auth/register', { email, password: 'pass1234' }); console.log('register', r.s, r.b.user || r.b);
+const tok = r.b.token;
+const AH = { authorization: 'Bearer ' + tok };
+r = await get('/api/me', AH); console.log('me', r.s, JSON.stringify(r.b));
+r = await post('/api/admin/cards', { brand: 'hongtu', plan: 'm30', count: 2 }, { 'x-admin': 'dev-secret' }); console.log('gencards', r.s, JSON.stringify(r.b));
+const code = r.b.cards[0];
+r = await post('/api/card/redeem', { code }, AH); console.log('redeem', r.s, JSON.stringify(r.b));
+r = await get('/api/me', AH); console.log('me2', r.s, JSON.stringify(r.b));
+r = await post('/api/card/redeem', { code }, AH); console.log('redeem-again', r.s, JSON.stringify(r.b));
+r = await post('/api/auth/login', { email, password: 'pass1234' }); console.log('login', r.s, !!r.b.token);
