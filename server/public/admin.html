@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>图册 · 后台管理</title>
+<style>
+:root{--ink:#0f172a;--dim:#64748b;--mut:#94a3b8;--line:#e6eaf0;--brand:#2563eb;--soft:#f8fafc}
+*{box-sizing:border-box}body{margin:0;font:14px/1.55 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#f6f8fb}
+header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header b{font-size:16px}.grow{flex:1}
+input,select,button{font:inherit}input,select{padding:7px 10px;border:1px solid var(--line);border-radius:9px;outline:0;background:#fff}
+button{padding:7px 14px;border:0;border-radius:9px;background:var(--brand);color:#fff;cursor:pointer}button.ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
+nav{display:flex;gap:8px;padding:12px 20px 0;flex-wrap:wrap}nav a{padding:7px 14px;border-radius:9px;cursor:pointer;color:var(--dim);background:#fff;border:1px solid var(--line)}nav a.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+main{padding:16px 20px 60px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}.card b{display:block;font-size:22px}.card span{color:var(--mut);font-size:12px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;font-size:13px}th{background:var(--soft);color:var(--dim);font-weight:600}
+.row{display:flex;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+.hide{display:none}.mono{font-family:ui-monospace,Consolas,monospace;font-size:12.5px}
+.pill{padding:2px 8px;border-radius:999px;background:#eef2ff;color:var(--brand);font-size:12px}
+</style></head><body>
+<header><b>图册 · 后台管理</b><span class="pill" id="who">未登录</span><div class="grow"></div>
+  <input id="key" placeholder="管理密钥 X-Admin" style="width:240px"> <button onclick="saveKey()">连接</button></header>
+<nav>
+  <a data-t="overview" class="on">概览</a><a data-t="brands">品牌</a><a data-t="cards">卡密</a><a data-t="users">用户</a><a data-t="plans">套餐</a><a data-t="releases">发布</a>
+</nav>
+<main>
+<section id="t-overview"><div class="cards" id="stats"></div></section>
+<section id="t-brands" class="hide"><div class="row"><input id="brandQ" placeholder="搜索品牌" oninput="renderBrands()"></div><table id="brandsT"></table></section>
+<section id="t-cards" class="hide">
+  <div class="row"><select id="cardBrand"></select><select id="cardPlan"></select><input id="cardCount" type="number" value="10" style="width:90px"><button onclick="genCards()">批量生成</button><button class="ghost" onclick="exportCsv()">导出 CSV</button></div>
+  <div class="row"><select id="cardStatus" onchange="loadCards()"><option value="">全部状态</option><option value="unused">未用</option><option value="used">已用</option><option value="void">作废</option></select></div>
+  <div id="cardOut" class="mono" style="margin-bottom:10px"></div>
+  <table id="cardsT"></table></section>
+<section id="t-users" class="hide"><div class="row"><input id="userQ" placeholder="搜索邮箱" oninput="loadUsers()"></div><table id="usersT"></table></section>
+<section id="t-plans" class="hide"><table id="plansT"></table></section>
+<section id="t-releases" class="hide">
+  <div class="row"><select id="relBrand"></select><input id="relVer" placeholder="1.0.0" style="width:100px"><input id="relUrl" placeholder="下载 URL" style="width:320px"><input id="relSha" placeholder="sha256" style="width:260px"><button onclick="addRelease()">新增发布</button></div>
+  <table id="relT"></table></section>
+</main>
+<script>
+let KEY = localStorage.getItem("tuce_admin_key") || "";
+const api = async (p, opt) => { const r = await fetch(p, { ...opt, headers: { "content-type": "application/json", "x-admin": KEY, ...(opt && opt.headers) } }); return r.json(); };
+function saveKey(){ KEY = document.getElementById("key").value.trim(); localStorage.setItem("tuce_admin_key", KEY); boot(); }
+function tab(t){ document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on", a.dataset.t===t)); ["overview","brands","cards","users","plans","releases"].forEach(x=>document.getElementById("t-"+x).classList.toggle("hide", x!==t)); if(t==="cards") loadCards(); if(t==="users") loadUsers(); if(t==="plans") loadPlans(); if(t==="releases") loadReleases(); if(t==="brands") renderBrands(); }
+document.querySelectorAll("nav a").forEach(a=>a.onclick=()=>tab(a.dataset.t));
+async function boot(){ document.getElementById("key").value = KEY;
+  const s = await api("/api/admin/stats"); if(!s.ok){ document.getElementById("who").textContent = "密钥未通过"; return; }
+  document.getElementById("who").textContent = "已连接";
+  document.getElementById("stats").innerHTML = [["users","用户"],["activeSubs","有效订阅"],["subs","总订阅"],["cardsTotal","卡密总数"],["cardsUsed","已用卡密"],["brands","品牌"],["templates","模板"],["groups","分组"],["releases","发布记录"]].map(([k,l])=>`<div class="card"><b>${s[k]}</b><span>${l}</span></div>`).join("");
+  const b = await api("/api/admin/brands"); window.BRANDS = b.items || [];
+  const opts = window.BRANDS.map(x=>`<option value="${x.key}">${x.name} (${x.key})</option>`).join("");
+  ["cardBrand","relBrand"].forEach(id=>document.getElementById(id).innerHTML = opts);
+  const pl = await api("/api/admin/plans"); document.getElementById("cardPlan").innerHTML = (pl.items||[]).map(x=>`<option value="${x.code}">${x.name} (${x.days}天)</option>`).join("");
+  tab("overview"); }
+function renderBrands(){ const q=(document.getElementById("brandQ").value||"").toLowerCase(); const rows=(window.BRANDS||[]).filter(b=>!q||b.key.includes(q)||b.name.includes(q));
+  document.getElementById("brandsT").innerHTML = `<tr><th>key</th><th>名称</th><th>packageId</th><th>主题色</th><th>卡密前缀</th><th>启用</th><th></th></tr>` + rows.map(b=>{ const th=JSON.parse(b.theme||"{}");
+    return `<tr><td class="mono">${b.key}</td><td><input value="${b.name}" onchange="upBrand('${b.key}','name',this.value)"></td><td class="mono">${b.package_id}</td><td><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:${th.brand};vertical-align:-2px"></span> <input value="${th.brand||""}" style="width:90px" onchange="upBrandTheme('${b.key}',this.value)"></td><td class="mono">${b.card_prefix}</td><td>${b.active?"是":"否"}</td><td><button class="ghost" onclick="toggleBrand('${b.key}',${b.active?0:1})">${b.active?"停用":"启用"}</button></td></tr>`; }).join(""); }
+async function upBrand(k,f,v){ await api("/api/admin/brand/"+k,{method:"POST",body:JSON.stringify({[f]:v})}); boot(); }
+async function upBrandTheme(k,v){ await api("/api/admin/brand/"+k,{method:"POST",body:JSON.stringify({theme:{brand:v}})}); boot(); }
+async function toggleBrand(k,a){ await api("/api/admin/brand/"+k,{method:"POST",body:JSON.stringify({active:!!a})}); boot(); }
+async function genCards(){ const brand=document.getElementById("cardBrand").value, plan=document.getElementById("cardPlan").value, count=document.getElementById("cardCount").value;
+  const r = await api("/api/admin/cards",{method:"POST",body:JSON.stringify({brand,plan,count})}); document.getElementById("cardOut").textContent = (r.cards||[]).join(" "); loadCards(); }
+function exportCsv(){ const brand=document.getElementById("cardBrand").value; fetch("/api/admin/cards/export?brand="+brand,{headers:{"x-admin":KEY}}).then(r=>r.blob()).then(b=>{ const a=document.createElement("a"); a.href=URL.createObjectURL(b); a.download="cards_"+brand+".csv"; a.click(); }); }
+async function loadCards(){ const brand=document.getElementById("cardBrand").value, st=document.getElementById("cardStatus").value;
+  const r = await api("/api/admin/cards?brand="+brand+"&status="+st+"&size=50"); document.getElementById("cardsT").innerHTML = `<tr><th>卡密</th><th>套餐</th><th>品牌</th><th>状态</th><th>使用时间</th><th></th></tr>` + (r.items||[]).map(x=>`<tr><td class="mono">${x.code}</td><td>${x.plan_code}</td><td>${x.brand_key||"-"}</td><td>${x.status}</td><td>${x.used_at||"-"}</td><td>${x.status==="unused"?`<button class="ghost" onclick="voidCard('${x.code}')">作废</button>`:""}</td></tr>`).join("") + `<tr><td colspan="6" style="color:#94a3b8">共 ${r.total} 条</td></tr>`; }
+async function voidCard(code){ await api("/api/admin/cards/void",{method:"POST",body:JSON.stringify({code})}); loadCards(); }
+async function loadUsers(){ const q=document.getElementById("userQ").value; const r = await api("/api/admin/users?q="+encodeURIComponent(q)); document.getElementById("usersT").innerHTML = `<tr><th>ID</th><th>邮箱</th><th>角色</th><th>注册</th><th>到期</th><th>操作</th></tr>` + (r.items||[]).map(x=>`<tr><td>${x.id}</td><td>${x.email}</td><td>${x.role}</td><td>${x.created_at.slice(0,19)}</td><td>${x.ends_at||"-"}</td><td><button class="ghost" onclick="addDays(${x.id},30)">+30天</button> <button class="ghost" onclick="banUser(${x.id},${x.role==="banned"?0:1})">${x.role==="banned"?"解封":"封禁"}</button></td></tr>`).join(""); }
+async function addDays(id,d){ await api("/api/admin/user",{method:"POST",body:JSON.stringify({id,days:d})}); loadUsers(); }
+async function banUser(id,b){ await api("/api/admin/user",{method:"POST",body:JSON.stringify({id,ban:!!b})}); loadUsers(); }
+async function loadPlans(){ const r = await api("/api/admin/plans"); document.getElementById("plansT").innerHTML = `<tr><th>code</th><th>名称</th><th>天数</th><th>价格(分)</th></tr>` + (r.items||[]).map(x=>`<tr><td class="mono">${x.code}</td><td>${x.name}</td><td>${x.days}</td><td>${x.price_cents}</td></tr>`).join(""); }
+async function loadReleases(){ const r = await api("/api/admin/releases"); document.getElementById("relT").innerHTML = `<tr><th>品牌</th><th>版本</th><th>系统</th><th>URL</th><th>sha256</th><th>强制</th><th>时间</th></tr>` + (r.items||[]).map(x=>`<tr><td>${x.brand_key}</td><td>${x.version}</td><td>${x.os}</td><td class="mono">${(x.url||"").slice(0,48)}</td><td class="mono">${(x.sha256||"").slice(0,16)}</td><td>${x.mandatory?"是":""}</td><td>${(x.ts||"").slice(0,19)}</td></tr>`).join(""); }
+async function addRelease(){ const brand=document.getElementById("relBrand").value; const r = await api("/api/admin/releases",{method:"POST",body:JSON.stringify({brands:[brand],version:document.getElementById("relVer").value,url:document.getElementById("relUrl").value,sha256:document.getElementById("relSha").value})}); loadReleases(); }
+boot();
+</script></body></html>

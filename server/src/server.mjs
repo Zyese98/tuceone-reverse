@@ -5,6 +5,7 @@ import path from 'node:path';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
+import { adminRoutes } from './admin.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, '..', 'data');
@@ -53,6 +54,8 @@ const server = http.createServer(async (req, res) => {
   const m = req.method;
   try {
     if (m === 'OPTIONS') { res.writeHead(204, { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'content-type,authorization,x-brand', 'Access-Control-Allow-Methods': 'GET,POST,OPTIONS' }); return res.end(); }
+    if (p === '/' || p === '/admin' || p === '/admin/') { res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }); return res.end(fs.readFileSync(path.join(__dirname, '..', 'public', 'admin.html'))); }
+    if (p.startsWith('/api/admin/')) return adminRoutes({ req, res, u, p, m, db, json, readBody, SECRET });
     if (p === '/api/health') return json(res, 200, { ok: true, ts: now(), brands: db.prepare('SELECT COUNT(*) c FROM brands').get().c });
 
     // 品牌配置（热更新）
@@ -117,6 +120,57 @@ const server = http.createServer(async (req, res) => {
       const brand = u.searchParams.get('brand') || '';
       const r1 = db.prepare('SELECT * FROM releases WHERE brand_key=? ORDER BY id DESC LIMIT 1').get(brand);
       return r1 ? json(res, 200, { ok: true, release: r1 }) : json(res, 404, { ok: false, msg: 'no release' });
+    }
+
+
+    // ---------- 目录 / 模板 / 更新 ----------
+    if (p === '/api/catalog/groups' && m === 'GET') {
+      const l1 = db.prepare('SELECT l1, COUNT(*) c FROM templates GROUP BY l1 ORDER BY c DESC').all();
+      const gs = db.prepare('SELECT name, l1, count FROM groups ORDER BY count DESC').all();
+      const tree = l1.map((x) => ({ l1: x.l1, count: x.c, children: gs.filter((g) => g.l1 === x.l1).map((g) => ({ name: g.name, count: g.count })) }));
+      return json(res, 200, { ok: true, tree });
+    }
+
+    if (p === '/api/templates' && m === 'GET') {
+      const q = (u.searchParams.get('q') || '').trim();
+      const l1 = u.searchParams.get('l1') || '';
+      const l2 = u.searchParams.get('l2') || '';
+      const page = Math.max(1, Number(u.searchParams.get('page') || 1));
+      const size = Math.min(100, Math.max(1, Number(u.searchParams.get('size') || 24)));
+      const w = []; const args = [];
+      if (l1) { w.push('l1 = ?'); args.push(l1); }
+      if (l2) { w.push('grp = ?'); args.push(l2); }
+      if (q) { w.push('(title LIKE ? OR grp LIKE ? OR id = ?)'); args.push('%' + q + '%', '%' + q + '%', q); }
+      const where = w.length ? ('WHERE ' + w.join(' AND ')) : '';
+      const total = db.prepare('SELECT COUNT(*) c FROM templates ' + where).get(...args).c;
+      const rows = db.prepare('SELECT id,title,grp,l1,w,h,bg,n,has_sb FROM templates ' + where + ' ORDER BY rowid LIMIT ? OFFSET ?').all(...args, size, (page - 1) * size);
+      return json(res, 200, { ok: true, total, page, size, items: rows.map((r) => ({ id: r.id, title: r.title, grp: r.grp, l1: r.l1, w: r.w, h: r.h, bg: r.bg, n: r.n, hasSb: !!r.has_sb })) });
+    }
+
+    let mt = p.match(/^\/api\/templates\/([A-Za-z0-9]+)$/);
+    if (mt && m === 'GET') {
+      const row = db.prepare('SELECT id,title,grp,l1,w,h,bg,bgc,n,has_sb,json FROM templates WHERE id=?').get(mt[1]);
+      if (!row) return json(res, 404, { ok: false, msg: 'template not found' });
+      const j = JSON.parse(row.json);
+      return json(res, 200, { ok: true, template: { id: row.id, title: row.title, grp: row.grp, l1: row.l1, w: row.w, h: row.h, bg: row.bg, bgc: row.bgc, n: row.n, hasSb: !!row.has_sb, fields: j.f || [], sb: j.sb || null } });
+    }
+
+    if (p === '/api/catalog/delta' && m === 'GET') {
+      const cursor = Number(u.searchParams.get('cursor') || 0);
+      const rows = db.prepare('SELECT id,title,grp,l1,revision FROM templates WHERE revision > ? ORDER BY revision LIMIT 500').all(cursor);
+      const maxRev = db.prepare('SELECT COALESCE(MAX(revision),0) r FROM templates').get().r;
+      return json(res, 200, { ok: true, cursor: rows.length ? rows[rows.length - 1].revision : maxRev, latest: maxRev, hasMore: rows.length === 500, events: rows.map((r) => ({ revision: r.revision, op: 'upsert', id: r.id, title: r.title, grp: r.grp, l1: r.l1 })) });
+    }
+
+    // 静态图片：/img/<grp>/<file>  -> 图册模板站/images/
+    if (p.startsWith('/img/') && m === 'GET') {
+      const rel = decodeURIComponent(p.slice(5));
+      const fp = path.join('C:/Users/Administrator/Documents/图册/图册模板站/images', rel);
+      if (!fp.startsWith(path.join('C:/Users/Administrator/Documents/图册/图册模板站/images')) || !fs.existsSync(fp)) return json(res, 404, { ok: false, msg: 'img not found' });
+      const ext = path.extname(fp).toLowerCase();
+      const type = ext === '.png' ? 'image/png' : ext === '.jpg' || ext === '.jpeg' ? 'image/jpeg' : ext === '.webp' ? 'image/webp' : 'application/octet-stream';
+      res.writeHead(200, { 'Content-Type': type, 'Cache-Control': 'public, max-age=604800', 'Access-Control-Allow-Origin': '*' });
+      return fs.createReadStream(fp).pipe(res);
     }
 
     return json(res, 404, { ok: false, msg: 'not found: ' + p });

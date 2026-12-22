@@ -1,0 +1,10 @@
+const B='http://127.0.0.1:8787';
+const j = async r => ({ s: r.status, b: await r.json().catch(()=>null) });
+let r;
+r = await fetch(B+'/api/catalog/groups').then(j); console.log('groups', r.s, r.b.tree.map(t=>t.l1+':'+t.count).join(' | '));
+r = await fetch(B+'/api/templates?q=' + encodeURIComponent('银行') + '&size=3').then(j); console.log('search 银行', r.s, 'total', r.b.total, JSON.stringify(r.b.items.map(i=>i.id+'/'+i.title)).slice(0,200));
+r = await fetch(B+'/api/templates?l1=' + encodeURIComponent('交易所 & 钱包') + '&size=2').then(j); console.log('by l1', r.s, r.b.total, JSON.stringify(r.b.items.map(i=>i.title)));
+r = await fetch(B+'/api/templates/S08e6d90').then(j); console.log('detail', r.s, r.b.template ? (r.b.template.title + ' fields=' + r.b.template.fields.length) : r.b);
+r = await fetch(B+'/api/catalog/delta?cursor=0').then(j); console.log('delta', r.s, 'cursor', r.b.cursor, 'latest', r.b.latest, 'events', r.b.events.length, JSON.stringify(r.b.events[0]));
+r = await fetch(B+'/img/' + encodeURIComponent('未分组/S08e6d90__bg.png')).then(x => ({ s: x.status, ct: x.headers.get('content-type'), len: x.headers.get('content-length') }));
+console.log('img', JSON.stringify(r));

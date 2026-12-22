@@ -1,0 +1,13 @@
+const B='http://127.0.0.1:8787'; const H={'x-admin':'dev-secret','content-type':'application/json'};
+const jj = async r => ({ s: r.status, b: await r.json().catch(()=>null) });
+let r = await fetch(B+'/').then(x=>({s:x.status,ct:x.headers.get('content-type'),len:(x.headers.get('content-length')||'stream')}));
+console.log('GET /', JSON.stringify(r));
+r = await fetch(B+'/api/admin/stats', {headers:H}).then(jj); console.log('stats', r.s, JSON.stringify(r.b));
+r = await fetch(B+'/api/admin/brands', {headers:H}).then(jj); console.log('brands', r.s, (r.b.items||[]).length);
+r = await fetch(B+'/api/admin/cards', {method:'POST', headers:H, body:JSON.stringify({brand:'batu',plan:'m7',count:3})}).then(jj); console.log('gen', r.s, JSON.stringify(r.b));
+r = await fetch(B+'/api/admin/cards?brand=batu&size=5', {headers:H}).then(jj); console.log('cards', r.s, r.b.total, JSON.stringify(r.b.items[0]));
+r = await fetch(B+'/api/admin/users?size=3', {headers:H}).then(jj); console.log('users', r.s, r.b.total, JSON.stringify(r.b.items[0]));
+r = await fetch(B+'/api/admin/plans', {headers:H}).then(jj); console.log('plans', r.s, JSON.stringify(r.b.items.map(x=>x.code)));
+r = await fetch(B+'/api/admin/releases', {method:'POST', headers:H, body:JSON.stringify({brands:['batu','hongtu'],version:'1.0.0',url:'https://x/y.msi',sha256:'abc',size:8200000})}).then(jj); console.log('rel-add', r.s, JSON.stringify(r.b));
+r = await fetch(B+'/api/admin/releases', {headers:H}).then(jj); console.log('rels', r.s, (r.b.items||[]).length);
+r = await fetch(B+'/api/releases/latest?brand=batu').then(jj); console.log('latest batu', r.s, JSON.stringify(r.b).slice(0,160));

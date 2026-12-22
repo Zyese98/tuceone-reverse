@@ -1,3 +1,6 @@
 ﻿node_modules/
 dist/
-server/data/app.db
+server/data/
+server/scripts/*.log
+server/scripts/*.out
+server/scripts/groups.txt

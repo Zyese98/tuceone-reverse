@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const t = fs.readFileSync('C:/Users/Administrator/Documents/图册/图册模板站/data/templates.js','utf8');
+const i = t.indexOf('=') + 1, j = t.indexOf(';\nwindow.TUCE_GROUPS');
+const a = JSON.parse(t.slice(i, j));
+const m = new Map();
+for (const x of a) m.set(x.g, (m.get(x.g) || 0) + 1);
+const arr = [...m.entries()].sort((p, q) => q[1] - p[1]);
+fs.writeFileSync('C:/Users/Administrator/Documents/图册/repo/server/scripts/groups.txt', arr.map(([k, v]) => k + '\t' + v).join('\n'), 'utf8');
+console.log('groups', arr.length);
+console.log(arr.slice(0, 40).map(([k, v]) => k + ':' + v).join(' | '));
