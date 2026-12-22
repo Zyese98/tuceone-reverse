@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>原站手机状态栏 · 1:1 复刻</title>
+<style>
+.statusMain[data-v-0eb90656],.statusMain[data-v-c4ca57e6]{position:absolute;z-index:100;width:100%;height:120px;display:flex}
+.irregular-border[data-v-c4ca57e6]{width:300px;height:auto;clip-path:url(#clip-path);border:5px solid black}
+.statusMain[data-v-1dc9ecdf]{position:absolute;z-index:100;width:100%;height:120px;display:flex}
+.statusMain[data-v-e1768676]{position:absolute;z-index:100;width:100%;height:120px;display:flex}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b1220;color:#e2e8f0;font:14px/1.6 -apple-system,"Microsoft YaHei",sans-serif;padding:20px}
+h1{font-size:16px;color:#7dd3fc;margin-bottom:10px}
+.tip{font-size:12px;color:#94a3b8;margin-bottom:14px;line-height:1.9}
+.stage{width:1300px;transform-origin:top left;background:#fff;position:relative}
+.wrap{overflow:hidden;border:1px solid #1e293b;border-radius:10px;display:inline-block;vertical-align:top}
+code{background:#111a2e;padding:1px 5px;border-radius:4px;font-size:12px}
+</style></head>
+<body>
+<h1>原站状态栏 DOM · 1:1 复刻（无头 Edge 从原站真渲染 clone 下来的）</h1>
+<div class="tip">
+这是原站 <code>#/images/pages/gongshang/page6</code> 里 <code>[data-tuce-private-top-host]</code> 的 <b>完整 outerHTML</b>（2705 字符，一个字符没改），
+配原站 scoped CSS（<code>.statusMain[data-v-c4ca57e6]</code>）和原站图片（<code>../图册模板站/images/sb/</code>）。<br>
+画布宽 1300，缩放系数 自适应（原站 scale = 视口宽 / 1300）。数据：时间 01:42 / 电量 25% / 双卡 4+2 格 / WiFi。
+</div>
+<div class="wrap" id="wrap"><div class="stage" id="stage"><div data-v-e29c4978="" data-tuce-private-top-host="" data-tuce-studio-top-host="" style="position: relative; z-index: 99999999;"><!----><!----> <!----><!----><div data-v-c4ca57e6="" style="width: 100%; height: 171px; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);"><div data-v-c4ca57e6="" style="position: absolute; width: 100%; height: 80px; text-align: center; z-index: 9999999;"><!----><!----><!----><!----><!----><!----><!----><!----><!----></div><!----><div data-v-c4ca57e6="" class="statusMain"><div data-v-c4ca57e6="" style="display: flex;"><div data-v-c4ca57e6="" style="margin-top: 60px; font-size: 54px; margin-left: 166px; font-weight: 600;"><span data-v-c4ca57e6="" style="font-family: tuceStatusTimeFont;">01:42</span></div><!----><div data-v-c4ca57e6=""><div data-v-c4ca57e6=""><!----><!----><!----><!----><!----><!----><!----><!----><!----></div></div></div><div data-v-c4ca57e6="" style="margin-left: auto; display: flex;"><!----><div data-v-c4ca57e6="" style="margin-top: 42px; width: 94px;"><!----><div data-v-c4ca57e6=""><img data-v-c4ca57e6="" src="../图册模板站/images/sb/xinhao2_4-19123aab.png" style="width: 90px; position: absolute; height: 65px; pointer-events: none;"><!----><!----><!----><!----><!----><img data-v-c4ca57e6="" src="../图册模板站/images/sb/ka2_2-3ffdceb8.png" style="margin-top: 4px; width: 81px; margin-left: 4px; position: absolute; pointer-events: none;"><!----></div></div><!----><div data-v-c4ca57e6="" style="margin-top: 56px; width: 85px;"><div data-v-c4ca57e6="" style="margin-top: -6px;"><!----><!----><img data-v-c4ca57e6="" src="../图册模板站/images/sb/wifi-eb5794b0.png" style="width: 70px; pointer-events: none;"></div></div><div data-v-c4ca57e6="" style="display: flex;"><div data-v-c4ca57e6="" style="background-color: rgb(189, 189, 189); position: relative; width: 86px; height: 46px; margin-right: 3px; margin-top: 64px; border-radius: 14px; overflow: hidden; text-align: center; font-size: 42px; font-weight: 600;"><div data-v-c4ca57e6="" style="width: 100%; color: rgb(255, 255, 255); position: absolute; z-index: 2; top: 2px;">25 <!----></div><div data-v-c4ca57e6="" style="width: 25%; background-color: rgb(0, 0, 0); height: 100%; color: rgb(255, 255, 255); position: absolute; z-index: 1; top: 0px;"></div></div><div data-v-c4ca57e6="" style="background-color: rgb(189, 189, 189); height: 15px; width: 6px; margin-top: 80px; margin-right: 123px; border-bottom-right-radius: 999px; border-top-right-radius: 999px;"></div></div></div></div></div><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></div></div></div>
+<script>
+var w = document.getElementById('wrap'), s = document.getElementById('stage');
+function fit(){ var k = Math.min(1, (window.innerWidth - 60) / 1300); s.style.transform = 'scale(' + k + ')'; w.style.width = (1300 * k) + 'px'; w.style.height = (171 * k + 60) + 'px'; }
+fit(); window.addEventListener('resize', fit);
+</script>
+</body></html>

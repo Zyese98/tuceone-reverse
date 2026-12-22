@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图册 · 网站草图 v1</title>
+<style>
+:root{--bg:#fff;--soft:#f8fafc;--ink:#0f172a;--dim:#64748b;--mut:#94a3b8;--line:#e6eaf0;--brand:#2563eb;--brand2:#7c3aed;--ok:#10b981;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;border:1px solid transparent;background:var(--brand);color:#fff;font-weight:600;transition:.15s}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{background:var(--soft)}
+.btn.lg{padding:14px 24px;font-size:16px;border-radius:14px}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:22px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px}
+.logo i{width:28px;height:28px;border-radius:9px;background:linear-gradient(140deg,#2563eb,#7c3aed);display:block}
+.nav{display:flex;gap:20px;font-size:14px;color:var(--dim)}.nav a:hover{color:var(--brand)}
+.top .sp{margin-left:auto;display:flex;align-items:center;gap:10px}
+.hero{padding:72px 0 56px;text-align:center;background:radial-gradient(900px 420px at 50% -10%,#eef4ff,transparent)}
+.hero h1{font-size:44px;line-height:1.2;font-weight:800;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#2563eb,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:16px auto 28px;max-width:640px;color:var(--dim);font-size:17px}
+.sbox{max-width:640px;margin:0 auto;display:flex;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 16px 40px rgba(15,23,42,.06)}
+.sbox input{flex:1;border:0;outline:0;padding:10px 14px;font-size:15px;border-radius:10px;background:var(--soft)}
+.stats{display:flex;justify-content:center;gap:40px;margin:34px 0 8px;flex-wrap:wrap}
+.stats div{text-align:center}.stats b{display:block;font-size:24px;font-weight:800}.stats span{font-size:12.5px;color:var(--mut)}
+section{padding:54px 0}
+.hd{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:24px}
+.hd h2{font-size:24px;font-weight:800;letter-spacing:-.3px}.hd p{color:var(--dim);font-size:14px;margin-top:4px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;transition:.15s}
+.cat:hover{border-color:#c7d2fe;box-shadow:0 10px 26px rgba(37,99,235,.10);transform:translateY(-2px)}
+.cat i{display:block;width:38px;height:38px;border-radius:11px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:12px}
+.cat b{display:block;font-size:15px}.cat span{font-size:12.5px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tcard{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;transition:.15s}
+.tcard:hover{box-shadow:0 14px 34px rgba(15,23,42,.10);transform:translateY(-2px)}
+.tcard .th{height:210px;background:var(--soft);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tcard .th img{max-width:100%;max-height:100%;object-fit:contain}
+.tcard .cp{padding:10px 12px}.tcard .cp b{font-size:13.5px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tcard .cp span{font-size:12px;color:var(--mut)}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fcard{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:linear-gradient(#fff,#fbfdff)}
+.fcard i{font-size:22px}.fcard b{display:block;margin:10px 0 6px;font-size:15.5px}.fcard p{color:var(--dim);font-size:13.5px}
+.dl{display:flex;gap:24px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:28px;background:linear-gradient(120deg,#f5f8ff,#fff 60%)}
+.dl .ic{width:74px;height:74px;border-radius:18px;background:#eef2ff;display:flex;align-items:center;justify-content:center;font-size:34px}
+.dl .meta{font-size:12.5px;color:var(--mut);margin-top:6px;word-break:break-all}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.plan{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
+.plan.hot{border-color:#bfdbfe;box-shadow:0 18px 40px rgba(37,99,235,.12);position:relative}
+.plan.hot:after{content:"推荐";position:absolute;top:-11px;left:24px;background:var(--brand);color:#fff;font-size:11px;padding:2px 8px;border-radius:999px}
+.plan b{font-size:16px}.plan .p{font-size:30px;font-weight:800;margin:10px 0 2px}.plan .p small{font-size:13px;color:var(--mut);font-weight:400}
+.plan ul{list-style:none;margin:16px 0 20px;display:grid;gap:8px;font-size:13.5px;color:var(--dim)}
+.plan li:before{content:"✓";color:var(--ok);margin-right:6px}
+.lib{display:flex;gap:24px;padding:26px 0 60px}
+.side{width:220px;flex:0 0 220px}.side h4{font-size:12px;color:var(--mut);letter-spacing:.06em;margin:18px 0 8px}
+.side a{display:flex;justify-content:space-between;padding:7px 10px;border-radius:9px;font-size:13.5px;color:var(--dim)}
+.side a:hover{background:var(--soft);color:var(--ink)}.side a.on{background:#eef2ff;color:var(--brand);font-weight:600}
+.main{flex:1}.bar{display:flex;gap:10px;align-items:center;margin-bottom:16px}
+.bar input{flex:1;padding:11px 14px;border:1px solid var(--line);border-radius:12px;outline:0;font-size:14px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.det{display:flex;gap:26px;padding:26px 0 60px}
+.phone{width:340px;flex:0 0 340px;border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(15,23,42,.16);background:#fff;border:1px solid var(--line)}
+.phone img{display:block;width:100%}
+.side-panel{flex:1}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.kv{display:grid;grid-template-columns:90px 1fr;gap:8px 12px;font-size:13.5px;color:var(--dim);margin-top:14px}
+.kv b{color:var(--ink);font-weight:600}
+.foot{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:13px}
+.foot .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}
+.foot h5{color:var(--ink);font-size:13px;margin-bottom:10px}
+.foot a{display:block;margin:5px 0}
+.page{display:none}.page.on{display:block}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:#eef2ff;color:var(--brand);margin-right:6px}
+.login{max-width:420px;margin:60px auto;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 20px 50px rgba(15,23,42,.06)}
+.login input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:11px;margin:6px 0 14px;outline:0}
+.muted{color:var(--mut);font-size:13px}
+</style></head><body>
+<div class="top"><div class="wrap in">
+  <a class="logo" href="#/home"><i></i>图册</a>
+  <nav class="nav"><a href="#/home">首页</a><a href="#/library">模板库</a><a href="#/features">功能</a><a href="#/download">下载</a><a href="#/pricing">价格</a></nav>
+  <div class="sp"><a class="btn ghost" href="#/login">登录</a><a class="btn" href="#/download">获取客户端</a></div>
+</div></div>
+<!-- 首页 -->
+<div class="page" id="home">
+  <div class="hero"><div class="wrap">
+    <h1>1440 万张模板，<em>一键成稿</em></h1>
+    <p>6449 套高清模板 · 24 种机型状态栏 · 全部字段可改 · 离线可用 · 云端自动更新</p>
+    <div class="sbox"><input placeholder="搜模板：交易所 / 银行 / 支付宝 / 转账通知…"><button class="btn">搜索</button></div>
+    <div class="stats"><div><b>6449</b><span>模板</span></div><div><b>352</b><span>分类</span></div><div><b>24</b><span>机型状态栏</span></div><div><b>实时</b><span>云端更新</span></div></div>
+  </div></div>
+  <section><div class="wrap">
+    <div class="hd"><div><h2>按大类浏览</h2><p>9 个大类 · 352 个细分</p></div><a class="btn ghost" href="#/library">查看全部</a></div>
+    <div class="cats">
+      <a class="cat" href="#/library"><i>🏦</i><b>银行</b><span>工商 · 建行 · 港台 · 海外</span></a>
+      <a class="cat" href="#/library"><i>💱</i><b>交易所 &amp; 钱包</b><span>Binance · OKX · Coinbase</span></a>
+      <a class="cat" href="#/library"><i>💳</i><b>支付 &amp; App</b><span>支付宝 · 微信 · PayPal</span></a>
+      <a class="cat" href="#/library"><i>💬</i><b>聊天 &amp; 通知</b><span>抖音 · 短信 · 邮件</span></a>
+      <a class="cat" href="#/library"><i>📈</i><b>证券 &amp; 股票</b><span>美股 · 德股 · 日股</span></a>
+      <a class="cat" href="#/library"><i>✈️</i><b>机票 &amp; 酒店</b><span>航班 · 行程单</span></a>
+      <a class="cat" href="#/library"><i>🪪</i><b>证件合成</b><span>身份证 · 护照 · 驾照</span></a>
+      <a class="cat" href="#/library"><i>🛒</i><b>电商 &amp; 其他</b><span>淘宝 · 京东 · 订单</span></a>
+      <a class="cat" href="#/library"><i>🎛️</i><b>定制模拟</b><span>定制 51 / 69 / A 定制</span></a>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="hd"><div><h2>精选模板</h2><p>每套都能改字、换机型、导图</p></div><a class="btn ghost" href="#/detail">看详情</a></div>
+    <div class="cards">
+      <a class="tcard" href="#/detail"><div class="th"><img src="图册模板站/images/Coinbase/EwRGHUks__bg.png"></div><div class="cp"><b>Coinbase · 发送详情</b><span>交易所 &amp; 钱包 · 12 字段</span></div></a>
+      <a class="tcard" href="#/detail"><div class="th"><img src="图册模板站/images/OKX/MId8Ni2l__bg.png"></div><div class="cp"><b>OKX · 提现成功</b><span>交易所 &amp; 钱包 · 8 字段</span></div></a>
+      <a class="tcard" href="#/detail"><div class="th"><img src="图册模板站/images/英国/shNoo13x__bg.png"></div><div class="cp"><b>英国银行 · 到账通知</b><span>银行 · 6 字段</span></div></a>
+      <a class="tcard" href="#/detail"><div class="th"><img src="图册模板站/images/imtoken/SL1vXhka__bg.png"></div><div class="cp"><b>imToken · 收款</b><span>交易所 &amp; 钱包 · 9 字段</span></div></a>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="hd"><div><h2>为什么用图册</h2><p>给做站、做软件、做出图的人</p></div></div>
+    <div class="feat">
+      <div class="fcard"><i>⚡</i><b>离线全库</b><p>客户端内置 6449 套模板与图片，没网也能改字、导图。</p></div>
+      <div class="fcard"><i>🧩</i><b>24 种机型状态栏</b><p>苹果、华为、小米、OPPO、vivo…一键切换，图标与坐标 1:1 对齐。</p></div>
+      <div class="fcard"><i>✏️</i><b>字段可改</b><p>金额、时间、地址、姓名，点一下就能改，实时预览。</p></div>
+      <div class="fcard"><i>☁️</i><b>云端更新</b><p>新模板自动下发，增量同步，只下变化的那几套。</p></div>
+      <div class="fcard"><i>🔎</i><b>毫秒级搜索</b><p>标题、分组、字段内容、拼音首字母都能搜。</p></div>
+      <div class="fcard"><i>🖼️</i><b>一键导出</b><p>导出 PNG / JSON，直接丢进你的项目里。</p></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="dl"><div class="ic">🪟</div><div style="flex:1"><b style="font-size:18px">图册客户端 · Windows</b><div class="meta">v1.0.0 · 8.2 MB · 支持 Win10 / Win11 · 自动更新</div></div><a class="btn lg" href="#/download">免费下载</a></div>
+  </div></section>
+</div>
+<!-- 模板库 -->
+<div class="page" id="library"><div class="wrap lib">
+  <aside class="side">
+    <h4>全部大类</h4>
+    <a class="on"><span>全部</span><span>6449</span></a>
+    <a><span>银行</span><span>1280</span></a><a><span>交易所 &amp; 钱包</span><span>1180</span></a>
+    <a><span>支付 &amp; App</span><span>960</span></a><a><span>聊天 &amp; 通知</span><span>720</span></a>
+    <a><span>证券 &amp; 股票</span><span>510</span></a><a><span>机票 &amp; 酒店</span><span>318</span></a>
+    <a><span>证件合成</span><span>462</span></a><a><span>电商 &amp; 其他</span><span>540</span></a><a><span>定制模拟</span><span>479</span></a>
+    <h4>筛选</h4>
+    <a><span>带状态栏</span><span>31</span></a><a><span>有图片字段</span><span>354</span></a>
+  </aside>
+  <div class="main">
+    <div class="bar"><input placeholder="在 6449 套模板里搜索…"><select style="padding:11px;border-radius:12px;border:1px solid var(--line)"><option>按相关度</option><option>最新</option><option>图数</option></select></div>
+    <div class="grid4">
+      <a class="tcard" href="#/detail"><div class="th"><img src="图册模板站/images/意大利/fzID1GIE__bg.png"></div><div class="cp"><b>意大利银行 · 转账</b><span>银行 · 8 字段</span></div></a>
+      <a class="tcard" href="#/detail"><div class="th"><img src="图册模板站/images/俄罗斯/ILb9YSZ5__bg.png"></div><div class="cp"><b>俄罗斯 · 到账</b><span>银行 · 5 字段</span></div></a>
+      <a class="tcard" href="#/detail"><div class="th"><img src="图册模板站/images/定制44/F84D7v14__bg.png"></div><div class="cp"><b>定制 · 模板 44</b><span>定制模拟 · 10 字段</span></div></a>
+      <a class="tcard" href="#/detail"><div class="th"><img src="图册模板站/images/未分组/S32dffb0__bg.png"></div><div class="cp"><b>未分组 · 模板</b><span>其他 · 7 字段</span></div></a>
+    </div>
+  </div>
+</div></div>
+<!-- 详情 -->
+<div class="page" id="detail"><div class="wrap det">
+  <div class="phone"><img src="图册模板站/images/Coinbase/EwRGHUks__bg.png"></div>
+  <div class="side-panel">
+    <div class="tag">交易所 &amp; 钱包</div><div class="tag">cashapp钱包</div>
+    <h2 style="font-size:24px;font-weight:800;margin:10px 0 4px">Coinbase · 发送详情</h2>
+    <div class="muted">imagesId EwRGHUks · 1300 × 2648 · 12 个字段</div>
+    <div class="kv"><b>机型状态栏</b><span>苹果 14 / 华为 1 / 小米 / OPPO …（24 种）</span><b>底色</b><span>模板色 / 白 / 黑 / 透明</span><b>字段</b><span>金额、地址、时间、单号、状态</span></div>
+    <div class="row"><button class="btn">复制全部字段值</button><button class="btn ghost">导出 PNG</button><button class="btn ghost">导出 JSON</button><button class="btn ghost">收藏</button></div>
+    <div style="margin-top:22px;border:1px solid var(--line);border-radius:14px;padding:16px">
+      <b style="font-size:14px">字段编辑</b>
+      <div class="kv"><b>金额</b><span>0.258 ETH</span><b>地址</b><span>0x0e6b…4917</span><b>时间</b><span>2026-12-21 04:42</span></div>
+    </div>
+  </div>
+</div></div>
+<!-- 功能 -->
+<div class="page" id="features"><div class="wrap" style="padding:44px 0 70px">
+  <h2 style="font-size:28px;font-weight:800">功能介绍</h2><p class="muted" style="margin:8px 0 26px">从「找模板」到「出成品」，一条流水线</p>
+  <div class="feat">
+    <div class="fcard"><i>🗂️</i><b>分类与搜索</b><p>9 大类 + 352 细分；搜索支持拼音、首字母、字段内容。</p></div>
+    <div class="fcard"><i>🧱</i><b>字段级编辑</b><p>每个字段都能改，预览实时同步；支持随机填充。</p></div>
+    <div class="fcard"><i>📱</i><b>机型状态栏</b><p>24 机型克隆 DOM，时间/信号/双卡/WiFi/电量/专注/定位全可调。</p></div>
+    <div class="fcard"><i>☁️</i><b>云端同步</b><p>激活后在多台设备同步收藏和自定义模板。</p></div>
+    <div class="fcard"><i>🔄</i><b>增量更新</b><p>只下载变化的模板；更新包签名校验。</p></div>
+    <div class="fcard"><i>🔐</i><b>激活码</b><p>卡密兑换、设备绑定、到期提醒。</p></div>
+  </div>
+</div></div>
+<!-- 下载 -->
+<div class="page" id="download"><div class="wrap" style="padding:44px 0 70px">
+  <h2 style="font-size:28px;font-weight:800">下载</h2><p class="muted" style="margin:8px 0 24px">Windows 客户端 · 轻量 8 MB</p>
+  <div class="dl"><div class="ic">🪟</div>
+    <div style="flex:1"><b style="font-size:17px">图册客户端 Windows v1.0.0</b>
+      <div class="meta">大小 8.2 MB · 支持 Win10/Win11 (64 位) · 需要 WebView2（系统自带）</div>
+      <div class="meta">SHA256 6f1e…c9a2</div></div>
+    <a class="btn lg" href="#">下载 .msi</a></div>
+  <div style="margin-top:26px;border:1px solid var(--line);border-radius:16px;padding:20px">
+    <b>更新日志</b>
+    <ul style="list-style:none;margin-top:10px;display:grid;gap:8px;color:var(--dim);font-size:13.5px">
+      <li>v1.0.0 · 首批 6449 套模板 · 24 机型状态栏 · 自动更新</li>
+      <li>v0.9.3 · 新增「专注模式」「定位图标」控件</li>
+    </ul></div>
+</div></div>
+<!-- 价格 -->
+<div class="page" id="pricing"><div class="wrap" style="padding:44px 0 70px">
+  <h2 style="font-size:28px;font-weight:800;text-align:center">价格</h2><p class="muted" style="text-align:center;margin:8px 0 26px">用激活码开通，随时续费</p>
+  <div class="plans">
+    <div class="plan"><b>体验版</b><div class="p">¥0<small> / 3 天</small></div><ul><li>基础模板 200 套</li><li>单机型状态栏</li><li>导出 PNG</li></ul><a class="btn ghost" href="#/login">免费开始</a></div>
+    <div class="plan hot"><b>标准版</b><div class="p">¥39<small> / 30 天</small></div><ul><li>全部 6449 套模板</li><li>24 机型状态栏</li><li>导出 PNG / JSON</li><li>云端更新</li></ul><a class="btn" href="#/login">立即开通</a></div>
+    <div class="plan"><b>永久版</b><div class="p">¥199<small> / 永久</small></div><ul><li>全部模板</li><li>永久更新</li><li>3 台设备</li></ul><a class="btn ghost" href="#/login">买断</a></div>
+  </div>
+  <div style="max-width:460px;margin:28px auto 0;display:flex;gap:10px"><input placeholder="输入激活码 TUC-XXXX-XXXX-XXXX-XXXX" style="flex:1;padding:12px 14px;border:1px solid var(--line);border-radius:12px;outline:0"><button class="btn">兑换</button></div>
+</div></div>
+<!-- 登录 -->
+<div class="page" id="login"><div class="wrap">
+  <div class="login"><h2 style="font-size:20px;font-weight:800">登录 / 注册</h2><p class="muted" style="margin:4px 0 16px">用邮箱或手机号</p>
+    <input placeholder="邮箱 / 手机号"><input placeholder="密码" type="password"><button class="btn" style="width:100%;justify-content:center">登录</button>
+    <p class="muted" style="margin-top:12px;text-align:center">没有账号？<a href="#/login" style="color:var(--brand)">立即注册</a></p>
+  </div>
+</div></div>
+<div class="foot"><div class="wrap cols">
+  <div><a class="logo" href="#/home" style="font-size:15px"><i style="width:22px;height:22px"></i>图册</a><p style="margin-top:10px;color:var(--mut)">模板库 · 一键成稿</p></div>
+  <div><h5>产品</h5><a href="#/library">模板库</a><a href="#/features">功能</a><a href="#/download">下载</a></div>
+  <div><h5>帮助</h5><a href="#/pricing">价格</a><a href="#/login">激活码</a><a href="#">常见问题</a></div>
+  <div><h5>关于</h5><a href="#">关于我们</a><a href="#">更新日志</a><a href="#">联系</a></div>
+</div></div>
+<script>
+function route(){
+  var h=(location.hash||"#/home").replace("#/","");
+  var pages=["home","library","detail","features","download","pricing","login"];
+  if(pages.indexOf(h)<0) h="home";
+  pages.forEach(function(p){var el=document.getElementById(p); if(el) el.classList.toggle("on", p===h);});
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange", route); route();
+</script>
+</body></html>
