@@ -13,12 +13,14 @@ const VERSION = process.env.VERSION || '0.1.0';
 const files = fs.readdirSync(DIST).filter((f) => f.endsWith('.exe'));
 const man = [];
 for (const f of files) {
-  const key = f.split('_')[0];
+  const parts = f.split('_');
+  const key = parts[0];
+  const ver = parts[1] || VERSION;
   const buf = fs.readFileSync(path.join(DIST, f));
   const sha = crypto.createHash('sha256').update(buf).digest('hex');
   const sigPath = path.join(DIST, f + '.sig');
   const signature = fs.existsSync(sigPath) ? fs.readFileSync(sigPath, 'utf8').trim() : '';
-  man.push({ key, file: f, version: VERSION, size: buf.length, sha256: sha, signature, url: API + '/dl/' + f });
+  man.push({ key, file: f, version: ver, size: buf.length, sha256: sha, signature, url: API + '/dl/' + f });
 }
 fs.writeFileSync(path.join(DIST, 'MANIFEST.json'), JSON.stringify(man, null, 2));
 let ok = 0;
